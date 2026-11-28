@@ -1,106 +1,5 @@
 {
- "adds": [
-  {
-   "name": "Winds of Abandon",
-   "status": "planned",
-   "why": "Nov 25, 2026 house pick for every white S-B deck. 2 mana: exile one creature you don't control; overload {4}{W}{W}: one-sided exile wipe, her legends stay so She-Ra keeps her colors. About $5-8 (Mystical Archive printing is cheapest). Cut not chosen."
-  },
-  {
-   "name": "Suki of the Kyoshi Warriors (Captain Sisay)",
-   "status": "added",
-   "why": "Avatar set printing of Captain Sisay, {2}{G}{W}. {T}: search your library for any legendary card and put it in your hand — nearly the whole deck. Stacks with She-Ra's tutor. Strongest of the Avatar options; a second repeatable tutor pushes toward the top of Bracket 2. Replaced Ka-Zar of the Savage Land (Nov 17)."
-  },
-  {
-   "name": "Avatar Aang // Aang, Master of Elements",
-   "status": "added",
-   "why": "Owned (second copy; the first is the Aang deck's commander). Four-color flier (W/U/R/G), firebending draws a card each attack; rarely transforms here. Replaced The Spot's Portal."
-  },
-  {
-   "name": "Aang, Swift Savior",
-   "status": "added",
-   "why": "Avatar rare, white-blue flash flyer. When he enters, exile another creature or spell (owner can recast it for {2}) — tempo on theirs, or re-use Elektra/Shocker/Cloak and Dagger on yours. White-blue is already crowded. Replaced Falcon, Winged Wonder (Nov 17)."
-  },
-  {
-   "name": "Mjölnir, Hammer of Thor",
-   "status": "planned",
-   "why": "MSH legendary Equipment. She-Ra can fetch it; 4 damage on entry, doubles the equipped creature's damage (great with Raphael), and Jane Foster draws a card when it enters. Swap for The Spot's Portal."
-  },
-  {
-   "name": "Araña, Heart of the Spider",
-   "status": "planned",
-   "why": "SPM rare, {1}{R}{W}. Grows an attacker every combat and turns hits from modified creatures into extra cards. Swap for Falcon, Winged Wonder."
-  },
-  {
-   "name": "Miles Morales // Ultimate Spider-Man",
-   "status": "planned",
-   "why": "SPM mythic. Ultimate Spider-Man doubles every counter on your legendary creatures each attack — huge with Leatherhead, Raphael, Ant-Man, Spider-Man India. Swap for Falcon, Winged Wonder."
-  },
-  {
-   "name": "Peter Parker // Amazing Spider-Man",
-   "status": "planned",
-   "why": "SPM mythic. 2-drop that flips into a G/W/U legend giving every colored legend web-slinging — re-buy Elektra, Shocker, Cloak and Dagger. Swap for Okoye, Dora Milaje Leader."
-  },
-  {
-   "name": "Gwen Stacy // Ghost-Spider",
-   "status": "planned",
-   "why": "SPM mythic. Card-advantage 2-drop that flips into a U/R/W legend; a second Gwen next to Spider-Gwen and Gwenom. Swap for Ka-Zar of the Savage Land."
-  },
-  {
-   "name": "Nick Fury, Agent of S.H.I.E.L.D.",
-   "status": "verify",
-   "why": "MSH (rare or mythic — confirm you own it). 1-drop whose WUBRG power-up digs 7 for a Hero; Karolina's mana can pay it. Swap for Ka-Zar of the Savage Land."
-  },
-  {
-   "name": "Shang-Chi, Master of Kung Fu",
-   "status": "verify",
-   "why": "MSH rare — you may own it. Its mana pays for creature abilities: She-Ra's tutor, Echo, power-ups. Swap for Okoye, Dora Milaje Leader."
-  },
-  {
-   "name": "Jodah, the Unifier",
-   "status": "planned",
-   "why": "Outside card (DMU mythic, not in your collection as far as I know). Legends get +1/+1 per legend; casting a legend cascades into another legend. Swap for Falcon."
-  },
-  {
-   "name": "Heroes' Podium",
-   "status": "added",
-   "why": "Owned. 5-mana legendary artifact: each legend +1/+1 per other legend; {X},{T}: look at top X, take a legendary creature. She-Ra can fetch it at 6 power. Replaced Morbius the Living Vampire."
-  },
-  {
-   "name": "Relic of Legends",
-   "status": "planned",
-   "why": "Outside card (DMU uncommon). Taps legends for any color — more WUBRG for She-Ra. Swap for a Plains."
-  },
-  {
-   "name": "Shanna, Sisay's Legacy",
-   "status": "planned",
-   "why": "Outside card (DMU uncommon). Sisay's daughter — flavor pick; can't be targeted by opponents' abilities. Swap for Ka-Zar."
-  },
-  {
-   "name": "Kamahl's Druidic Vow",
-   "status": "planned",
-   "why": "Outside card (DMU rare). Late-game X spell that drops lands and legends from the top. Swap for Falcon."
-  },
-  {
-   "name": "Behold the Sinister Six!",
-   "status": "added",
-   "why": "Owned. Recovery after a board wipe: {6}{B} sorcery, returns up to six creature cards with different names from her graveyard. Restores She-Ra's colors and re-triggers enter abilities. Replaced Pictures of Spider-Man."
-  },
-  {
-   "name": "Guardian Project",
-   "status": "planned",
-   "why": "To buy (top pick). {3}{G} enchantment: draw whenever a nontoken creature enters unless it shares a name with another creature you control or in your graveyard. Triggers on She-Ra fetches and Behold. ~$12-15 for the Ravnica Remastered printing; the Ravnica Allegiance printing is usually cheaper. Cut not chosen yet."
-  },
-  {
-   "name": "Reki, the History of Kamigawa",
-   "status": "planned",
-   "why": "To buy. {2}{G} legendary 1/2: draw whenever you cast a legendary spell (not on She-Ra fetches). Cut not chosen yet."
-  },
-  {
-   "name": "Elemental Bond",
-   "status": "planned",
-   "why": "To buy (budget option, uncommon). {2}{G} enchantment: draw whenever a creature with power 3+ enters. Cut not chosen yet."
-  }
- ],
+ "adds": [],
  "bracket": "High Bracket 2",
  "bracketGoal": "0 Game Changers · She-Ra Secret Lair + Marvel / Spider-Man commons & uncommons · five-color legends",
  "cards": [
@@ -709,133 +608,93 @@
   "Nov 17 sleeving: sleeve Chromatic Lantern, Behold the Sinister Six!, Path to Exile, Arcane Denial, Man-At-Arms, Flooded Grove, The Grey Havens; pull Hot Dog Cart, Pictures of Spider-Man, Shocker, Negate, Great Hall of the Citadel, Ka-Zar, Falcon, Red Guardian, one Forest. Later Nov 17 (her call): Morbius the Living Vampire stays in and University Campus stays out, so back to 35 lands. Count the stack: 99 + She-Ra.",
   "Nov 21: Ka-Zar of the Savage Land back in for Man-At-Arms (the Man-At-Arms copy isn't available for this deck). Zabu is the non-Human attacker for He-Man (Winota); lands off the top are extra cards. Ka-Zar is already sleeved, so just pull Man-At-Arms off the to-sleeve list.",
   "Nov 21: Sodden Verdure in for Flooded Grove. Forest Island types, so Farseek can fetch it; untapped once you control two basics; no pain.",
-  "Nov 25: Raph & Leo, Sibling Rivals (owned, picked up Nov 24) in for Jessica Jones (her copy stays in the lawyer deck). Red-white hybrid, so +2 colors for She-Ra; non-Human attacker for He-Man (Winota); Turtle for Heroes in a Half Shell. First-combat attack untaps up to two attackers and adds a combat, re-triggering Leatherhead, Jane Foster, Michelangelo, Gwenom, Kang, Daredevil and He-Man. Sleeve Raph & Leo, pull Jessica Jones."
+  "Nov 25: Raph & Leo, Sibling Rivals (owned, picked up Nov 24) in for Jessica Jones (her copy stays in the lawyer deck). Red-white hybrid, so +2 colors for She-Ra; non-Human attacker for He-Man (Winota); Turtle for Heroes in a Half Shell. First-combat attack untaps up to two attackers and adds a combat, re-triggering Leatherhead, Jane Foster, Michelangelo, Gwenom, Kang, Daredevil and He-Man. Sleeve Raph & Leo, pull Jessica Jones.",
+  "Nov 28 VERSION RESET: three versions — Main (this list, her sleeved deck), Upgrade (folds in the Nov 25 Transformers and Power-up versions) and Ideal. The Nov 15 'More cartoons' version and the old planned adds are cleared; Jodah, Aurelia's plain printing, Reki and Shanna were dropped (not cartoon creatures).",
+  "Flag: Raph & Leo, Sibling Rivals is in the list but not ticked on the sleeved checklist. It's in the house: sleeve it and tick it.",
+  "GAME CHANGER SWAPS (same 3 on every version; to go up to Bracket 3): Teferi's Protection, Smothering Tithe, Rhystic Study. Cuts on this list: Talisman of Creativity, Harmonize, Arcane Denial."
  ],
  "order": 12,
  "owner": "Wife",
  "source": "Built by Claude Oct 28, 2026 from the She-Ra Secret Lair + Marvel Super Heroes / Spider-Man commons & uncommons; not yet checked against your binder",
  "target": 100,
  "themeLabel": "Legend parade",
- "updated": "Nov 25, 2026",
+ "updated": "Nov 28, 2026 (version reset: Main / Upgrade / Ideal)",
  "variants": [
   {
+   "id": "upgrade",
+   "label": "Upgrade",
+   "name": "She-Ra (Upgrade)",
    "bracket": "High Bracket 2",
-   "bracketGoal": "0 Game Changers · five more cartoon legends, three colors where possible",
-   "id": "nov15-cartoons",
-   "in": [
-    {
-     "name": "Sonic the Hedgehog",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Miles \"Tails\" Prower",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Amy Rose",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Optimus Prime, Hero",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Megatron, Tyrant",
-     "qty": 1,
-     "role": "prot",
-     "type": "Creature"
-    }
-   ],
-   "label": "More cartoons",
-   "name": "She-Ra (more Saturday morning cartoons)",
-   "notes": [
-    "Not simulated: theme picks. All five are legal legends under $6 in the mtg-data repo (Nov 12): Sonic $3.66, Tails $1.04, Amy Rose $1.42, Optimus Prime $5.22, Megatron $1.93. None are owned as far as the vault knows.",
-    "Sonic (blue-red-white, haste) puts a +1/+1 counter on each of her creatures with flash or haste when he attacks. Amy Rose attaches an Equipment when she attacks, which suits the Battle Harness. Megatron stops opponents casting spells during combat. Optimus and Megatron are three colors each for She-Ra's power.",
-    "Other cartoon options: Soundwave, Sonic Spy; Leonardo, the Balance; Sokka and Suki; Katara, the Fearless; Toph, the First Metalbender.",
-    "The cuts are suggestions; she should pick. Correction to the Nov 15 review doc: do not cut Kutzil. It is Catra from the She-Ra pack.",
-    "Nov 25: Falcon and Jessica Jones are already out of the main list (Falcon Nov 17, Jessica for Raph & Leo Nov 25), so two of these cuts need new picks if this version is used. See the Transformers version."
-   ],
-   "out": [
-    {
-     "name": "Falcon, Winged Wonder",
-     "qty": 1
-    },
-    {
-     "name": "Ka-Zar of the Savage Land",
-     "qty": 1
-    },
-    {
-     "name": "Okoye, Dora Milaje Leader",
-     "qty": 1
-    },
-    {
-     "name": "Jessica Jones, Private Eye",
-     "qty": 1
-    },
-    {
-     "name": "Black Panther, Vanguard",
-     "qty": 1
-    }
-   ],
-   "source": "Nov 15, 2026 theme search of the mtg-data repo",
-   "updated": "Nov 15, 2026"
-  },
-  {
-   "bracket": "High Bracket 2",
-   "bracketGoal": "0 Game Changers · five Transformers (non-Human Robot legends) for She-Ra, He-Man and the extra combats",
-   "id": "nov25-transformers",
+   "bracketGoal": "0 Game Changers · every creature has the Saturday morning cartoons feel",
+   "source": "Nov 28 2026 version reset (folds in the Nov 25 Transformers and Power-up versions)",
+   "updated": "Nov 28, 2026",
    "in": [
     {
      "name": "Optimus Prime, Hero // Optimus Prime, Autobot Leader",
      "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Goldbug, Humanity's Ally // Goldbug, Scrappy Scout",
-     "qty": 1,
-     "role": "draw",
-     "type": "Creature"
-    },
-    {
-     "name": "Ultra Magnus, Tactician // Ultra Magnus, Armored Carrier",
-     "qty": 1,
-     "role": "prot",
-     "type": "Creature"
+     "type": "Creature",
+     "role": "eng"
     },
     {
      "name": "Megatron, Tyrant // Megatron, Destructive Force",
      "qty": 1,
-     "role": "prot",
-     "type": "Creature"
+     "type": "Creature",
+     "role": "prot"
+    },
+    {
+     "name": "Goldbug, Humanity's Ally // Goldbug, Scrappy Scout",
+     "qty": 1,
+     "type": "Creature",
+     "role": "draw"
     },
     {
      "name": "Arcee, Sharpshooter // Arcee, Acrobatic Coupe",
      "qty": 1,
-     "role": "rem",
-     "type": "Creature"
+     "type": "Creature",
+     "role": "rem"
+    },
+    {
+     "name": "Ultra Magnus, Tactician // Ultra Magnus, Armored Carrier",
+     "qty": 1,
+     "type": "Creature",
+     "role": "prot"
+    },
+    {
+     "name": "Leonardo, the Balance",
+     "qty": 1,
+     "type": "Creature",
+     "role": "eng"
+    },
+    {
+     "name": "Guardian Project",
+     "qty": 1,
+     "type": "Enchantment",
+     "role": "draw"
+    },
+    {
+     "name": "Plaza of Heroes",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
+    },
+    {
+     "name": "Winds of Abandon",
+     "qty": 1,
+     "type": "Sorcery",
+     "role": "wipe"
+    },
+    {
+     "name": "Swiftfoot Boots",
+     "qty": 1,
+     "type": "Artifact",
+     "role": "prot"
+    },
+    {
+     "name": "Relic of Legends",
+     "qty": 1,
+     "type": "Artifact",
+     "role": "ramp"
     }
-   ],
-   "label": "Transformers",
-   "name": "She-Ra (Transformers)",
-   "notes": [
-    "Nov 25: she liked the Transformers list. All five need buying (none owned as far as the vault knows). mtg-data repo prices, cheapest printing: Optimus Prime $5.22, Goldbug $1.35, Ultra Magnus $0.52, Megatron $1.93, Arcee $1.11 (about $10 total).",
-    "Why they fit: every one is a Robot, so attacking with them triggers He-Man (Winota) to dig for a Human, and every one is legendary, so She-Ra counts their colors and can tutor them.",
-    "Optimus Prime (U/R/W): bolster 1 each end step; truck side bolsters 2 every attack (every combat with Raph & Leo / Charge of Eternia), feeding Raphael; returns as the truck when he dies, so a wipe doesn't strip She-Ra's colors.",
-    "Goldbug (W/U, 3 mana): car side draws whenever it attacks with a Human; robot side prevents combat damage to her attacking Humans. Card draw was the deck's gap.",
-    "Ultra Magnus (R/G/W): cast converted for {2}{R}{G}{W}; the truck has haste and makes all attackers indestructible every attack.",
-    "Megatron (B/R/W): opponents can't cast spells during combat (robot side only) — protects the extra-combat turns with Silence and Catra (Kutzil). 6 mana; finisher, not engine.",
-    "Arcee (R/W, 3 mana): first strike; removes +1/+1 counters (Leatherhead, Michelangelo) to deal that much damage to a creature. Same colors as Raph & Leo and Daredevil, so no extra She-Ra power.",
-    "Cuts are suggestions; she picks: Okoye (top cut), Ka-Zar (the Robots take Zabu's non-Human-attacker job), Black Panther, Vanguard, Morbius (she kept him on Nov 17), Spider-Woman, Secret Agent (Goldbug covers white-blue).",
-    "Not legal in Commander: Grimlock, Dinobot Leader and Optimus Prime, Inspiring Leader. Weaker legal options: Cyclonus, Soundwave, Blaster, Starscream, Ratchet, Prowl, Jetfire, Slicer."
    ],
    "out": [
     {
@@ -844,6 +703,10 @@
     },
     {
      "name": "Ka-Zar of the Savage Land",
+     "qty": 1
+    },
+    {
+     "name": "Spider-Woman, Secret Agent",
      "qty": 1
     },
     {
@@ -855,90 +718,11 @@
      "qty": 1
     },
     {
-     "name": "Spider-Woman, Secret Agent",
+     "name": "Spider-Gwen, Free Spirit",
      "qty": 1
-    }
-   ],
-   "source": "Nov 25, 2026 Transformers search of the mtg-data repo",
-   "updated": "Nov 25, 2026"
-  },
-  {
-   "bracket": "High Bracket 2",
-   "bracketGoal": "0 Game Changers · stacks on the Transformers version · 99 stays under the $150 league cap",
-   "id": "nov25-powerup",
-   "in": [
-    {
-     "name": "Jodah, the Unifier",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
     },
-    {
-     "name": "Aurelia, the Warleader",
-     "qty": 1,
-     "role": "win",
-     "type": "Creature"
-    },
-    {
-     "name": "Relic of Legends",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Artifact"
-    },
-    {
-     "name": "Plaza of Heroes",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Guardian Project",
-     "qty": 1,
-     "role": "draw",
-     "type": "Enchantment"
-    },
-    {
-     "name": "Flawless Maneuver",
-     "qty": 1,
-     "role": "prot",
-     "type": "Instant"
-    },
-    {
-     "name": "Heroic Intervention",
-     "qty": 1,
-     "role": "prot",
-     "type": "Instant"
-    },
-    {
-     "name": "Swiftfoot Boots",
-     "qty": 1,
-     "role": "prot",
-     "type": "Artifact"
-    }
-   ],
-   "label": "Power-up",
-   "name": "She-Ra (power-up, B2)",
-   "notes": [
-    "Nov 25: Andrew asked to power up the deck. Meant to go on top of the Transformers version (13 swaps total); these cuts don't overlap the Transformers cuts. Not simulated.",
-    "Prices (mtg-data repo, cheapest printing, Nov 12 data): Jodah $2.70, Aurelia $3.24, Relic of Legends $0.70, Plaza of Heroes $3.84, Guardian Project $5.04, Flawless Maneuver $7.58, Heroic Intervention $6.32, Swiftfoot Boots $1.22 — about $31 (about $41 with the Transformers). The current 99 prices at roughly $94 by cheapest printings, so the whole remake should land around $130, under the $150 cap. Ownership not checked — confirm Boots and any of these in the binder first.",
-    "Jodah, the Unifier (WUBRG): all five colors in one legend for She-Ra; legends get +X/+X per legend; every legendary spell cast from hand cascades into another legend. Biggest single upgrade.",
-    "Aurelia, the Warleader (R/W, flying, haste): first attack each turn untaps everything and adds a combat. Raph & Leo trigger in the same first combat, so the two together make two extra combats; Charge of Eternia adds more. She-Ra fetches her at power 7+.",
-    "Relic of Legends: taps any legend for any color, so the creatures pay for She-Ra's WUBRG tutor. Replaces Talisman of Dominance.",
-    "Plaza of Heroes: untapped land, any color for legends, and can exile to give a legend hexproof (answers targeted removal on She-Ra). Replaces the tapped Suburban Sanctuary.",
-    "Guardian Project: draws on every new legend that enters, including She-Ra, Suki and Jodah fetches. Fixes the card-draw gap; replaces Harmonize.",
-    "Board-wipe insurance for the family table: Flawless Maneuver (free while She-Ra is out) and Heroic Intervention (hexproof + indestructible on everything) replace Arcane Denial and Crackle with Power. Swiftfoot Boots keeps She-Ra and Karolina safe from targeted removal.",
-    "Other cuts: Spider-Gwen, Free Spirit and Tokka & Rahzar (single-color 3-drops; Jodah and the Robots add more colors), Kang, Temporal Tyrant (runner-up keep — swap him back in for Arcane Denial's cut if she wants a counterspell kept instead).",
-    "Winds of Abandon (the house's planned pick, already on this deck's adds list) fits on top of this; it still needs its own cut.",
-    "Bracket 2 check: no Game Changers, no extra turns, no two-card infinites. Extra combats are allowed. No fetch or shock lands added (the house's B2 land-speed rule).",
-    "Pricier options if wanted later: Bloom Tender ($13; makes WUBRG on its own once she has all five colors out), Akroma's Will ($15). Game Changers kept out: Teferi's Protection, Smothering Tithe, Rhystic Study."
-   ],
-   "out": [
     {
      "name": "Harmonize",
-     "qty": 1
-    },
-    {
-     "name": "Talisman of Dominance",
      "qty": 1
     },
     {
@@ -950,7 +734,172 @@
      "qty": 1
     },
     {
-     "name": "Arcane Denial",
+     "name": "Kang, Temporal Tyrant",
+     "qty": 1
+    },
+    {
+     "name": "Talisman of Dominance",
+     "qty": 1
+    }
+   ],
+   "adds": [],
+   "notes": [
+    "Upgrade (about $26): all five Transformers (Optimus Prime $5.35 for Okoye, Megatron $1.94 for Ka-Zar, Goldbug $1.34 for Spider-Woman, Secret Agent, Arcee $1.23 for Black Panther, Vanguard, Ultra Magnus $0.54 for Morbius) — all legendary Robots, so they feed She-Ra's colors and trigger He-Man. Leonardo, the Balance ($1.51, five-color TMNT legend) for Spider-Gwen, Free Spirit. Guardian Project ($3.51, the card-draw gap) for Harmonize. Plaza of Heroes ($3.92, untapped, hexproof for She-Ra) for Suburban Sanctuary. Winds of Abandon ($4.81, house pick) for Crackle with Power. Swiftfoot Boots ($1.67) for Kang, Temporal Tyrant. Relic of Legends ($0.64) for Talisman of Dominance.",
+    "Transformers sleeve in her rainbow foil unicorn-Pegasus sleeves.",
+    "Owned option not used here: Power Pack (from the ripped Fantastic Four precon; four colors, recasts a spell from her graveyard on each hit). Aurelia, the Warleader is allowed in the Marvel printing (Monica, the Marvel, $3.24) since Monica Rambeau keeps the cartoon feel. Either can take a slot if she wants.",
+    "Not simulated (no She-Ra sim): judgment picks.",
+    "GAME CHANGER SWAPS (same 3 on every version; to go up to Bracket 3): Teferi's Protection, Smothering Tithe, Rhystic Study. Cuts here: Talisman of Creativity, Fracture, Arcane Denial."
+   ]
+  },
+  {
+   "id": "ideal",
+   "label": "Ideal",
+   "name": "She-Ra (Ideal)",
+   "bracket": "High Bracket 2",
+   "bracketGoal": "0 Game Changers · maxed Bracket 2 · every creature has the Saturday morning cartoons feel",
+   "source": "Nov 28 2026 version reset",
+   "updated": "Nov 28, 2026",
+   "in": [
+    {
+     "name": "Optimus Prime, Hero // Optimus Prime, Autobot Leader",
+     "qty": 1,
+     "type": "Creature",
+     "role": "eng"
+    },
+    {
+     "name": "Megatron, Tyrant // Megatron, Destructive Force",
+     "qty": 1,
+     "type": "Creature",
+     "role": "prot"
+    },
+    {
+     "name": "Goldbug, Humanity's Ally // Goldbug, Scrappy Scout",
+     "qty": 1,
+     "type": "Creature",
+     "role": "draw"
+    },
+    {
+     "name": "Arcee, Sharpshooter // Arcee, Acrobatic Coupe",
+     "qty": 1,
+     "type": "Creature",
+     "role": "rem"
+    },
+    {
+     "name": "Ultra Magnus, Tactician // Ultra Magnus, Armored Carrier",
+     "qty": 1,
+     "type": "Creature",
+     "role": "prot"
+    },
+    {
+     "name": "Leonardo, the Balance",
+     "qty": 1,
+     "type": "Creature",
+     "role": "eng"
+    },
+    {
+     "name": "Guardian Project",
+     "qty": 1,
+     "type": "Enchantment",
+     "role": "draw"
+    },
+    {
+     "name": "Plaza of Heroes",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
+    },
+    {
+     "name": "Winds of Abandon",
+     "qty": 1,
+     "type": "Sorcery",
+     "role": "wipe"
+    },
+    {
+     "name": "Swiftfoot Boots",
+     "qty": 1,
+     "type": "Artifact",
+     "role": "prot"
+    },
+    {
+     "name": "Relic of Legends",
+     "qty": 1,
+     "type": "Artifact",
+     "role": "ramp"
+    },
+    {
+     "name": "Mana Confluence",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
+    },
+    {
+     "name": "Sword of Fire and Ice",
+     "qty": 1,
+     "type": "Artifact",
+     "role": "eng"
+    },
+    {
+     "name": "Mjölnir, Hammer of Thor",
+     "qty": 1,
+     "type": "Artifact",
+     "role": "eng"
+    },
+    {
+     "name": "Akroma's Will",
+     "qty": 1,
+     "type": "Instant",
+     "role": "prot"
+    },
+    {
+     "name": "City of Brass",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
+    },
+    {
+     "name": "Flawless Maneuver",
+     "qty": 1,
+     "type": "Instant",
+     "role": "prot"
+    },
+    {
+     "name": "Heroic Intervention",
+     "qty": 1,
+     "type": "Instant",
+     "role": "prot"
+    },
+    {
+     "name": "Sokka and Suki",
+     "qty": 1,
+     "type": "Creature",
+     "role": "eng"
+    },
+    {
+     "name": "Toph, the First Metalbender",
+     "qty": 1,
+     "type": "Creature",
+     "role": "eng"
+    }
+   ],
+   "out": [
+    {
+     "name": "Okoye, Dora Milaje Leader",
+     "qty": 1
+    },
+    {
+     "name": "Ka-Zar of the Savage Land",
+     "qty": 1
+    },
+    {
+     "name": "Spider-Woman, Secret Agent",
+     "qty": 1
+    },
+    {
+     "name": "Black Panther, Vanguard",
+     "qty": 1
+    },
+    {
+     "name": "Morbius the Living Vampire",
      "qty": 1
     },
     {
@@ -958,16 +907,69 @@
      "qty": 1
     },
     {
-     "name": "Tokka & Rahzar, Unsupervised",
+     "name": "Harmonize",
+     "qty": 1
+    },
+    {
+     "name": "Suburban Sanctuary",
+     "qty": 1
+    },
+    {
+     "name": "Crackle with Power",
      "qty": 1
     },
     {
      "name": "Kang, Temporal Tyrant",
      "qty": 1
+    },
+    {
+     "name": "Talisman of Dominance",
+     "qty": 1
+    },
+    {
+     "name": "Swamp",
+     "qty": 1
+    },
+    {
+     "name": "Echo, Perceptive Prodigy",
+     "qty": 1
+    },
+    {
+     "name": "Cloak and Dagger, Entwined",
+     "qty": 1
+    },
+    {
+     "name": "Fracture",
+     "qty": 1
+    },
+    {
+     "name": "Island",
+     "qty": 1
+    },
+    {
+     "name": "Arcane Denial",
+     "qty": 1
+    },
+    {
+     "name": "Talisman of Creativity",
+     "qty": 1
+    },
+    {
+     "name": "Spider-Man India",
+     "qty": 1
+    },
+    {
+     "name": "Wraith, Vicious Vigilante",
+     "qty": 1
     }
    ],
-   "source": "Nov 25, 2026 power-up pass using the mtg-data repo",
-   "updated": "Nov 25, 2026"
+   "adds": [],
+   "notes": [
+    "Ideal: the Upgrade plus Mana Confluence ($35.15) for a Swamp, Sword of Fire and Ice ($17.40) for Echo, Mjölnir ($16.11) for Cloak and Dagger, Akroma's Will ($15.66) for Fracture, City of Brass ($9.33) for an Island, Flawless Maneuver ($7.66) for Arcane Denial, Heroic Intervention ($6.45) for Talisman of Creativity, Sokka and Suki ($3.09) for Spider-Man India, Toph, the First Metalbender ($1.62) for Wraith.",
+    "Wipe insurance for the family table: Flawless Maneuver, Heroic Intervention, Akroma's Will. No fetch or shock lands (house Bracket 2 rule); pain lands are fine.",
+    "Fewer than 10 big-money cards on purpose: the cartoon rule rules out most pricey creatures.",
+    "GAME CHANGER SWAPS (same 3 on every version; to go up to Bracket 3): Teferi's Protection, Smothering Tithe, Rhystic Study. Cuts here: Web Up, Continue?, Spider-Man, Brooklyn Visionary."
+   ]
   }
  ]
 }
