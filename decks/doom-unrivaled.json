@@ -263,11 +263,10 @@
    "role": "win"
   },
   {
-   "name": "Mask of Memory",
+   "name": "Buried Alive",
    "qty": 1,
-   "role": "draw",
-   "sub": "Equipment",
-   "type": "Artifact"
+   "type": "Sorcery",
+   "role": "tutor"
   },
   {
    "name": "Leaden Myr",
@@ -624,16 +623,16 @@
   "Sim caveats: solitaire model; opponents remove and block at fixed rates but don't race. Trust the differences between versions more than the raw turns. Prices are the Nov 12 card-data refresh.",
   "History: Nov 8 merged build (Doom + Leveler, Ultron backup); Nov 10-18 Owned-build swaps; Nov 20 Unique Pact; Nov 21 sim-driven tiers (Ideal/Budget/Build today/B4/B5); Nov 22 sleeved list; Nov 26 three-version cleanup. Old lists are in the mtg-data repo.",
   "Nov 28 VERSION RESET: three versions — The Iron Mask (this list, your sleeved 100), Latverian Black Market (Upgrade: cheap plus mid-priced value picks) and God Emperor Doom (Ideal). Old planned adds cleared; the owned cards from them were copied into the Store Run's owned list. Nov 28 sim (3,000 games, Bracket 3): Iron Mask wins by turn 6 55%, turn 8 83%, turn 10 91%.",
-  "Nov 28: Isolinear Processor moved to Ultron the Annihilator (Andrew's call). Mask of Memory (owned) takes its slot here: equip {1}, combat damage draws 2 and discards 1 (pitch Leveler to reanimate). About even in the sim. Sleeve it and tick it on the checklist.",
   "Flag: only 2 full graveyard emptiers here (Tormod's Crypt, Scavenger Grounds). Bojuka Bog ($1.45) is the third and the first buy.",
-  "GAME CHANGER SWAPS (same 3 on every version; replaces the Nov 26 owned set): Demonic Tutor (owned) for Ornithopter, Vampiric Tutor for Millikin, Chrome Mox for Charcoal Diamond. Nov 28 sim: by turn 6 55% -> 60%. Owned fallback: The One Ring and Opposition Agent (about even in the sim, which doesn't model Agent or the Ring well)."
+  "GAME CHANGER SWAPS (same 3 on every version; replaces the Nov 26 owned set): Demonic Tutor (owned) for Ornithopter, Vampiric Tutor for Millikin, Chrome Mox for Charcoal Diamond. Nov 28 sim: by turn 6 55% -> 60%. Owned fallback: The One Ring and Opposition Agent (about even in the sim, which doesn't model Agent or the Ring well).",
+  "Nov 28 (later): main list synced to the physical deck from Andrew's photo. Isolinear Processor went to Ultron; Buried Alive (sleeved) takes the slot, so Mask of Memory is not in the deck. Black Market Connections and Cabal Ritual stay in (missing from the photo; going back in the sleeves). Pulled from the physical pile: Exsanguinate (drain finisher; Doom is the only win con), Treasure Map (Cabal Ritual's old slot), Project Deathlok Soldier (The Cruelty of Gix's old slot), Villainous Wrath (also kills Doom; Toxic Deluge covers wipes). Vibranium Dynamo is the Marvel printing of Thran Dynamo. Sim: those last cuts were all within noise."
  ],
  "order": 2,
  "owner": "Andrew",
  "source": "Andrew's sleeved deck; Cabal Ritual added Nov 26; Gix and Inverter Nov 27",
  "target": 100,
  "themeLabel": "Empty the library",
- "updated": "Nov 28, 2026 (version reset; Isolinear Processor to Ultron, Mask of Memory in)",
+ "updated": "Nov 28, 2026 (main synced to the physical deck)",
  "variants": [
   {
    "id": "black-market",
@@ -771,7 +770,7 @@
      "qty": 1
     },
     {
-     "name": "Mask of Memory",
+     "name": "Buried Alive",
      "qty": 1
     },
     {
@@ -809,7 +808,7 @@
    ],
    "adds": [],
    "notes": [
-    "Upgrade (Nov 28 reset, option A): cheap cards plus two mid-priced value picks, about $23.26 total. Spells: Springleaf Drum ($0.24) for Victimize, Scheming Symmetry ($8.09) for Mask of Memory, Jeweled Amulet ($4.78) for Charcoal Diamond, Shambling Ghast ($0.34) for Syphon Mind, Dark Petition ($2.15) for Sign in Blood. Lands: Bojuka Bog ($1.45) for Big Apple, 3 a.m.; Castle Locthwain for Hidden Hideout; Ifnir Deadlands for Dakmor Salvage; Mirrex for Spawning Pool; Treasure Vault for Pelakka Predation; Peat Bog for Grand Coliseum; Ebon Stronghold for Baxter Building; Evolving Wilds (owned) for Daily Bugle Building; Leechridden Swamp for The Grey Havens; Mortuary Mire for Surveillance Room; The Dross Pits for Mishra's Foundry.",
+    "Upgrade (Nov 28 reset, option A): cheap cards plus two mid-priced value picks, about $23.26 total. Spells: Springleaf Drum ($0.24) for Victimize, Scheming Symmetry ($8.09) for Buried Alive, Jeweled Amulet ($4.78) for Charcoal Diamond, Shambling Ghast ($0.34) for Syphon Mind, Dark Petition ($2.15) for Sign in Blood. Lands: Bojuka Bog ($1.45) for Big Apple, 3 a.m.; Castle Locthwain for Hidden Hideout; Ifnir Deadlands for Dakmor Salvage; Mirrex for Spawning Pool; Treasure Vault for Pelakka Predation; Peat Bog for Grand Coliseum; Ebon Stronghold for Baxter Building; Evolving Wilds (owned) for Daily Bugle Building; Leechridden Swamp for The Grey Havens; Mortuary Mire for Surveillance Room; The Dross Pits for Mishra's Foundry.",
     "Kept by rule: Persist (Leveler reanimation), Zombify and Nasty End, Gilded Lotus, Cabal Ritual, Demonic Bargain. 3 full graveyard emptiers: Tormod's Crypt, Scavenger Grounds, Bojuka Bog. Isolinear Processor moved to Ultron the Annihilator on Nov 28.",
     "The tutor pack (Grim Tutor, Cruel Tutor, Insidious Dreams, Beseech the Mirror, Plunge into Darkness, about $85) lives in God Emperor Doom; it would add about 0.25 turns here.",
     "Nov 28 sim (dusim, 3,000 paired games, Bracket 3 table): by turn 6 64% (Iron Mask 55%), turn 8 86%, turn 10 93%; about 0.43 turns faster than The Iron Mask.",
@@ -1097,7 +1096,7 @@
      "qty": 1
     },
     {
-     "name": "Mask of Memory",
+     "name": "Buried Alive",
      "qty": 1
     },
     {
@@ -1171,7 +1170,7 @@
    ],
    "adds": [],
    "notes": [
-    "Ideal (Nov 28 reset): the Nov 26 fastest list with two changes: Lim-Dûl's Vault ($2.36) in for Mask of Memory (the Iron Mask's stand-in for Isolinear Processor, which moved to Ultron; tested about 0.04 turns faster than Isolinear), and Gilded Lotus kept (Andrew's call; tested even). Big money: Lake of the Dead, Mox Amber, The Soul Stone, Urborg, Cavern of Souls, Agadeem's Awakening, Grim Tutor, Beseech the Mirror, Insidious Dreams, Plunge into Darkness, Cruel Tutor.",
+    "Ideal (Nov 28 reset): the Nov 26 fastest list with two changes: Lim-Dûl's Vault ($2.36) in for Buried Alive (tested about 0.1 turns faster than Buried Alive here), and Gilded Lotus kept (Andrew's call; tested even). Big money: Lake of the Dead, Mox Amber, The Soul Stone, Urborg, Cavern of Souls, Agadeem's Awakening, Grim Tutor, Beseech the Mirror, Insidious Dreams, Plunge into Darkness, Cruel Tutor.",
     "Kept by rule: Persist, Zombify, Nasty End, Gilded Lotus, Cabal Ritual, Demonic Bargain; 3 graveyard emptiers (Tormod's Crypt, Scavenger Grounds, Bojuka Bog). Win con is Doom only; backups empty the library (Leveler, Inverter of Truth, Mirror of Fate, Tainted Pact, Demonic Consultation).",
     "Nov 28 sim (3,000 paired games, Bracket 3 table): by turn 6 74% with no Game Changers, 77% with the three below.",
     "GAME CHANGER SWAPS (same 3 on every version): Demonic Tutor (owned) for Lash of the Balrog, Vampiric Tutor for Stargaze, Chrome Mox for Murmuring Volume.",
