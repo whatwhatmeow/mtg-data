@@ -39,6 +39,11 @@ Hard rules (each one cost a game or a scolding):
 9. **Andrew's own sequencing has repeatedly beaten mine.** When he proposes a line, check it on its merits
    before offering an alternative; say plainly when his is better.
 
+10. **Inventory enclosures before suggesting any Build.** Count every standard enclosure on the map (including one
+   built over a storage hex, since that's how a card got stored) against the animal-size counter (it counts animals, not
+   enclosures). Empty ones = enclosures minus animals. Nov 28: Claude told Andrew to build a 2-hex he already had.
+11. **Workers only return at a break.** Before any plan, list which worker each Association step uses.
+
 ---
 
 ## 2. Andrew-specific lessons (from his games)
