@@ -32,6 +32,7 @@ Andrew's one home for the things Claude kept rebuilding. Don't list files or rea
 
 ## Board games
 - Each page lists rules Claude has gotten wrong and Andrew's lessons. Append to the page at the end of every coaching session and commit.
+- Ark Nova: `boardgames/ark-nova.md` opens with the reply format and hard rules; follow them every turn. Use `python3 boardgames/arknova.py plan "<order>" <steps>` for card order, X-tokens and break/hand-limit checks. For a coaching chat, a sparse clone is enough: `git clone --depth 1 --filter=blob:none --sparse https://github.com/whatwhatmeow/mtg-data && git -C mtg-data sparse-checkout set boardgames`.
 
 ## Committing
 - Andrew is new to GitHub: commit and push to `main` yourself; don't hand him branches or pull requests.

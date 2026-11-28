@@ -1,114 +1,243 @@
-# Ark Nova (with Marine Worlds)
+# Ark Nova (with Marine Worlds) — coaching system
 
-Played on Board Game Arena, usually 2-player against The Professor. Compiled 2026-11-16 from the coaching chats of Oct 22 to Nov 16.
+Played on Board Game Arena, 2-player (opponents so far: The Professor, MegsG).
+Rebuilt 2026-11-28 from Andrew's games (Oct 22 to Nov 28) plus ~40 strategy sources (list at the bottom).
 
-## Before giving any advice
+**How to use this page.** Read sections 1 and 2 before the first reply of a game. Use section 3 for rules
+questions, 4 to 6 for decisions. Do turn math with `python3 boardgames/arknova.py` (card order, X-tokens,
+break track, hand-limit warning) instead of by hand.
 
-- Ask for a screenshot instead of guessing map layout, money, hand or card costs.
-- Read the card text. If an icon or number isn't legible, say so and ask Andrew to hover it. Do not fill gaps from memory.
-- Plan the whole turn sequence (which action moves to which slot), not one card at a time.
+---
 
-## Rules Claude got wrong
+## 1. Response protocol (every reply)
 
-- **Icons under a card's cost are play requirements**, not icons the card gives. The Lynx needs 2 Europe icons already in the zoo.
-- **Continent icons were misread** (the Reindeer is Americas, not Europe). Confirm the icon before building a plan on it.
-- **Yosemite's tiers count animal size**, not number of icons.
-- **Water adjacency**: some builds and animals require it; check before recommending a placement.
-- **Longcomb Sawfish needs a sea animal already in the zoo.**
-- **Enclosure sizes were misread** (Bald Eagle). Read the size off the card.
-- **Extra Shift** was explained wrong; read the bonus text.
-- **Invented rules**: a discount that didn't exist, a strength rule from a different game, "the aquarium is full" when it wasn't, and a wrong cost for a Clever animal. If a rule isn't on the card or in the rulebook, don't state it.
-- **Action card text** (Boost, multipliers, strength thresholds on alternate action cards) was misread several times. Re-read the actual card each game; the Marine Worlds alternates differ.
-- **A standard enclosure holds one animal.** Put a big animal in a big enclosure; don't spend build strength on an enclosure smaller than the strength allows unless there's a reason.
+Andrew is on a phone with a BGA turn clock. Keep replies short. Order:
 
-## Lessons learned
+```
+CHECK  You: $ · X · workers · appeal/CP/rep · hand n/limit · cards slot1→5
+       Opp: $ · X · appeal/CP · what they're racing for
+       Map: free enclosures + sizes (or ASK if unsure)
+       Break: n/9 → who can trigger it next; my discard pick if over the limit
+       Display: cheap/release/deny cards in my reputation range
+MOVE   Action @ slot (+X) → exact play, cost, money left, card order after
+NEXT   1–2 turns, only if asked or if the move sets them up
+FLAG   anything I can't read → "hover X"
+```
 
-- **Start Association early.** The worst advice so far was "Association doesn't advance the race" on turn one. Get a partner zoo or university in the first few turns and support the first conservation project by about conservation 2 to 5. A late first project (around turn 20) was judged the costliest call of that game.
-- **Conservation wins.** Losses came from trailing on conservation while holding an appeal lead that couldn't cover it. Early conservation points also bring track bonuses and income.
-- **Race for the project tiers that matter.** Holding a project for a tier the opponent then takes costs a lot; so does reaching five categories on Species Diversity second.
-- **Open with cheap animals in standard enclosures.** A 10-coin aquarium for a 21-coin fish meant three or four actions per animal for the first third of the game.
-- **Sponsors-for-cash turns are a trap.** Each one scores nothing and usually triggers the break. Andrew triggered 4 of 5 breaks in one game.
-- **Get reputation up** so the third action upgrade arrives.
-- **First upgrade**: Association or Animals before Sponsors, unless the plan is built on Sponsors income.
-- **X-tokens over an unused worker** late in the game.
-- **Don't take a card only to deny it** unless the opponent clearly wants it. Exception from strong players: point-bomb or key animals (tigers, panda, elephants, eagles, rhinos, sun bear) are worth denying.
-- **Drawing cards at a conservation milestone** has beaten taking coins.
-- **Action efficiency beats best-move-per-turn.** Andrew's own orderings were often better: build before breaking for Sponsors money; Cards over Animals to avoid a costly discard; a project with better points per action over a low tier.
-- **Combine Cards and Sponsors into one plan** (draw, then discard the unused cards for income) rather than judging each card alone.
-- **Build own projects** (Yosemite did the job) when behind on conservation.
-- **Final turn**: stack Association options (university, reputation, donation) for the last conservation points.
-- **Drafting action cards**: community tier lists exist (TierMaker, Meeple Mountain); check them before recommending. On X-token-heavy maps the X-token trade Sponsors card is better than first credited.
+Hard rules (each one cost a game or a scolding):
+1. **Never state a rule or card effect that isn't on the card or in section 3.** If unsure, say so and ask him to hover.
+2. **Never assume enclosure occupancy or size from a screenshot.** Occupied vs empty is hard to see; ask.
+3. **Read the card name along the bottom of BGA action cards**, not the icon (Sponsors `@` and Association
+   person icons were swapped for several turns once).
+4. **Before any move that advances the break, check his hand size against the limit and name the discard.**
+5. **Read both boards every turn.** Opponent appeal/CP jumps were missed for several turns once.
+6. **Scan the display every turn** for cheap animals that fit a release project in hand or in play.
+7. **A choice prompt ("size 2 enclosure or 5 money?") is a reward choice, not a map fact.**
+8. **Run the card-order script for any multi-turn plan.**
+9. **Andrew's own sequencing has repeatedly beaten mine.** When he proposes a line, check it on its merits
+   before offering an alternative; say plainly when his is better.
 
-## Game of Nov 26-28 2026 (Caves map, lost badly to The Professor)
+---
 
-Andrew judged his own play solid and Claude's advice the main cause of the loss. Claude's errors:
+## 2. Andrew-specific lessons (from his games)
 
-- **Swapped the Sponsors (@) and Association (person) icons** on the BGA action cards for several turns. Read the card name along the bottom, not the icon.
-- **Said a placed animal can't move.** Building a reptile house, large bird aviary or aquarium lets you move a fitting animal into it from a standard enclosure.
-- **Planned animals with no space to put them.** On the Caves map Andrew could only build size 2 or smaller (plus a petting zoo) until Build was upgraded. The Muriqui and Macaque sat in hand most of the game. **Check the map for a legal enclosure of the right size before recommending an animal or a build.**
-- **Ignored the opponent's board for several turns** and missed his appeal jumping 9 to 21 and conservation reaching 10. Read both boards every turn.
-- **Kept proposing plans Andrew had to correct**: playing the Research project for its bottom tier (it opens the 4- and 3-point tiers to the opponent; a project can only be supported once per player), cash turns that set up the opponent's Sponsors II break trigger, and a university he already had.
-- **Card-order arithmetic was sloppy.** The used card goes to slot 1 and only the cards to its left shift up.
+- **Conservation early wins; late first project lost two games.** First project by the 2nd break.
+- **Release projects are the engine** (The Professor won by releasing herbivores). Check release projects
+  from turn one; plan cheap or iconic animals to release; scan the display for them.
+- **Cramped maps (Caves): Build upgrade first.** Get space before big animals.
+- **No cash-only Sponsors turns just to make exact change** — unless it enables a 2-animal turn, triggers
+  a break that pays him more, or is the only productive move (all three happened Nov 28 and were right).
+- **When the opponent leads appeal, break income favours them** — slow the break. Exception: a
+  "conservation point every break" reward (Map A) makes each break worth more to him; push it.
+- **Before a cash Sponsors turn, check whether it hands the opponent the break** (their Sponsors II pays 2x).
+- **Keep exception animals** (eagles, rhinos, sun bear, panda, elephants, tigers): point bombs, worth keeping
+  or denying. But don't hold an eagle with no plan for its enclosure.
+- **Hiring a second Association worker at strength 5** was right.
+- **Reputation bonuses can deliver an upgrade faster than conservation 2** (rep 5 gave Animals II on Nov 28).
 
-Lessons:
+Recent results: lost badly to The Professor on Caves (Nov 26-28); beat MegsG 126-98 on Map A (Nov 28).
 
-- **On a cramped map, the Build upgrade comes first.** Get the space before collecting big animals.
-- **First conservation point came about 30% into the game; his came in the first third.** Same lesson as before: conservation early.
-- **Hiring a second Association worker at strength 5** was Andrew's call and was right.
-- **Before a cash Sponsors turn, check whether it puts the break within reach of the opponent's Sponsors II** (break X, gain 2X).
-- **When the opponent leads appeal, break income favours him.** Stop pushing the break.
-- **How the Professor won (his own words):** he released herbivores into the wild, each carrying +1 conservation, and snowballed into the conservation rewards. Strong players rate releasing highly. Claude never suggested it. Next game, check the release-into-the-wild projects from turn one and plan cheap animals that can be released.
-- **His sponsor that rearranges enclosures** let him fix placement mistakes. Watch for sponsors like that.
+---
 
-## Strategy from strong players (researched 2026-11-28)
+## 3. Rules quick reference (rulebook-checked)
 
-Sources: BGA Ark Nova tips wiki, BGA forum thread "I was 300 ELO for 300 games. Now I'm 500 ELO" and replies, Zatu "Tips and Tricks" and "Tactics part 2", the "5 Beginner Mistakes" video, a 2026 strategy-blog post on the first three rounds.
+**Action cards.** Strength = slot (1 left … 5 right). Used card → slot 1; only cards to its left shift
+right one. X-token = +1 strength each (spend before the action, max 5 held). Any card can instead be used to
+take 1 X-token (goes to slot 1). Upgrade flips I→II, effective from the next action; each card once. Base
+game: at most 4 of 5 upgraded (Caves map allows the 5th).
 
-**Units.** Ark Nova has no formal rounds. A *turn* is one action card. Guides use *round* loosely, usually for the stretch between two breaks (sometimes for one turn each). Read timing advice as "by break N", not "by turn N": break pace depends on both players. Zatu's "large animals around turn 4" is really "after a break or two of income".
+| Card | Side I | Side II |
+|---|---|---|
+| Animals | play 0/1/1/1/2 animals at strength 1-5 (BGA table) | 1/1/2/2/2; also from display in rep range (+folder cost); strength 5: +1 rep first; enables "Animals II" animals |
+| Cards | draw 1/1/2/2/3, discard 1/-/1/-/1 at strength 1-5; strength 5 may snap 1 instead; **break +2** | take from display in rep range and/or deck; snap from strength 3; rep can pass 9; **break +2** |
+| Build | 1 building, size ≤ strength; kiosk, pavilion, standard enclosure, petting zoo | several *different* buildings, total size ≤ strength; adds reptile house + large bird aviary; can build on II-locked spaces |
+| Sponsors | 1 sponsor of level ≤ strength, **or** break +X and gain X money | several sponsors, sum of levels ≤ strength+1; display within rep range (+folder cost); cash = break +X, gain **2X** |
+| Association | exactly 1 task | several *different* tasks, total value ≤ strength, + max 1 donation (needs ≥1 task, no worker) |
 
-### Agreed across sources (treat as how the game works)
+**Association.** Task values: +2 reputation = 2, partner zoo = 3, university = 4, conservation project = 5.
+**Each task needs 1 worker (2 if you already have a worker on that task this round).** Workers return at
+breaks. Partner zoos: max 2 on side I (3rd/4th need II); each matching continent icon on an animal = −3
+cost; partner zoos count as icons for requirements and projects. Universities count as research icons; one
+raises hand limit to 5. Donation costs rise across the shared track (about 2, 5, 7, 10, then 12).
 
-- **It's a race.** The game ends when appeal and conservation meet. Gain both faster, then end it. Don't over-optimize.
-- **Early conservation is worth more than it looks.** Bonus spaces go to whoever gets there first. First project before the 2nd or 3rd break. Spread bottom-tier support across several projects. Regional projects: take 2 or 5 (4 gives only 3). CP cubes leaving the income space pay at every break.
-- **Releasing is the big engine.** 1 CP is about 3 appeal (Lynx: -2 appeal, +4 CP = net +10). Iconic and cheap low-appeal animals are the best releases, and the enclosure comes back. Check release projects from turn one.
-- **Animal pacing:** cheap, then medium, then expensive. Avoid a zoo of low-appeal small animals; a cheap opener before the first break is fine.
-- **University or partner zoo early,** before the opponent. Asia is the default. Each matching icon is -3 cost.
-- **The break is a weapon.** Strong players trigger over half of them, especially early, to force discards. Before triggering, check each player's money, unused workers and hand size.
-- **Don't overbuild or hoard cards.** 2 money per space; extra empty enclosures waste money; a break can wipe a big hand.
-- **Smaller agreed points:** strength-5 action then boosted strength-5 action is a big burst; one or two kiosks next to many structures; once someone is around 50-60 and a break hits, about three or four moves are left, so play points, not draws.
+**Conservation projects.** Need Association strength 5. Place a token on a fulfilled tier; you get the
+reward, and the cube you lift from your zoo map unlocks that space's bonus (some pay every break). One tier
+per project per player. In 2p, neutral tokens block some tiers. Country projects: tiers 2/4/5 pay 2/3/5
+CP, so take 2 or 5, not 4.
 
-### Contested (playstyle, pick per game)
+**Release into the wild** (release project cards): discard an animal *in your zoo* with the required icon,
+whose standard enclosure is the size the tier shows; lose its appeal; flip the smallest qualifying enclosure
+back to empty; gain the reward. Tiers count **animal size**, not icons.
 
-- **Snap vs blind draw.** BGA wiki: snap, avoid blind draws. Zatu: drawing at strength 3-4 gives variety. Nobody recommends a blind draw at strength 2.
-- **First upgrade.** Zatu: Association first. BGA wiki: Animals or Sponsors safest, Association usually last. Forum veterans: try the 2-CP worker and the Sponsors upgrade instead of Build or Association. Map overrides all of this (Build first on cramped maps like Caves).
-- **Income.** "Income is king" (500-ELO poster) vs "income isn't as big a deal as people think" (replies). Two archetypes: income engine (appeal early, kiosks, expensive animals) vs lean tempo (Sponsors upgrade, sponsors make money, associate often, push breaks).
-- **Worker from the first CP milestone.** One player says opponents punish it; others take it every game, and say it's hard to punish when taken at 2 CP instead of a card upgrade.
-- **Opening shape.** One blog says Cards and Association in rounds 1-3, Animals and Build second. Read per-turn, that's just "Association in the first few turns"; read per-break, it's a third of the game and clashes with the sprint consensus.
+**Placement.** Animal needs: conditions under the cost (play requirements, not icons it gives), money on hand,
+an **empty standard enclosure of at least its size** meeting rock/water adjacency. One animal per standard
+enclosure. Petting zoo animals only in the petting zoo (size 3). Reptile house and large bird aviary (size 5,
+one each, Build II): when built, may move fitting animals in once, freeing a standard enclosure.
+First building touches the map edge; later ones touch existing buildings. Covering placement bonuses pays
+immediately. Covering every buildable space = +7 appeal.
 
-## Game of Nov 28 2026 (Map A, beat MegsG 126 to 98)
+**Kiosks/pavilions.** Kiosks need 2 empty spaces between each other; pay 1 per adjacent unique building,
+special enclosure, occupied standard enclosure or pavilion at each break. Pavilion: +1 appeal once.
 
-Andrew won on his own calls; he bailed on Claude's advice late in the game. Claude's errors:
+**Reputation.** Display range = cards in folders at or below your rep folder; Animals II / Sponsors II /
+Cards II / Association II project-play from display pay the folder number extra. Above 9 needs Cards II.
+Track bonuses include an action upgrade (5) and a worker (8). At 15, extra rep becomes appeal.
 
-- **Missed the hand limit before a break.** Break at 7/9, Andrew holding 5 cards over the limit, and Claude cheered a cash Sponsors turn without warning. The break forced him to discard Bavarian Forest (the release project the draft was built around).
-- **Misread the map repeatedly.** Assumed free enclosures that weren't there, missed ones that were, and treated a reward choice ("size 2 enclosure or 5 money") as a map read.
-- **Missed a cheap release animal in the display**: Common Wall Lizard (4 coins, size 1, reptile) for Sea Cave, while planning around a 14-coin Chameleon.
-- **Forgot each Association task needs its own worker** (Association II allows several different tasks, one worker each).
-- **Misread Bavarian Forest** as an icon-count project; it was a release project. Andrew caught it in the draft.
-- **Pushed a kiosk** Andrew rightly rejected.
+**Conservation track.** 2: upgrade OR extra worker. 5 and 8: 5 money or a unique bonus tile.
+**10: first player to reach it makes everyone discard one Final Scoring card.** (If nobody reaches 10,
+discard one before final scoring.) Final scoring card max 4 CP.
 
-Lessons:
+**Break** (track full; trigger finishes their turn): trigger gets 1 X-token → everyone discards to hand limit
+(3, or 5 with the university) → remove multiplier/venom/constriction tokens → workers return, partner zoos and
+universities refill → 2 lowest-folder display cards discarded, display slides and refills → income: appeal-track
+money + kiosks + income bonuses → reset track.
 
-- **Before any action that moves the break, check hand size against the limit**, and name the card that would be discarded.
-- **Read the display for cheap release animals every turn**, not just the hand.
-- **A "conservation point every break" reward flips the break rule**: push the break even when the opponent leads appeal.
-- **Andrew's sequencing beat Claude's again**: Cards first to put Build at strength 5 for a size-5 enclosure; a 3-coin Sponsors turn to afford two animals; keeping the Golden Eagle (exceptions list).
-- **Reputation-track bonuses can deliver an upgrade** faster than the conservation milestone.
-- **When Andrew asks for an exact read, list what's on screen line by line** and flag what can't be read (occupied vs empty enclosures are hard to tell in screenshots: ask).
+**Game end.** When your appeal and conservation counters share a scoring area or cross. On your turn: everyone
+else gets one more turn, you don't. During a break: everyone gets one more. Score = appeal minus the target
+appeal at your CP counter; ties → most projects supported.
 
-## Open habits to fix
+**Marine Worlds alternates** (draft 2 of 4, replace base cards): read the actual card every game. Known effects:
+Animals 1 ignore a condition when playing 1 instead of 2; Animals 3 cheaper first animal (I) / pay +2 for +1
+appeal (II); Association 2 hire a worker instead of a project (I) / extra workers cut task value by 2 (II);
+Association 3 X-token if strength exceeds the task (I) / X-tokens cut donation cost (II); Association 4
+Determination at strength 5 (I) / draw instead of donating (II); Build 1-2 extra pavilion/kiosk; Build 3
+strength X+1; Build 4 build on rock/water; Cards 1 keep all drawn; Cards 2 digging; Cards 3 snap at lower
+strength; Cards 4 Clever (any card to slot 1); Sponsors 1 trade X-token ↔ 5 money; Sponsors 2 +3/+5 money
+whenever it pays; Sponsors 3 discard cards for 4 money; Sponsors 4 snap/play sponsors cheaply.
+Extra Shift returns 1 worker. Sea animals need aquariums next to water.
 
-1. Association in the first few turns.
-2. No cash-only Sponsors turns to set up exact-coin plays.
-3. (Claude) Check map space and both boards before every recommendation.
-4. Look for release projects every game, and plan cheap or iconic animals to release.
-5. (Claude) Open every recommendation with the check: map (free enclosures and sizes), both boards (money, appeal, conservation, workers), break distance plus hand size against the limit. Then the move.
+---
+
+## 4. Decision rules by phase
+
+**Shared targets.** Game is a race to ~100 points; competitive games run 25-35 turns each (6-7 of each action).
+Score per action: Animals and Association highest, Sponsors next, Cards/Build give little directly.
+1 CP ≈ 3 appeal (more past 10 CP). Animals cost roughly 8 money per CP-equivalent.
+
+**Draft / opening hand (keep 4 of 8).** Keep 1-2 sponsors + 2-3 animals you can play early, plus any release
+project or project that matches the base projects. Prefer cards that fit the base projects and the map.
+Expect to snap one card early. Final scoring cards: keep the one you can steer with your own actions
+(Favorite Zoo = reputation) over ones that depend on out-counting the opponent.
+
+**Early (to the 2nd break).**
+- Get appeal to ~12 fast: one or two cheap/medium animals before the first break. Pace: cheap → medium → expensive.
+- One Association in the first few turns: university (hand limit 5 / reputation) or a partner zoo that matches
+  animals in hand. Asia is the default zoo. Be first to the good one.
+- First conservation project by the 2nd break; support bottom tiers of several projects; spread out.
+- Build ahead modestly (size 2-3 enclosures), cover money/card placement bonuses; 1-2 well-placed kiosks.
+- Break often while poor: cash Sponsors and Cards both push it. Sell or discard dead cards rather than hold them.
+
+**Upgrades (contested — pick per game).** Near-universal: Animals early (reputation, two animals, display).
+Then Sponsors or Cards. Association: some strong players skip it (the 2-CP worker replaces it); others rate it
+higher in 2p because of cheap donations. Build first only on cramped/bonus-heavy maps (Caves, Silver Lake,
+Ice Cream Parlours, Hollywood Hills). Don't chase all four upgrades if breaks + projects are faster.
+
+**Mid game.**
+- Each break: spend all money on animals, refill animals, build for them, Association once or twice, one synergy sponsor.
+- Release when a matching project is available: iconic or cheap low-appeal animals are best (the enclosure comes back).
+- Snap vs draw: snap a card that fits now or that the opponent clearly needs; otherwise draw at strength 3-4.
+  Don't fish blindly at strength 2.
+- Donations: first three are good value; 7 for a threshold; 10-12 only with leftover money.
+
+**Breaks — decide every time the track is within one action of full:**
+- Who can trigger it next (their Cards/Sponsors slots)?
+- Each player's money, unused workers, hand vs limit.
+- Who earns more income (appeal + kiosks + bonuses)?
+- Trigger it when the opponent has spent workers and money or must discard; avoid it when you still have
+  unused workers or are over your limit. The trigger also gets an X-token.
+
+**Late game / closing.**
+- When someone is ~50-60 points and a break hits, expect only 3-4 more turns: play points, not draws or builds.
+- Have enclosures ready and X-tokens to make Association hit 5; stack the final turn (university/reputation/
+  donation/project).
+- When ahead, end it fast: 70 → 100 can take a few turns. A 30-point deficit isn't decisive.
+- Strength-5 action then X-boosted strength-5 action is the classic burst.
+
+**Opponent watch.** Display cards they need (deny with draws/rep-range grabs rather than spending a snap);
+which project tiers they can reach first; whether their Sponsors/Cards sit in slots 4-5 (break threat).
+
+---
+
+## 5. Contested points (playstyle, pick per game)
+
+- **Income engine vs lean tempo.** "Income is king" vs releasing-often low-income lines that still win.
+- **Association upgrade:** traditional and still wins vs "rarer and rarer; take the 2-CP worker and Sponsors II".
+- **Snap vs draw:** BGA wiki says snap and avoid random draws; Zatu says draw at 3-4 for variety.
+- **Eagles/sun bear:** point bombs via extra actions vs "contextual; don't reserve space or hold one blindly".
+- **Universities vs partner zoos first:** Zatu prefers universities unless a continent is vital to the hand.
+
+---
+
+## 6. Map notes
+
+- **Map A:** start forced to bottom-left prebuilt enclosure; conservation point each break bonus option.
+- **Map 0:** like A without prebuilt start.
+- **Observation Tower (1):** no CP-per-break; tower adjacency +appeal.
+- **Silver Lake (3):** strongest early money (refunds on enclosures).
+- **Commercial Harbour (4):** sell a card per turn for 3 once adjacent.
+- **Research Institute (6):** ignore one animal requirement (not size, water/rock or cost).
+- **Ice Cream Parlours (7), Hollywood Hills (8):** free kiosks / sponsor search; Build upgrade worth it.
+- **Caves (11):** only size ≤2 builds until Build II; store powerful animals for income; can flip a 5th card.
+- **Artificial Intelligence (12):** early project + worker unlock map bonuses; Sponsors upgrade.
+- **Drawing Board (13):** fill quadrant by quadrant; rush the finish.
+- **Lagoon (14):** person sponsors early; position for Shark Attack/Wave spaces.
+
+---
+
+## 7. Game log (condensed)
+
+**Nov 26-28, Caves, lost badly to The Professor.** Claude swapped Sponsors/Association icons, said placed
+animals can't move (reptile house/aviary/aquarium can take them), planned animals with no legal enclosure
+(size ≤2 until Build upgrade), ignored his board as appeal went 9→21 and CP to 10, proposed lines Andrew had to
+correct (bottom-tier Research project, cash turns feeding his Sponsors II break, a university he already had),
+and botched card-order arithmetic. He won by releasing herbivores carrying +1 CP each. His enclosure-rearranging
+sponsor fixed placement mistakes.
+
+**Nov 28, Map A, beat MegsG 126-98.** Andrew's calls won it: Cards first to put Build at 5 for a size-5
+enclosure; 3-coin Sponsors to afford two animals; kept the Golden Eagle; spotted Sea Cave as a release project;
+took CP-every-break. Claude missed the hand limit before a break (lost Bavarian Forest), misread the map
+repeatedly, missed a 4-coin Common Wall Lizard release, forgot one worker per Association task, misread
+Bavarian Forest as an icon project, and pushed a kiosk he rejected.
+
+**Earlier games (Oct 22 - Nov 16).** Rules Claude got wrong: icons under a card's cost are requirements;
+continent icons misread (Reindeer = Americas); Yosemite tiers count animal size; water adjacency; Longcomb
+Sawfish needs a sea animal in the zoo; enclosure sizes misread (Bald Eagle); Extra Shift misexplained;
+invented discounts/rules; alternate action card text misread. Lessons: start Association early; trailing on
+CP with an appeal lead lost; race for project tiers that matter; cheap animals in standard enclosures first;
+sponsors-for-cash turns triggered 4 of 5 breaks once; drawing cards at a CP milestone beat coins; combine
+Cards and Sponsors into one plan; build own projects when behind on CP; final turn stack Association options.
+
+---
+
+## Sources (researched 2026-11-28)
+
+Rules: Feuerland/Capstone rulebook (EN, 2022); BGA game help and rules summary; Marine Worlds glossary.
+Strategy: BGA "Tips arknova" wiki; BGA forum threads — "I was 300 ELO for 300 games, now 500" (+replies),
+"Winning strategy for 2 players?", "I lose a lot" (turn-count and action-value thread), "Cards or Association
+upgrade?", "2p/arena tips?", "Eagles in arena play", "Balance reflections", "Unsuccessful player seeking hints",
+"Favorite strategy", "Strategy help - opponent prediction", "Observation tower OP combination"; Zatu "Tips and
+Tricks", "Tactics part 1/2", "Maps review", "Map Pack 2 review", "Celebrating Ark Nova"; "5 Beginner Mistakes"
+video notes; BGG threads (overview, new-player five steps 2025, thoughts after 20 plays, first-game advice);
+Steam discussion on Association workers; Opinionated Gamers review; Erik Twice on scoring; Gaming Trend,
+Board Game Quest, Meeple Mountain, Zatu and Tabletop Gaming Marine Worlds reviews; Direwolf Digital Ark Nova
+Digital articles; board-game.co.uk tips; Wikipedia.
