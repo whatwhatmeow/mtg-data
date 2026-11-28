@@ -1,246 +1,5 @@
 {
- "adds": [
-  {
-   "name": "Winds of Abandon",
-   "status": "planned",
-   "why": "Nov 25, 2026 house pick for every white S-B deck. 2 mana: exile one creature you don't control; overload {4}{W}{W}: one-sided exile wipe, so Azor's Elocutors keeps its filibuster counters and her birds stay. Opponents get basics, which Kynaios and Tiro already hands out. About $5-8 (Mystical Archive printing is cheapest). Cut not chosen."
-  },
-  {
-   "name": "Approach of the Second Sun",
-   "status": "added",
-   "why": "Win con #1. Replaced Sphere of Resistance (it taxed her own 7-mana win con). Arrived (confirmed Nov 23, 2026)."
-  },
-  {
-   "name": "Insurrection",
-   "status": "added",
-   "why": "Win con #2. Replaced Unwind."
-  },
-  {
-   "name": "Narset, Parter of Veils",
-   "status": "added",
-   "why": "Game Changer. Replaced Inexorable Tide."
-  },
-  {
-   "name": "Mystic Remora",
-   "status": "planned",
-   "why": "Optional draw engine that isn't a Game Changer."
-  },
-  {
-   "name": "Felidar Sovereign",
-   "status": "added",
-   "why": "Win con: win at your upkeep with 40+ life."
-  },
-  {
-   "name": "Expropriate",
-   "status": "added",
-   "why": "Win con: council vote for extra turns or stealing permanents. Replaced Fated Retribution."
-  },
-  {
-   "name": "Crackle with Power",
-   "status": "planned",
-   "why": "Out for now (Nov 3): removal/finisher rather than a win con. Can return as flexible removal."
-  },
-  {
-   "name": "Dovin's Veto",
-   "status": "added",
-   "why": "Owned. Can't-be-countered noncreature counter. Replaced Shadowbringers."
-  },
-  {
-   "name": "Dovin, Architect of Law",
-   "status": "added",
-   "why": "Owned. Life, card draw, creature lock. Replaced Ral, Storm Conduit."
-  },
-  {
-   "name": "Aven Mindcensor",
-   "status": "added",
-   "why": "Owned. Flash bird; opponents search only the top four. Replaced Akroma's Will."
-  },
-  {
-   "name": "Cyclonic Rift",
-   "status": "added",
-   "why": "Owned. Game Changer. Replaced Gifts Ungiven to stay at 3 Game Changers."
-  },
-  {
-   "name": "Azor's Elocutors",
-   "status": "added",
-   "why": "Owned. Filibuster win con, on theme. Replaced Flux Channeler."
-  },
-  {
-   "name": "Cloudsteel Kirin",
-   "status": "added",
-   "why": "Owned. Can't-lose equipment. Replaced Authority of the Consuls."
-  },
-  {
-   "name": "Faeburrow Elder",
-   "status": "added",
-   "why": "Owned. Mana creature. Replaced Kodama's Reach."
-  },
-  {
-   "name": "Fabled Passage",
-   "status": "added",
-   "why": "Owned. Replaced Thriving Heath."
-  },
-  {
-   "name": "Azorius Signet",
-   "status": "added",
-   "why": "Owned. Replaced Thriving Isle."
-  },
-  {
-   "name": "First Family",
-   "status": "added",
-   "why": "Owned. Instant draw X, gain X. Replaced Growth Spiral."
-  },
-  {
-   "name": "Fact or Fiction",
-   "status": "added",
-   "why": "Owned. Replaced Negate (Negate later back in for Counterspell)."
-  },
-  {
-   "name": "Dovin's Dismissal",
-   "status": "added",
-   "why": "Owned. Replaced Naya Charm."
-  },
-  {
-   "name": "Fall of the Gavel",
-   "status": "added",
-   "why": "Owned. Counter + 5 life. Replaced Rewind."
-  },
-  {
-   "name": "Talisman of Conviction",
-   "status": "planned",
-   "why": "Out Nov 23, 2026 for Arcane Signet: R/W only, and its damage removes Elocutors counters and costs Felidar life. Bench option."
-  },
-  {
-   "name": "Arcane Signet",
-   "status": "added",
-   "why": "Nov 23, 2026. Back in for Talisman of Conviction: 2-mana rock for all four colours with no damage. Was cut Nov 3 for Spider-Woman; check whether her copy is sleeved in another deck, or buy one."
-  },
-  {
-   "name": "Rule of Law",
-   "status": "added",
-   "why": "Owned. One spell per turn. Replaced Expressive Iteration."
-  },
-  {
-   "name": "Ivory Tower",
-   "status": "added",
-   "why": "Owned. Lifegain for Felidar. Replaced Simic Signet."
-  },
-  {
-   "name": "She-Hulk, Jade Defender",
-   "status": "added",
-   "why": "Owned. Replaced Orzhov Advokist."
-  },
-  {
-   "name": "Gleaming Bastion",
-   "status": "added",
-   "why": "Owned. Replaced Seaside Citadel."
-  },
-  {
-   "name": "Spire Garden",
-   "status": "added",
-   "why": "Owned. Replaced Thriving Bluff."
-  },
-  {
-   "name": "Vineglimmer Snarl",
-   "status": "added",
-   "why": "Owned. Replaced Thriving Grove."
-  },
-  {
-   "name": "Cascade Bluffs",
-   "status": "added",
-   "why": "Owned. Replaced Path of Ancestry."
-  },
-  {
-   "name": "Ledger Shredder",
-   "status": "added",
-   "why": "Owned. Bird Advisor (bird lawyer). Replaced Ponder."
-  },
-  {
-   "name": "Aven Interrupter",
-   "status": "added",
-   "why": "Owned. Bird Rogue flash flier. Replaced Noble Hierarch."
-  },
-  {
-   "name": "Overrule",
-   "status": "added",
-   "why": "Owned. Replaced Arcane Denial."
-  },
-  {
-   "name": "Counterspell",
-   "status": "planned",
-   "why": "Temporarily out: Negate is in its slot. Swap back when available."
-  },
-  {
-   "name": "Stock Up",
-   "status": "added",
-   "why": "Owned. Replaced Crackle with Power."
-  },
-  {
-   "name": "Spider-Woman, Stunning Savior",
-   "status": "added",
-   "why": "Owned. Opponents' creatures and artifacts enter tapped. Replaced Arcane Signet."
-  },
-  {
-   "name": "Dovin's Acuity",
-   "status": "added",
-   "why": "Owned. Replaced Sylvan Library (not owned)."
-  },
-  {
-   "name": "Azorius Charm",
-   "status": "added",
-   "why": "Owned. Replaced Render Silent."
-  },
-  {
-   "name": "Beast Within",
-   "status": "planned",
-   "why": "Her only answer to a land such as Tom's Maze's End; could return for a flexible slot."
-  },
-  {
-   "name": "Austere Command",
-   "status": "added",
-   "why": "Owned (spare). Modal wipe that spares her enchantments. Replaced Cleansing Nova."
-  },
-  {
-   "name": "Ghostly Prison",
-   "status": "added",
-   "why": "Arrived Nov 7."
-  },
-  {
-   "name": "Sphere of Safety",
-   "status": "added",
-   "why": "Arrived Nov 7."
-  },
-  {
-   "name": "Sol Ring",
-   "status": "verify",
-   "why": "To buy a second copy. Stays in the list."
-  },
-  {
-   "name": "Grand Abolisher",
-   "status": "added",
-   "why": "Arrived (Nov 23, 2026). Opponents can't cast spells or activate artifact/creature/enchantment abilities on her turn. Replaced Kutzil, Malamet Exemplar."
-  },
-  {
-   "name": "Chromatic Lantern",
-   "status": "added",
-   "why": "Owned. Replaced Oath of Teferi."
-  },
-  {
-   "name": "Damning Verdict",
-   "status": "added",
-   "why": "Nov 23, 2026 (History of Heroes kit). Destroy all creatures with no counters; spares Azor's Elocutors once it has filibuster counters; on theme. Replaced Time Wipe (her weakest wipe)."
-  },
-  {
-   "name": "Lassoed by the Law",
-   "status": "added",
-   "why": "Nov 23, 2026. O-Ring-style exile of any opponent's nonland permanent plus a 1/1. Replaced Naturalize (artifact/enchantment only). Takes the slot Sylvan Reclamation was pencilled for."
-  },
-  {
-   "name": "Sylvan Reclamation",
-   "status": "planned",
-   "why": "From the Token Triumph rip; was pencilled for Naturalize's slot, now taken by Lassoed by the Law. Bench option."
-  }
- ],
+ "adds": [],
  "bracket": "High Bracket 3",
  "bracketGoal": "3 Game Changers · must hold up in Bracket 4",
  "cards": [
@@ -640,12 +399,271 @@
   "Nov 23, 2026 (pending, not made yet): History of Heroes kit swap, Damning Verdict in for Time Wipe. Keep Austere Command: it is the stronger card, since she picks what dies (big creatures only, or everything while sparing her own enchantments) and it also hits artifacts and enchantments. Time Wipe is her weakest wipe (Supreme Verdict is cheaper and can't be countered). Damning Verdict fits the lawyer theme and spares Azor's Elocutors once it has filibuster counters; Time Wipe could only bounce it, losing the counters. Downside: it misses creatures with counters (Hydras, Miles/Beta Ray Bill).",
   "Nov 23, 2026 card-draw options (draw is still the main gap): Doctor Strange, Master of Magic draws each turn she casts a noncreature spell. The kit copy went to Crystal and Lawyer is next in line, so a second copy is worth considering. Collective Effort could replace Naturalize (enchantment + big creature in one card), but the Token Triumph rip already slots Sylvan Reclamation into that slot.",
   "Nov 23, 2026: Approach of the Second Sun and Grand Abolisher both arrived. Grand Abolisher in for Kutzil, Malamet Exemplar (Kutzil out of the list; unsleeve it). Still 3 Game Changers. Still pending: Damning Verdict for Time Wipe; optional Lassoed by the Law for Naturalize (bench option, not added).",
-  "Nov 23, 2026: Arcane Signet in for Talisman of Conviction (all four colours, no damage to Elocutors or Felidar life). Unsleeve Talisman. Check whether her Arcane Signet is sleeved in another deck; buy one if needed. Mana: 35 lands + Sol Ring, Arcane Signet, Azorius Signet, Chromatic Lantern, Faeburrow Elder, Birds of Paradise, Cultivate."
+  "Nov 23, 2026: Arcane Signet in for Talisman of Conviction (all four colours, no damage to Elocutors or Felidar life). Unsleeve Talisman. Check whether her Arcane Signet is sleeved in another deck; buy one if needed. Mana: 35 lands + Sol Ring, Arcane Signet, Azorius Signet, Chromatic Lantern, Faeburrow Elder, Birds of Paradise, Cultivate.",
+  "Nov 28 VERSION RESET: three versions — Main (this list, her sleeved deck), Upgrade and Ideal. Old planned adds cleared (Winds of Abandon, Counterspell, Beast Within and Mystic Remora moved into versions; Sylvan Reclamation, Talisman of Conviction and Crackle with Power stay on the bench as owned). Second Sol Ring dropped: the house has spares.",
+  "Flag: 4 lands in this list aren't ticked on her sleeved checklist: Bountiful Promenade, Port Town, Seachrome Coast, Razorverge Thicket. Tick them if they're in the deck, or tell Claude what's in those slots.",
+  "GAME CHANGER SWAPS (same 3 on every version; to go down to Bracket 2): Grand Arbiter Augustin IV -> Lavinia, Azorius Renegade ($0.30), Cyclonic Rift -> Aetherize ($0.33), Narset, Parter of Veils -> Teferi, Time Raveler ($4.99)."
  ],
  "order": 10,
  "owner": "Wife",
  "source": "as pasted Oct 22, 2026 (a version of her list)",
  "target": 100,
  "themeLabel": "Bird lawyers",
- "updated": "Nov 24, 2026"
+ "updated": "Nov 28, 2026 (version reset: Main / Upgrade / Ideal)",
+ "variants": [
+  {
+   "id": "upgrade",
+   "label": "Upgrade",
+   "name": "Lawyer Deck (Upgrade)",
+   "bracket": "High Bracket 3",
+   "bracketGoal": "3 Game Changers (Grand Arbiter, Narset, Cyclonic Rift)",
+   "source": "Nov 28 2026 version reset",
+   "updated": "Nov 28, 2026",
+   "in": [
+    {
+     "name": "Counterspell",
+     "qty": 1,
+     "type": "Instant",
+     "role": "rem"
+    },
+    {
+     "name": "Winds of Abandon",
+     "qty": 1,
+     "type": "Sorcery",
+     "role": "wipe"
+    },
+    {
+     "name": "Teferi's Ageless Insight",
+     "qty": 1,
+     "type": "Enchantment",
+     "role": "draw"
+    },
+    {
+     "name": "Tocasia's Welcome",
+     "qty": 1,
+     "type": "Enchantment",
+     "role": "draw"
+    },
+    {
+     "name": "Beast Within",
+     "qty": 1,
+     "type": "Instant",
+     "role": "rem"
+    }
+   ],
+   "out": [
+    {
+     "name": "Negate",
+     "qty": 1
+    },
+    {
+     "name": "Dovin's Dismissal",
+     "qty": 1
+    },
+    {
+     "name": "Fall of the Gavel",
+     "qty": 1
+    },
+    {
+     "name": "Ivory Tower",
+     "qty": 1
+    },
+    {
+     "name": "Dovin, Architect of Law",
+     "qty": 1
+    }
+   ],
+   "adds": [],
+   "notes": [
+    "Upgrade (about $12): Counterspell ($1.34) for Negate; Winds of Abandon ($4.81, house pick: one-sided exile wipe) for Dovin's Dismissal; Teferi's Ageless Insight ($3.86; Kynaios and Tiro's end-step draw is a second draw, so it doubles every turn) for Fall of the Gavel; Tocasia's Welcome ($1.67, draws off her cheap creatures) for Ivory Tower; Beast Within ($0.42, her answer to a land like Maze's End) for Dovin, Architect of Law. Card draw was the main gap.",
+    "Picked by judgment: the Lawyer sim only models win cards and mana, so it can't rate control cards. Marvel lawyer package and birds untouched.",
+    "GAME CHANGER SWAPS (same 3 on every version; to go down to Bracket 2): Grand Arbiter Augustin IV -> Lavinia, Azorius Renegade ($0.30), Cyclonic Rift -> Aetherize ($0.33), Narset, Parter of Veils -> Teferi, Time Raveler ($4.99)."
+   ]
+  },
+  {
+   "id": "ideal",
+   "label": "Ideal",
+   "name": "Lawyer Deck (Ideal)",
+   "bracket": "High Bracket 3",
+   "bracketGoal": "Exactly 3 Game Changers (Rhystic Study, Cyclonic Rift, Grand Arbiter Augustin IV)",
+   "source": "Nov 28 2026 version reset",
+   "updated": "Nov 28, 2026",
+   "in": [
+    {
+     "name": "Counterspell",
+     "qty": 1,
+     "type": "Instant",
+     "role": "rem"
+    },
+    {
+     "name": "Winds of Abandon",
+     "qty": 1,
+     "type": "Sorcery",
+     "role": "wipe"
+    },
+    {
+     "name": "Teferi's Ageless Insight",
+     "qty": 1,
+     "type": "Enchantment",
+     "role": "draw"
+    },
+    {
+     "name": "Tocasia's Welcome",
+     "qty": 1,
+     "type": "Enchantment",
+     "role": "draw"
+    },
+    {
+     "name": "Beast Within",
+     "qty": 1,
+     "type": "Instant",
+     "role": "rem"
+    },
+    {
+     "name": "Rhystic Study",
+     "qty": 1,
+     "type": "Enchantment",
+     "role": "draw"
+    },
+    {
+     "name": "Esper Sentinel",
+     "qty": 1,
+     "type": "Creature",
+     "role": "draw"
+    },
+    {
+     "name": "Sylvan Library",
+     "qty": 1,
+     "type": "Enchantment",
+     "role": "draw"
+    },
+    {
+     "name": "Swan Song",
+     "qty": 1,
+     "type": "Instant",
+     "role": "rem"
+    },
+    {
+     "name": "Mystic Remora",
+     "qty": 1,
+     "type": "Enchantment",
+     "role": "draw"
+    },
+    {
+     "name": "Raugrin Triome",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
+    },
+    {
+     "name": "Flooded Strand",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
+    },
+    {
+     "name": "Spara's Headquarters",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
+    },
+    {
+     "name": "Windswept Heath",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
+    },
+    {
+     "name": "Hallowed Fountain",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
+    },
+    {
+     "name": "Breeding Pool",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
+    },
+    {
+     "name": "Temple Garden",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
+    }
+   ],
+   "out": [
+    {
+     "name": "Negate",
+     "qty": 1
+    },
+    {
+     "name": "Dovin's Dismissal",
+     "qty": 1
+    },
+    {
+     "name": "Fall of the Gavel",
+     "qty": 1
+    },
+    {
+     "name": "Ivory Tower",
+     "qty": 1
+    },
+    {
+     "name": "Dovin, Architect of Law",
+     "qty": 1
+    },
+    {
+     "name": "Narset, Parter of Veils",
+     "qty": 1
+    },
+    {
+     "name": "Disorder in the Court",
+     "qty": 1
+    },
+    {
+     "name": "Lassoed by the Law",
+     "qty": 1
+    },
+    {
+     "name": "Overrule",
+     "qty": 1
+    },
+    {
+     "name": "Dovin's Acuity",
+     "qty": 1
+    },
+    {
+     "name": "Island",
+     "qty": 2
+    },
+    {
+     "name": "Plains",
+     "qty": 1
+    },
+    {
+     "name": "Forest",
+     "qty": 1
+    },
+    {
+     "name": "Prairie Stream",
+     "qty": 1
+    },
+    {
+     "name": "Vineglimmer Snarl",
+     "qty": 1
+    },
+    {
+     "name": "Canopy Vista",
+     "qty": 1
+    }
+   ],
+   "adds": [],
+   "notes": [
+    "Ideal: the Upgrade plus Rhystic Study (Game Changer, $62.52) for Narset, Esper Sentinel ($52.98) for Disorder in the Court, Sylvan Library ($25.30) for Lassoed by the Law, Swan Song ($11.79) for Overrule, Mystic Remora ($10.27) for Dovin's Acuity. Lands: Raugrin Triome and Flooded Strand for 2 Islands, Spara's Headquarters for a Plains, Windswept Heath for a Forest, Hallowed Fountain for Prairie Stream, Breeding Pool for Vineglimmer Snarl, Temple Garden for Canopy Vista. Paying life isn't damage, so shocks and fetches don't remove Azor's Elocutors counters.",
+    "Trade-off: Narset is what shuts down Doom's Big Wheels (Oct sim: one of the deck's best cards vs Doom). Keeping Narset instead of Rhystic Study is a fair family-table choice.",
+    "GAME CHANGER SWAPS (same 3 on every version; to go down to Bracket 2): Grand Arbiter Augustin IV -> Lavinia, Azorius Renegade ($0.30), Cyclonic Rift -> Aetherize ($0.33), Rhystic Study -> Teferi, Time Raveler ($4.99)."
+   ]
+  }
+ ]
 }
