@@ -8,7 +8,7 @@ Andrew's one home for the things Claude kept rebuilding. Don't list files or rea
 | Simulate a deck | `sim/` | `sim/common.py` for profiles, deck loading, paired comparisons; deck-specific engines in `sim/vault/<id>/` |
 | A vault decklist | `decks/<doc_id>.json` | read with Python; never print a whole deck into the chat |
 | What Andrew owns | `collection/` | not imported yet; ask before assuming ownership |
-| Board game coaching | `boardgames/<game>.md` | read the game's page before giving any advice |
+| Board game coaching | moved to the `whatwhatmeow/boardgame-notes` repo | clone that repo instead |
 
 ## Card data
 - Columns: id, oracle_id, name, set_code, set_name, collector_number, released_at, rarity, layout, mana_cost, cmc, type_line, oracle_text, power, toughness, loyalty, color_identity (letters, e.g. `BRU`), keywords, commander_legality, price_usd, price_usd_foil, price_usd_etched, finishes, promo, promo_types, digital, game_changer, marvel.
@@ -31,8 +31,7 @@ Andrew's one home for the things Claude kept rebuilding. Don't list files or rea
 - `python sim/vault/check.py` runs every engine on today's lists and names cards a sim doesn't model. Run it after deck changes.
 
 ## Board games
-- Each page lists rules Claude has gotten wrong and Andrew's lessons. Append to the page at the end of every coaching session and commit.
-- Ark Nova: `boardgames/ark-nova.md` opens with the reply format and hard rules; follow them every turn. Use `python3 boardgames/arknova.py plan "<order>" <steps>` for card order, X-tokens and break/hand-limit checks. For a coaching chat, a sparse clone is enough: `git clone --depth 1 --filter=blob:none --sparse https://github.com/whatwhatmeow/mtg-data && git -C mtg-data sparse-checkout set boardgames`.
+- Board game notes now live in `whatwhatmeow/boardgame-notes` (moved 2026-11-28). Don't add them here.
 
 ## Committing
 - Andrew is new to GitHub: commit and push to `main` yourself; don't hand him branches or pull requests.
