@@ -85,9 +85,30 @@ Sources: BGA Ark Nova tips wiki, BGA forum thread "I was 300 ELO for 300 games. 
 - **Worker from the first CP milestone.** One player says opponents punish it; others take it every game, and say it's hard to punish when taken at 2 CP instead of a card upgrade.
 - **Opening shape.** One blog says Cards and Association in rounds 1-3, Animals and Build second. Read per-turn, that's just "Association in the first few turns"; read per-break, it's a third of the game and clashes with the sprint consensus.
 
+## Game of Nov 28 2026 (Map A, beat MegsG 126 to 98)
+
+Andrew won on his own calls; he bailed on Claude's advice late in the game. Claude's errors:
+
+- **Missed the hand limit before a break.** Break at 7/9, Andrew holding 5 cards over the limit, and Claude cheered a cash Sponsors turn without warning. The break forced him to discard Bavarian Forest (the release project the draft was built around).
+- **Misread the map repeatedly.** Assumed free enclosures that weren't there, missed ones that were, and treated a reward choice ("size 2 enclosure or 5 money") as a map read.
+- **Missed a cheap release animal in the display**: Common Wall Lizard (4 coins, size 1, reptile) for Sea Cave, while planning around a 14-coin Chameleon.
+- **Forgot each Association task needs its own worker** (Association II allows several different tasks, one worker each).
+- **Misread Bavarian Forest** as an icon-count project; it was a release project. Andrew caught it in the draft.
+- **Pushed a kiosk** Andrew rightly rejected.
+
+Lessons:
+
+- **Before any action that moves the break, check hand size against the limit**, and name the card that would be discarded.
+- **Read the display for cheap release animals every turn**, not just the hand.
+- **A "conservation point every break" reward flips the break rule**: push the break even when the opponent leads appeal.
+- **Andrew's sequencing beat Claude's again**: Cards first to put Build at strength 5 for a size-5 enclosure; a 3-coin Sponsors turn to afford two animals; keeping the Golden Eagle (exceptions list).
+- **Reputation-track bonuses can deliver an upgrade** faster than the conservation milestone.
+- **When Andrew asks for an exact read, list what's on screen line by line** and flag what can't be read (occupied vs empty enclosures are hard to tell in screenshots: ask).
+
 ## Open habits to fix
 
 1. Association in the first few turns.
 2. No cash-only Sponsors turns to set up exact-coin plays.
 3. (Claude) Check map space and both boards before every recommendation.
 4. Look for release projects every game, and plan cheap or iconic animals to release.
+5. (Claude) Open every recommendation with the check: map (free enclosures and sizes), both boards (money, appeal, conservation, workers), break distance plus hand size against the limit. Then the move.
