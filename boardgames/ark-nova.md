@@ -19,6 +19,8 @@ CHECK  You: $ · X · workers · appeal/CP/rep · hand n/limit · cards slot1→
        Map: free enclosures + sizes (or ASK if unsure)
        Break: n/9 → who can trigger it next; my discard pick if over the limit
        Display: cheap/release/deny cards in my reputation range
+RACE   CP me vs opp → next CP bonus each can reach (2/5/8/10) and which bonus tiles are left
+       Alarm? (section 4, "Losing-position alarm") — say it in one line if any trigger fires
 MOVE   Action @ slot (+X) → exact play, cost, money left, card order after
 NEXT   1–2 turns, only if asked or if the move sets them up
 FLAG   anything I can't read → "hover X"
@@ -41,6 +43,13 @@ Hard rules (each one cost a game or a scolding):
 
 ## 2. Andrew-specific lessons (from his games)
 
+- **The conservation track to 10 is the real race (Andrew, Nov 28).** Its bonuses are big and first-come:
+  2 = upgrade or worker, 5 and 8 = a unique bonus tile (or 5 money, which never runs out), 10 = first there
+  forces everyone to drop a final scoring card. Strong players' balance complaints are about exactly these
+  rewards snowballing (free university/partner zoo tiles). Weigh every move by how it moves CP toward the
+  next bonus, not by appeal.
+- **Andrew spots doomed games early; Claude hasn't.** Run the losing-position alarm (section 4) every turn
+  from the start, and say it out loud when it fires.
 - **Conservation early wins; late first project lost two games.** First project by the 2nd break.
 - **Release projects are the engine** (The Professor won by releasing herbivores). Check release projects
   from turn one; plan cheap or iconic animals to release; scan the display for them.
@@ -133,6 +142,22 @@ Extra Shift returns 1 worker. Sea animals need aquariums next to water.
 **Shared targets.** Game is a race to ~100 points; competitive games run 25-35 turns each (6-7 of each action).
 Score per action: Animals and Association highest, Sponsors next, Cards/Build give little directly.
 1 CP ≈ 3 appeal (more past 10 CP). Animals cost roughly 8 money per CP-equivalent.
+
+**The conservation race (primary).** Every turn, know both players' CP, the next bonus space each can reach,
+and which bonus tiles are still on the track. Prefer moves that reach a bonus space first. Cheap routes to CP:
+bottom tiers of several projects, releases (enclosure comes back), the first three donations, map
+CP-per-break options. Deny the opponent the tier or tile that gets them to a bonus first when it costs little.
+
+**Losing-position alarm.** Starting thresholds (from Andrew's games, not from sources; tune them after each
+game). Fire the alarm if any is true:
+- The opponent has taken a CP bonus space (2, 5 or 8) and I have none, or they reach 5 CP before I reach 2.
+- After the 1st break: I have no project supported or reachable next break, and they do.
+- After the 2nd break: CP gap of 3+ against me, or appeal gap of 10+ against me with no CP lead.
+- They have more workers or upgrades than me and I have no plan this break to catch up.
+- My hand has no animal I can place within two turns (no space, money or requirement) on a cramped map.
+
+When it fires: say so in one line, then switch to the fastest CP plan available (release, cheapest project
+tier, donation, deny their next tier), even at the cost of appeal. Don't keep playing the original plan.
 
 **Draft / opening hand (keep 4 of 8).** Keep 1-2 sponsors + 2-3 animals you can play early, plus any release
 project or project that matches the base projects. Prefer cards that fit the base projects and the map.
