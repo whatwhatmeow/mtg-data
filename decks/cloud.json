@@ -1,156 +1,5 @@
 {
- "adds": [
-  {
-   "name": "Winds of Abandon",
-   "status": "planned",
-   "why": "Nov 25, 2026 house pick for every white S-B deck. 2 mana: exile a blocker or threat; overload {4}{W}{W}: one-sided exile wipe that clears the way for Cloud and leaves his Equipment board alone. About $5-8 (Mystical Archive printing is cheapest). Cut not chosen."
-  },
-  {
-   "name": "Swords to Plowshares",
-   "status": "planned",
-   "why": "Replaces Sword of the Animist (2nd copy). Commander is singleton, so the second copy isn't legal. Swap in 1-mana removal."
-  },
-  {
-   "name": "Talisman of Conviction",
-   "status": "planned",
-   "why": "Replaces Bonders' Enclave. Colorless land in a 3-color deck. A 2-mana rock gets Cloud out a turn sooner."
-  },
-  {
-   "name": "Austere Command",
-   "status": "planned",
-   "why": "Replaces Cultivate. He cut it from the precon, but with Vanquish the Horde and Decimate gone it's the deck's only board wipe, and it can spare Cloud (wipe creatures MV 3 or less)."
-  },
-  {
-   "name": "Stoneforge Mystic",
-   "status": "planned",
-   "why": "Replaces Bronze Guardian. Bronze Guardian is a slow wall. Stoneforge tutors Colossus Hammer or a Sword and drops it in for 2 mana."
-  },
-  {
-   "name": "Cloud, Midgar Mercenary",
-   "status": "planned",
-   "why": "Replaces Avalanche of Sector 7. Avalanche is a narrow artifact punisher. The other Cloud is a 2-mana Equipment tutor that doubles Equipment triggers."
-  },
-  {
-   "name": "Mother of Runes",
-   "status": "planned",
-   "why": "Replaces Barret Wallace. Filler body. Mother makes Cloud dodge removal or blockers every turn."
-  },
-  {
-   "name": "Brass Squire",
-   "status": "planned",
-   "why": "Replaces Helitrooper. Helitrooper is a 2/2 flier. Squire attaches any Equipment for free every turn, including Colossus Hammer (equip 8)."
-  },
-  {
-   "name": "Sigarda's Aid",
-   "status": "planned",
-   "why": "Replaces Elena, Turk Recruit. Elena is low impact. Aid gives Equipment flash and attaches it free on entry."
-  },
-  {
-   "name": "Steelshaper's Gift",
-   "status": "planned",
-   "why": "Replaces Professor Hojo. Hojo does little here. Gift is 1 mana for any Equipment."
-  },
-  {
-   "name": "Hammer of Nazahn",
-   "status": "planned",
-   "why": "Replaces Cait Sith, Fortune Teller. Cait Sith is mostly flavor. Hammer auto-equips every Equipment that enters."
-  },
-  {
-   "name": "Embercleave",
-   "status": "planned",
-   "why": "Replaces Summon: Kujata. Kujata is a 7-drop. Embercleave gives double strike and trample, usually for 2-3 mana in combat. With Colossus Hammer that's 30+ to the face."
-  },
-  {
-   "name": "Fireshrieker",
-   "status": "planned",
-   "why": "Replaces Hellkite Tyrant. 6-mana dragon that doesn't help Cloud. Fireshrieker is double strike for 2 to equip."
-  },
-  {
-   "name": "Akroma's Will",
-   "status": "planned",
-   "why": "Replaces Inspiring Statuary. Statuary is a weak mana rock. Akroma's Will is double strike plus protection: win or survive a wipe."
-  },
-  {
-   "name": "Blackblade Reforged",
-   "status": "planned",
-   "why": "Replaces Conformer Shuriken. Shuriken is defensive. Blackblade is +1/+1 per land for equip 3 on Cloud."
-  },
-  {
-   "name": "Buster Sword",
-   "status": "planned",
-   "why": "Replaces Hero's Heirloom. Heirloom is slow. Buster Sword is Cloud's own sword: big power plus free spells when he connects."
-  },
-  {
-   "name": "Quietus Spike",
-   "status": "planned",
-   "why": "Replaces Wrecking Ball Arm. Arm sets power to 7 but costs a lot. Spike halves a player's life on every hit, and twice with double strike."
-  },
-  {
-   "name": "Swiftfoot Boots",
-   "status": "planned",
-   "why": "Replaces Trailblazer's Boots. Nonbasic-landwalk only. Swiftfoot is a second haste + hexproof piece."
-  },
-  {
-   "name": "Heroic Intervention",
-   "status": "planned",
-   "why": "Replaces Unfinished Business. 5-mana sorcery reanimation. Intervention stops a board wipe for 2."
-  },
-  {
-   "name": "Boros Charm",
-   "status": "planned",
-   "why": "Replaces Vanquish the Horde. Wipes his own team. Boros Charm is instant double strike or indestructible, for 2."
-  },
-  {
-   "name": "Path to Exile",
-   "status": "planned",
-   "why": "Replaces Decimate. Needs all four target types, often fizzles. Path is 1-mana exile."
-  },
-  {
-   "name": "Shadowspear",
-   "status": "planned",
-   "why": "Replaces Dispatch. Dispatch only exiles with metalcraft. Shadowspear gives trample + lifelink for 1 so chump blocks stop working."
-  },
-  {
-   "name": "Smothering Tithe",
-   "status": "planned",
-   "why": "Replaces Lifestream's Blessing. Expensive draw. Tithe is a Treasure engine (Game Changer #2; Gamble is #1)."
-  },
-  {
-   "name": "Enlightened Tutor",
-   "status": "planned",
-   "why": "Replaces Ultimate Magic: Holy. Expensive protection. Enlightened Tutor finds Embercleave or Colossus Hammer for 1 (Game Changer #3)."
-  },
-  {
-   "name": "Plaza of Heroes",
-   "status": "planned",
-   "why": "Land upgrade, replaces Scavenger Grounds. Any color for legendary spells, and can give Cloud hexproof + indestructible."
-  },
-  {
-   "name": "Jetmir's Garden",
-   "status": "planned",
-   "why": "Land upgrade, replaces Ash Barrens. Naya triome; Forest type, so Nature's Lore can fetch it."
-  },
-  {
-   "name": "Needleverge Pathway",
-   "status": "planned",
-   "why": "Land upgrade, replaces Path of Ancestry. Untapped R/W."
-  },
-  {
-   "name": "Branchloft Pathway",
-   "status": "planned",
-   "why": "Land upgrade, replaces Radiant Grove. Untapped G/W."
-  },
-  {
-   "name": "Cragcrown Pathway",
-   "status": "planned",
-   "why": "Land upgrade, replaces Sacred Peaks. Untapped R/G."
-  },
-  {
-   "name": "Karplusan Forest",
-   "status": "planned",
-   "why": "Land upgrade, replaces Wooded Ridgeline. Untapped R/G painland, matches his Battlefield Forge and Brushland."
-  }
- ],
+ "adds": [],
  "baseLabel": "His list (B2)",
  "bracket": "Bracket 2",
  "bracketGoal": "0 Game Changers · his current sleeved list",
@@ -752,45 +601,38 @@
   "Nov 19 cuts to get to 100: Balance (banned), Armageddon (mass land destruction, not allowed in B2/B3), 2nd Sword of the Animist (singleton), Wrath of God, Bronze Guardian, Elena, Cait Sith, Avalanche of Sector 7, Helitrooper, Hellkite Tyrant, Scavenger Grounds, Summon: Kujata.",
   "Nov 19: his own adds since Oct: Swords to Plowshares, Austere Command, Regrowth, Jhoira's Familiar, Yuffie, Heidegger, Sting, Explorer's Scope, SOLDIER Military Program, 3rd Mountain. Gamble moved to the Hulk deck, so this list has 0 Game Changers.",
   "Nov 19: retired the Oct 22 'B3' and 'B2 + Gamble' versions (built on the old list); their swap reasons are still in the planned adds list. Versions now: 'B3' and 'Under $150', both built on this list.",
-  "Nov 19 values (cheapest printings, Nov 12 data): main list about $73, B3 about $292, Under $150 about $149."
+  "Nov 19 values (cheapest printings, Nov 12 data): main list about $73, B3 about $292, Under $150 about $149.",
+  "Nov 26, 2026: B3 version got a speed + strength pass (12 more swaps): faster mana (Talisman of Impulse, Fellwar Stone, Llanowar Elves, Avacyn's Pilgrim), untapped lands (Temple Garden, 3 Pathways), Bonesplitter, Sword of Feast and Famine, Tyvar's Stand. Equipment count unchanged (Equipment swapped only for Equipment). Lands 37 → 36.",
+  "Nov 28 VERSION RESET: three versions — Main (this list, his Nov 19 scan), Upgrade (replaces 'Under $150') and Ideal (replaces 'B3'). Old planned adds cleared. No sleeved checklist yet; Andrew will photograph his deck to confirm the main list.",
+  "GAME CHANGER SWAPS (same 3 on every version; up to his high Bracket 3): Enlightened Tutor, Smothering Tithe, Gamble (Gamble is shared with his Hulk deck; if there's one copy, use Jeska's Will). Cuts on this list: SOLDIER Military Program, Lifestream's Blessing, Professor Hojo."
  ],
  "order": 20,
  "owner": "Oldest",
  "source": "His list as scanned Nov 19, 2026 (Mythic Tools), scan errors fixed, 12 cuts",
  "target": 100,
  "themeLabel": "Suit up",
- "updated": "Nov 19, 2026",
+ "updated": "Nov 28, 2026 (version reset: Main / Upgrade / Ideal)",
  "variants": [
   {
-   "adds": [],
-   "bracket": "High Bracket 3",
-   "bracketGoal": "3 Game Changers: Gamble, Enlightened Tutor, Smothering Tithe · fast, brutal voltron for a 4-player table",
-   "id": "b3-15",
+   "id": "upgrade",
+   "label": "Upgrade",
+   "name": "Cloud (Upgrade)",
+   "bracket": "Bracket 2",
+   "bracketGoal": "0 Game Changers · cheap, high-value swaps · Equipment count 20",
+   "source": "Nov 28 2026 version reset (replaces 'Under $150')",
+   "updated": "Nov 28, 2026",
    "in": [
     {
-     "name": "Stoneforge Mystic",
+     "name": "Talisman of Conviction",
      "qty": 1,
-     "role": "tutor",
-     "type": "Creature"
+     "type": "Artifact",
+     "role": "ramp"
     },
     {
-     "name": "Cloud, Midgar Mercenary",
+     "name": "Winds of Abandon",
      "qty": 1,
-     "role": "tutor",
-     "type": "Creature"
-    },
-    {
-     "name": "Embercleave",
-     "qty": 1,
-     "role": "win",
-     "sub": "Equipment",
-     "type": "Artifact"
-    },
-    {
-     "name": "Sigarda's Aid",
-     "qty": 1,
-     "role": "eng",
-     "type": "Enchantment"
+     "type": "Sorcery",
+     "role": "wipe"
     },
     {
      "name": "Hammer of Nazahn",
@@ -800,28 +642,207 @@
      "type": "Artifact"
     },
     {
-     "name": "Akroma's Will",
+     "name": "Mother of Runes",
      "qty": 1,
-     "role": "win",
-     "type": "Instant"
+     "type": "Creature",
+     "role": "prot"
+    },
+    {
+     "name": "Fireshrieker",
+     "qty": 1,
+     "role": "eng",
+     "sub": "Equipment",
+     "type": "Artifact"
+    },
+    {
+     "name": "Blackblade Reforged",
+     "qty": 1,
+     "role": "eng",
+     "sub": "Equipment",
+     "type": "Artifact"
+    },
+    {
+     "name": "Swiftfoot Boots",
+     "qty": 1,
+     "role": "eng",
+     "sub": "Equipment",
+     "type": "Artifact"
+    },
+    {
+     "name": "Kor Outfitter",
+     "qty": 1,
+     "type": "Creature",
+     "role": "eng"
     },
     {
      "name": "Path to Exile",
      "qty": 1,
-     "role": "rem",
-     "type": "Instant"
-    },
-    {
-     "name": "Heroic Intervention",
-     "qty": 1,
-     "role": "prot",
-     "type": "Instant"
+     "type": "Instant",
+     "role": "rem"
     },
     {
      "name": "Boros Charm",
      "qty": 1,
-     "role": "win",
-     "type": "Instant"
+     "type": "Instant",
+     "role": "win"
+    },
+    {
+     "name": "Open the Armory",
+     "qty": 1,
+     "type": "Sorcery",
+     "role": "tutor"
+    },
+    {
+     "name": "Cragcrown Pathway",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
+    },
+    {
+     "name": "Quietus Spike",
+     "qty": 1,
+     "role": "eng",
+     "sub": "Equipment",
+     "type": "Artifact"
+    },
+    {
+     "name": "Heroic Intervention",
+     "qty": 1,
+     "type": "Instant",
+     "role": "prot"
+    },
+    {
+     "name": "Brass Squire",
+     "qty": 1,
+     "type": "Creature",
+     "role": "eng"
+    },
+    {
+     "name": "Karplusan Forest",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
+    }
+   ],
+   "out": [
+    {
+     "name": "Conformer Shuriken",
+     "qty": 1
+    },
+    {
+     "name": "Decimate",
+     "qty": 1
+    },
+    {
+     "name": "Dispatch",
+     "qty": 1
+    },
+    {
+     "name": "Explorer's Scope",
+     "qty": 1
+    },
+    {
+     "name": "Heidegger, Shinra Executive",
+     "qty": 1
+    },
+    {
+     "name": "Hero's Blade",
+     "qty": 1
+    },
+    {
+     "name": "Hero's Heirloom",
+     "qty": 1
+    },
+    {
+     "name": "Inspiring Statuary",
+     "qty": 1
+    },
+    {
+     "name": "Lifestream's Blessing",
+     "qty": 1
+    },
+    {
+     "name": "Professor Hojo",
+     "qty": 1
+    },
+    {
+     "name": "SOLDIER Military Program",
+     "qty": 1
+    },
+    {
+     "name": "Sacred Peaks",
+     "qty": 1
+    },
+    {
+     "name": "Trailblazer's Boots",
+     "qty": 1
+    },
+    {
+     "name": "Unfinished Business",
+     "qty": 1
+    },
+    {
+     "name": "Vanquish the Horde",
+     "qty": 1
+    },
+    {
+     "name": "Wooded Ridgeline",
+     "qty": 1
+    }
+   ],
+   "adds": [],
+   "notes": [
+    "Upgrade (about $34; Hammer of Nazahn and Talisman of Conviction owned): Hammer of Nazahn for Dispatch, Talisman of Conviction for Conformer Shuriken, Path to Exile for Lifestream's Blessing, Kor Outfitter for Inspiring Statuary, Fireshrieker for Heidegger, Brass Squire for Vanquish the Horde, Quietus Spike for Trailblazer's Boots, Swiftfoot Boots for Hero's Heirloom, Blackblade Reforged for Hero's Blade, Open the Armory for SOLDIER Military Program, Cragcrown Pathway for Sacred Peaks, Karplusan Forest for Wooded Ridgeline, Mother of Runes ($4.63) for Explorer's Scope, Boros Charm ($4.59) for Professor Hojo, Winds of Abandon ($4.81) for Decimate, Heroic Intervention ($6.45) for Unfinished Business.",
+    "Equipment count stays 20; Tifa stays. The four over-$3 cards are best-value protection against the family table's wipes. About $105 total with his $73 list, so it fits the $150 league cap.",
+    "Not simulated (no Cloud sim): judgment picks.",
+    "GAME CHANGER SWAPS (same 3 on every version; up to his high Bracket 3): Enlightened Tutor, Smothering Tithe, Gamble (Gamble is shared with his Hulk deck; if there's one copy, use Jeska's Will). Cuts here: Talisman of Conviction, Open the Armory, Brass Squire."
+   ]
+  },
+  {
+   "id": "ideal",
+   "label": "Ideal",
+   "name": "Cloud (Ideal)",
+   "bracket": "Bracket 2",
+   "bracketGoal": "Maxed Bracket 2 (0 Game Changers) · Equipment count 20",
+   "source": "Nov 28 2026 version reset (replaces 'B3'; its Game Changers are now the swap note)",
+   "updated": "Nov 28, 2026",
+   "in": [
+    {
+     "name": "Jetmir's Garden",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
+    },
+    {
+     "name": "Cloud, Midgar Mercenary",
+     "qty": 1,
+     "type": "Creature",
+     "role": "tutor"
+    },
+    {
+     "name": "Talisman of Conviction",
+     "qty": 1,
+     "type": "Artifact",
+     "role": "ramp"
+    },
+    {
+     "name": "Winds of Abandon",
+     "qty": 1,
+     "type": "Sorcery",
+     "role": "wipe"
+    },
+    {
+     "name": "Hammer of Nazahn",
+     "qty": 1,
+     "role": "eng",
+     "sub": "Equipment",
+     "type": "Artifact"
+    },
+    {
+     "name": "Mother of Runes",
+     "qty": 1,
+     "type": "Creature",
+     "role": "prot"
     },
     {
      "name": "Shadowspear",
@@ -831,154 +852,63 @@
      "type": "Artifact"
     },
     {
-     "name": "Enlightened Tutor",
+     "name": "Buster Sword",
      "qty": 1,
-     "role": "tutor",
-     "type": "Instant"
-    },
-    {
-     "name": "Smothering Tithe",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Enchantment"
-    },
-    {
-     "name": "Mother of Runes",
-     "qty": 1,
-     "role": "prot",
-     "type": "Creature"
-    },
-    {
-     "name": "Quietus Spike",
-     "qty": 1,
-     "role": "win",
+     "role": "eng",
      "sub": "Equipment",
      "type": "Artifact"
     },
     {
-     "name": "Gamble",
+     "name": "Sword of Feast and Famine",
      "qty": 1,
-     "role": "tutor",
-     "type": "Sorcery"
+     "role": "eng",
+     "sub": "Equipment",
+     "type": "Artifact"
+    },
+    {
+     "name": "Stoneforge Mystic",
+     "qty": 1,
+     "type": "Creature",
+     "role": "tutor"
+    },
+    {
+     "name": "Path to Exile",
+     "qty": 1,
+     "type": "Instant",
+     "role": "rem"
+    },
+    {
+     "name": "Needleverge Pathway",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
+    },
+    {
+     "name": "Boros Charm",
+     "qty": 1,
+     "type": "Instant",
+     "role": "win"
+    },
+    {
+     "name": "Branchloft Pathway",
+     "qty": 1,
+     "type": "Land",
+     "role": "land"
     },
     {
      "name": "Steelshaper's Gift",
      "qty": 1,
-     "role": "tutor",
-     "type": "Sorcery"
-    }
-   ],
-   "label": "B3",
-   "name": "Cloud (B3)",
-   "notes": [
-    "Plan: tutor Equipment (Stoneforge, Cloud Midgar Mercenary, Enlightened Tutor, Gamble, Steelshaper's Gift), protect Cloud (Mother of Runes, Heroic Intervention, Boros Charm, Akroma's Will), then double strike. Tifa untaps the team after a 7+ power hit for extra combats. Quietus Spike + double strike takes 3/4 of a player's life in one hit.",
-    "Gamble is shared with the Hulk deck's B3 version. If only one copy, swap in Jeska's Will or Ancient Tomb here.",
-    "Bracket 3 check: 3 Game Changers, no 2-card infinite combos, no extra turns (extra combats are fine), no mass land denial.",
-    "Estimated value about $299. Not checked against your collection.",
-    "Nov 19: + Steelshaper's Gift, − Hero's Blade. Needs its own Steelshaper's Gift (Andrew's copy is in Winter Soldier)."
-   ],
-   "out": [
-    {
-     "name": "Inspiring Statuary",
-     "qty": 1
+     "type": "Sorcery",
+     "role": "tutor"
     },
     {
-     "name": "Decimate",
-     "qty": 1
-    },
-    {
-     "name": "Unfinished Business",
-     "qty": 1
-    },
-    {
-     "name": "Vanquish the Horde",
-     "qty": 1
-    },
-    {
-     "name": "Dispatch",
-     "qty": 1
-    },
-    {
-     "name": "Ultimate Magic: Holy",
-     "qty": 1
-    },
-    {
-     "name": "Lifestream's Blessing",
-     "qty": 1
-    },
-    {
-     "name": "Barret Wallace",
-     "qty": 1
-    },
-    {
-     "name": "Professor Hojo",
-     "qty": 1
-    },
-    {
-     "name": "Heidegger, Shinra Executive",
-     "qty": 1
-    },
-    {
-     "name": "SOLDIER Military Program",
-     "qty": 1
-    },
-    {
-     "name": "Conformer Shuriken",
-     "qty": 1
-    },
-    {
-     "name": "Explorer's Scope",
-     "qty": 1
-    },
-    {
-     "name": "Trailblazer's Boots",
-     "qty": 1
-    },
-    {
-     "name": "Hero's Heirloom",
-     "qty": 1
-    },
-    {
-     "name": "Hero's Blade",
-     "qty": 1
-    }
-   ],
-   "source": "Built by Claude on his Nov 19 list",
-   "updated": "Nov 19, 2026"
-  },
-  {
-   "adds": [],
-   "bracket": "Bracket 3 power (0 Game Changers)",
-   "bracketGoal": "Total deck value under $150 for the budget format",
-   "id": "budget-150",
-   "in": [
-    {
-     "name": "Kor Outfitter",
+     "name": "Cragcrown Pathway",
      "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Cloud, Midgar Mercenary",
-     "qty": 1,
-     "role": "tutor",
-     "type": "Creature"
+     "type": "Land",
+     "role": "land"
     },
     {
      "name": "Embercleave",
-     "qty": 1,
-     "role": "win",
-     "sub": "Equipment",
-     "type": "Artifact"
-    },
-    {
-     "name": "Brass Squire",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Hammer of Nazahn",
      "qty": 1,
      "role": "eng",
      "sub": "Equipment",
@@ -987,81 +917,99 @@
     {
      "name": "Akroma's Will",
      "qty": 1,
-     "role": "win",
-     "type": "Instant"
-    },
-    {
-     "name": "Path to Exile",
-     "qty": 1,
-     "role": "rem",
-     "type": "Instant"
+     "type": "Instant",
+     "role": "win"
     },
     {
      "name": "Heroic Intervention",
      "qty": 1,
-     "role": "prot",
-     "type": "Instant"
+     "type": "Instant",
+     "role": "prot"
     },
     {
-     "name": "Boros Charm",
+     "name": "Sigarda's Aid",
      "qty": 1,
-     "role": "win",
-     "type": "Instant"
+     "type": "Enchantment",
+     "role": "eng"
     },
     {
-     "name": "Fireshrieker",
+     "name": "Karplusan Forest",
      "qty": 1,
-     "role": "win",
-     "sub": "Equipment",
-     "type": "Artifact"
-    },
-    {
-     "name": "Open the Armory",
-     "qty": 1,
-     "role": "tutor",
-     "type": "Sorcery"
-    },
-    {
-     "name": "Talisman of Conviction",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Artifact"
-    },
-    {
-     "name": "Mother of Runes",
-     "qty": 1,
-     "role": "prot",
-     "type": "Creature"
-    },
-    {
-     "name": "Quietus Spike",
-     "qty": 1,
-     "role": "win",
-     "sub": "Equipment",
-     "type": "Artifact"
-    },
-    {
-     "name": "Steelshaper's Gift",
-     "qty": 1,
-     "role": "tutor",
-     "type": "Sorcery"
+     "type": "Land",
+     "role": "land"
     }
    ],
-   "label": "Under $150",
-   "name": "Cloud (under $150)",
-   "notes": [
-    "Same as B3 with budget stand-ins: Kor Outfitter for Stoneforge, Brass Squire for Sigarda's Aid, Fireshrieker for Shadowspear, Open the Armory for Enlightened Tutor, Talisman of Conviction for Smothering Tithe, Steelshaper's Gift for Gamble.",
-    "Estimated value about $149: only about $1 under the cap, so check prices before buying. If it's over, swap Steelshaper's Gift (~$7.50) for Stonehewer Giant or another cheap Equipment tutor.",
-    "Andrew's only Steelshaper's Gift is in his Winter Soldier deck, so this list needs one bought.",
-    "Not checked against your collection."
-   ],
    "out": [
+    {
+     "name": "Ash Barrens",
+     "qty": 1
+    },
+    {
+     "name": "Barret Wallace",
+     "qty": 1
+    },
+    {
+     "name": "Conformer Shuriken",
+     "qty": 1
+    },
+    {
+     "name": "Decimate",
+     "qty": 1
+    },
+    {
+     "name": "Dispatch",
+     "qty": 1
+    },
+    {
+     "name": "Explorer's Scope",
+     "qty": 1
+    },
+    {
+     "name": "Heidegger, Shinra Executive",
+     "qty": 1
+    },
+    {
+     "name": "Hero's Blade",
+     "qty": 1
+    },
+    {
+     "name": "Hero's Heirloom",
+     "qty": 1
+    },
     {
      "name": "Inspiring Statuary",
      "qty": 1
     },
     {
-     "name": "Decimate",
+     "name": "Lifestream's Blessing",
+     "qty": 1
+    },
+    {
+     "name": "Path of Ancestry",
+     "qty": 1
+    },
+    {
+     "name": "Professor Hojo",
+     "qty": 1
+    },
+    {
+     "name": "Radiant Grove",
+     "qty": 1
+    },
+    {
+     "name": "SOLDIER Military Program",
+     "qty": 1
+    },
+    {
+     "name": "Sacred Peaks",
+     "qty": 1
+    },
+    {
+     "name": "Trailblazer's Boots",
+     "qty": 1
+    },
+    {
+     "name": "Ultimate Magic: Holy",
      "qty": 1
     },
     {
@@ -1073,52 +1021,16 @@
      "qty": 1
     },
     {
-     "name": "Dispatch",
-     "qty": 1
-    },
-    {
-     "name": "Ultimate Magic: Holy",
-     "qty": 1
-    },
-    {
-     "name": "Lifestream's Blessing",
-     "qty": 1
-    },
-    {
-     "name": "Barret Wallace",
-     "qty": 1
-    },
-    {
-     "name": "Professor Hojo",
-     "qty": 1
-    },
-    {
-     "name": "Heidegger, Shinra Executive",
-     "qty": 1
-    },
-    {
-     "name": "SOLDIER Military Program",
-     "qty": 1
-    },
-    {
-     "name": "Conformer Shuriken",
-     "qty": 1
-    },
-    {
-     "name": "Explorer's Scope",
-     "qty": 1
-    },
-    {
-     "name": "Trailblazer's Boots",
-     "qty": 1
-    },
-    {
-     "name": "Hero's Heirloom",
+     "name": "Wooded Ridgeline",
      "qty": 1
     }
    ],
-   "source": "Built by Claude on his Nov 19 list",
-   "updated": "Nov 19, 2026"
+   "adds": [],
+   "notes": [
+    "Ideal: the Upgrade plus Buster Sword ($41.09) for Blackblade Reforged, Stoneforge Mystic ($25.57) for Kor Outfitter, Shadowspear ($20.22) for Fireshrieker, Cloud, Midgar Mercenary ($18.54) for Barret Wallace, Sword of Feast and Famine ($35.17) for Swiftfoot Boots, Sigarda's Aid ($16.05) for Brass Squire, Akroma's Will ($15.66) for Ultimate Magic: Holy, Jetmir's Garden ($15.02) for Ash Barrens, Embercleave ($8.98) for Quietus Spike, Steelshaper's Gift ($8.03) for Open the Armory, Branchloft Pathway for Radiant Grove, Needleverge Pathway for Path of Ancestry.",
+    "Equipment count stays 20. No fetch or shock lands (Bracket 2 rule); with the Game Changer swaps this is his fast, brutal high Bracket 3 deck. The Nov 26 B3 speed pass ideas still apply there if wanted: Talisman of Impulse and Fellwar Stone (owned), Llanowar Elves, Avacyn's Pilgrim, Temple Garden (owned), Bonesplitter, Tyvar's Stand.",
+    "GAME CHANGER SWAPS (same 3 on every version; up to his high Bracket 3): Enlightened Tutor, Smothering Tithe, Gamble (Gamble is shared with his Hulk deck; if there's one copy, use Jeska's Will). Cuts here: Talisman of Conviction, Steelshaper's Gift, Boros Charm."
+   ]
   }
  ]
 }
