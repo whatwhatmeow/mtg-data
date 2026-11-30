@@ -635,9 +635,9 @@
   "Nov 10 land update: In Riverglide Pathway, Hidden Lair (for 2 Islands), Graven Cairns, Capital City (for 2 Mountains), Desolate Lighthouse (for Choked Estuary). Reason: hand is usually empty of lands, so reveal-lands (Choked Estuary, Snarls) often enter tapped; Graven Cairns chosen over Frostboil Snarl. Capital City cycling and Desolate Lighthouse looting add land-discard triggers. Still 39 lands: 1 Island, 1 Mountain, 4 Swamps. Not simulated.",
   "Nov 10: Howling Mine in for Chameleon, Master of Disguise. Sim (10,000 games, realistic hands): +0.11 turns B3, +0.16 B4, the biggest single upgrade tested. Opponents' extra draws trigger Bowmasters or go to you with Notion Thief; your extra draw is doubled by Teferi's Ageless Insight. Caveat: the sim does not model opponents using the extra cards against you. Next adds if wanted: Echo of Eons for Loki, God of Mischief (+0.02 B3 / +0.06 B4 with the Nov 10 wheel rule), Black Vise (+0.02-0.04 with Mine).",
   "Nov 12 ORACLE RE-CHECK (sim v6, 5,000 paired games, card text checked against the whatwhatmeow/mtg-data repo). Sim errors found and fixed: Jace, Wielder of Mysteries costs {1}{U}{U}{U} (sim had 6 mana); Bone Miser costs {4}{B} (sim had 4 mana); Currency Converter costs {1} (sim had {2}, loot not modeled); Cephalid Coliseum only makes the target player draw/discard 3 (sim had every player). New lands now simulated. No change already made flips: Howling Mine for Chameleon +0.13 B3 / +0.16 B4; Year of Hell for Refute +0.09 / +0.11; Echo of Eons for Loki +0.02 / +0.03; Loki beats Chameleon by 0.03 (Chameleon was the right cut for Mine); Bone Miser worth ~0.02, still above Chameleon; Coliseum ~0 either way. Jace still tests slower than Negate (-0.03 / -0.09); keep him as anti-decking insurance, not for speed. Flag: Currency Converter tests worse than an empty slot (cut = +0.03 / +0.05); Negate for Converter +0.04 / +0.08 (Converter's exile/Treasure half not modeled). Skirge Familiar (text was already right) still the weakest: -0.06 vs Converter, -0.12 vs Bone Miser, -0.14 vs Loki, -0.19 / -0.27 vs Shred Memory. Current list wins by T12: 79% B3 / 58% B4. Not modeled: Norman's Green Goblin side (mayhem for discarded wheels), Faithless flashback, Archfiend cycling.",
-  "Nov 28 VERSION RESET: Main (sleeved 100) / Upgrade / Ideal. Old planned adds cleared (Swan Song -> Ideal). Flag: Howling Mine not ticked yet.",
-  "MAIN GAME CHANGER SWAPS (to B2): Notion Thief -> M.O.D.O.K., Narset -> Moonstone, Harsh Mistress, Orcish Bowmasters -> Megrim.",
-  "FAMILY-TABLE TONE-DOWN (Nov 26, moved from planned adds): M.O.D.O.K. for Notion Thief, Big Score for Narset, Zombie Infestation for Bowmasters, Wheel of Misfortune for Diabolic Tutor, Cathartic Reunion for Shred Memory; optional Behold the Sinister Six! for Toxic Deluge, Animate Dead for Perplex/Muddle, Swamp for Dakmor Salvage."
+  "Nov 28 VERSION RESET: three versions now — Main (this list, your sleeved 100), Upgrade and Ideal (saved versions). Old planned adds cleared: Swan Song moved into the Ideal. Main sim (5,000 games): wins by T12 80% vs B3, 59% vs B4. Flag: Howling Mine is in the list but not ticked on the sleeved checklist; tick it once it's sleeved.",
+  "MAIN GAME CHANGER SWAPS (to go down to Bracket 2): Notion Thief -> M.O.D.O.K. (owned), Narset, Parter of Veils -> Moonstone, Harsh Mistress (owned), Orcish Bowmasters -> Megrim (owned).",
+  "FAMILY-TABLE TONE-DOWN (Nov 26, moved here from planned adds): keep the full list for the LGS; for family games keep the engine (Cool but Rude, Black Market Connections, Monument, Crucible, the wheels, Waste Not, Glint-Horn) and swap M.O.D.O.K. for Notion Thief, Big Score for Narset, Zombie Infestation for Orcish Bowmasters, Wheel of Misfortune for Diabolic Tutor, Cathartic Reunion for Shred Memory. Optional: Behold the Sinister Six! for Toxic Deluge, Animate Dead for Perplex or Muddle the Mixture, Swamp for Dakmor Salvage if it's still too fast. Table rule: don't run Notion Thief/Narset into a wheel to lock someone out."
  ],
  "order": 1,
  "owner": "Andrew",
@@ -647,30 +647,37 @@
  "updated": "Nov 28, 2026 (version reset: Main / Upgrade / Ideal)",
  "variants": [
   {
-   "id": "upgrade",
-   "label": "Upgrade",
-   "name": "Doom's Big Wheels: Upgrade",
+   "adds": [],
    "bracket": "High Bracket 3",
-   "updated": "Nov 28, 2026",
+   "bracketGoal": "3 Game Changers · must hold up in Bracket 4",
+   "id": "upgrade",
    "in": [
     {
      "name": "Year of Hell",
      "qty": 1,
-     "type": "Enchantment",
-     "role": "eng"
+     "role": "eng",
+     "sub": "Saga",
+     "type": "Enchantment"
     },
     {
      "name": "Echo of Eons",
      "qty": 1,
-     "type": "Sorcery",
-     "role": "eng"
+     "role": "eng",
+     "type": "Sorcery"
     },
     {
      "name": "Chameleon, Master of Disguise",
      "qty": 1,
-     "type": "Creature",
-     "role": "eng"
+     "role": "eng",
+     "type": "Creature"
     }
+   ],
+   "label": "Upgrade",
+   "name": "Doom's Big Wheels: Upgrade",
+   "notes": [
+    "Cheap swaps (about $1.30; Chameleon is owned, on the bench): Year of Hell for Refute ($0.19), Echo of Eons for Loki, God of Mischief ($1.11), Chameleon, Master of Disguise for Living Laser. Every other cheap card tested made the deck slower.",
+    "Sim (doomsim v6, 5,000 paired games, Nov 28): wins by T12 83% vs a B3 table (Main 80%), 62% vs B4 (Main 59%); about 0.19 turns faster at B3, 0.23 at B4.",
+    "GAME CHANGER SWAPS (to go down to Bracket 2): Notion Thief -> M.O.D.O.K. (owned), Narset, Parter of Veils -> Moonstone, Harsh Mistress (owned), Orcish Bowmasters -> Megrim (owned). The sim does not show this as slower; the B2 change is about the feel at the table (nobody gets locked out of drawing). Megrim isn't modeled in the sim."
    ],
    "out": [
     {
@@ -683,73 +690,77 @@
      "name": "Living Laser"
     }
    ],
-   "adds": [],
-   "notes": [
-    "Cheap swaps (~$1.30). Sim: T12 wins 83% B3 / 62% B4.",
-    "GAME CHANGER SWAPS (to B2): Notion Thief -> M.O.D.O.K., Narset -> Moonstone, Harsh Mistress, Orcish Bowmasters -> Megrim."
-   ]
+   "source": "Nov 28 2026 version reset (Main / Upgrade / Ideal)",
+   "updated": "Nov 28, 2026"
   },
   {
-   "id": "ideal",
-   "label": "Ideal",
-   "name": "Doom's Big Wheels: Ideal",
+   "adds": [],
    "bracket": "High Bracket 3",
-   "updated": "Nov 28, 2026",
+   "bracketGoal": "Exactly 3 Game Changers (Demonic Tutor, Vampiric Tutor, Orcish Bowmasters) · must hold up in Bracket 4",
+   "id": "ideal",
    "in": [
     {
      "name": "Year of Hell",
      "qty": 1,
-     "type": "Enchantment",
-     "role": "eng"
+     "role": "eng",
+     "sub": "Saga",
+     "type": "Enchantment"
     },
     {
      "name": "Echo of Eons",
      "qty": 1,
-     "type": "Sorcery",
-     "role": "eng"
+     "role": "eng",
+     "type": "Sorcery"
     },
     {
      "name": "Chameleon, Master of Disguise",
      "qty": 1,
-     "type": "Creature",
-     "role": "eng"
+     "role": "eng",
+     "type": "Creature"
     },
     {
      "name": "Swan Song",
      "qty": 1,
-     "type": "Instant",
-     "role": "rem"
+     "role": "rem",
+     "type": "Instant"
     },
     {
      "name": "Grim Tutor",
      "qty": 1,
-     "type": "Sorcery",
-     "role": "tutor"
+     "role": "tutor",
+     "type": "Sorcery"
     },
     {
      "name": "Watery Grave",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     },
     {
      "name": "Steam Vents",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     },
     {
      "name": "Demonic Tutor",
      "qty": 1,
-     "type": "Sorcery",
-     "role": "tutor"
+     "role": "tutor",
+     "type": "Sorcery"
     },
     {
      "name": "Vampiric Tutor",
      "qty": 1,
-     "type": "Instant",
-     "role": "tutor"
+     "role": "tutor",
+     "type": "Instant"
     }
+   ],
+   "label": "Ideal",
+   "name": "Doom's Big Wheels: Ideal",
+   "notes": [
+    "Upgrade swaps plus: Swan Song for Glint-Horn Buccaneer ($11.79), Grim Tutor for Bone Miser ($23.97), Watery Grave for Sunken Hollow ($7.36), Steam Vents for Scorched Geyser ($6.40). Game Changers: Demonic Tutor for Narset ($58.62), Vampiric Tutor for Notion Thief ($44.32); Orcish Bowmasters stays (3 total). Only these upgrades were worth the money; the deck is near its ceiling, so the list wasn't padded to 10.",
+    "Sim (Nov 28, 5,000 paired games): wins by T12 87% vs B3, 71% vs B4. Caveats: the sim doesn't model opponents using the cards your wheels give them (what Narset and Notion Thief stop), and it plays Vampiric Tutor as a sorcery tutor to hand (a bit generous). Keeping Narset and Notion Thief instead of the tutors is a fair choice.",
+    "GAME CHANGER SWAPS (to go down to Bracket 2): Demonic Tutor -> M.O.D.O.K. (owned), Vampiric Tutor -> Moonstone, Harsh Mistress (owned), Orcish Bowmasters -> Megrim (owned)."
    ],
    "out": [
     {
@@ -780,11 +791,8 @@
      "name": "Notion Thief"
     }
    ],
-   "adds": [],
-   "notes": [
-    "Sim: T12 wins 87% B3 / 71% B4. GCs: Demonic Tutor, Vampiric Tutor, Orcish Bowmasters.",
-    "GAME CHANGER SWAPS (to B2): Demonic Tutor -> M.O.D.O.K., Vampiric Tutor -> Moonstone, Harsh Mistress, Orcish Bowmasters -> Megrim."
-   ]
+   "source": "Nov 28 2026 version reset (Main / Upgrade / Ideal)",
+   "updated": "Nov 28, 2026"
   }
  ]
 }

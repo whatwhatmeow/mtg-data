@@ -1,78 +1,7 @@
 {
- "adds": [
-  {
-   "name": "Winds of Abandon",
-   "status": "planned",
-   "why": "Nov 25, 2026 (middle kid is SUPER excited). 2 mana: exile one creature you don't control; overload {4}{W}{W}: exile every creature you don't control, so his Dwarves and Equipment stay. About $5-8 (Mystical Archive printing is cheapest). Cut Kemba or War Flare."
-  },
-  {
-   "name": "Kíli the Resourceful",
-   "status": "planned",
-   "why": "About $1.50. A second free equip each turn, plus card draw when Dwarves or Equipment enter. Swap for Mind Stone."
-  },
-  {
-   "name": "Thorin, King of Durin's Folk",
-   "status": "planned",
-   "why": "About $3.50. Treasure for every Dwarf, and those Treasures pump the team. Swap for Glóin, Dwarf Emissary."
-  },
-  {
-   "name": "Thorin, Mountain-king",
-   "status": "planned",
-   "why": "About $2.40. Moves all Equipment onto one creature on entry and fights with it. Swap for Dwalin, Weaponmaster or Practiced Scrollsmith."
-  },
-  {
-   "name": "Fíli and Kíli, Joyous",
-   "status": "planned",
-   "why": "About $3.40. Hasty RR mana for Dwarves and Equipment. Swap for Talisman of Conviction."
-  },
-  {
-   "name": "Bearded Axe",
-   "status": "planned",
-   "why": "About $3.40. Scales with Dwarves plus Equipment; often +8 or more. Swap for Torch Gauntlet."
-  },
-  {
-   "name": "Open the Armory",
-   "status": "planned",
-   "why": "About $2.70. Finds Colossus Hammer or Jitte. Swap for Kami's Flare."
-  },
-  {
-   "name": "Swiftfoot Boots",
-   "status": "planned",
-   "why": "About $1.20. Protects Bruenor from the targeted removal at your tables. Swap for Rogue's Gloves."
-  },
-  {
-   "name": "Loran's Escape",
-   "status": "planned",
-   "why": "About $1.50. One-mana save for Bruenor or a key Equipment. Swap for Vow to Erebor."
-  },
-  {
-   "name": "Boros Charm",
-   "status": "planned",
-   "why": "About $4.50. Indestructible team vs wraths, or double strike for the kill. Swap for War Flare."
-  },
-  {
-   "name": "Fighter Class",
-   "status": "planned",
-   "why": "About $9. Tutors Equipment, then makes equips cheaper and moves gear on attack. Swap for O-Naginata."
-  },
-  {
-   "name": "Embercleave",
-   "status": "planned",
-   "why": "About $9.50. Flash double strike and trample, cheap when attacking wide. Swap for Loxodon Warhammer."
-  },
-  {
-   "name": "Gimli of the Glittering Caves",
-   "status": "planned",
-   "why": "About $13. Double-strike Dwarf that grows with legends and makes Treasure. Swap for Dwarven Mauler."
-  },
-  {
-   "name": "Dáin of the Ancient Halls",
-   "status": "planned",
-   "why": "About $36, so last on the list. Hasty finisher that pings each opponent for every Dwarf. Swap for Full Throttle."
-  }
- ],
+ "adds": [],
  "bracket": "High Bracket 2",
- "bracketGoal": "0 Game Changers · sleeved deck first, upgrade in stages toward a tuned Dwarf army",
+ "bracketGoal": "0 Game Changers · Main (physical deck) → Upgrade → Ideal; 3 Game Changer swaps for Bracket 3",
  "cards": [
   {
    "name": "Adaptive Omnitool",
@@ -84,6 +13,12 @@
    "name": "Andúril, Flame of the West",
    "qty": 1,
    "role": "win",
+   "type": "Artifact"
+  },
+  {
+   "name": "Arcane Signet",
+   "qty": 1,
+   "role": "ramp",
    "type": "Artifact"
   },
   {
@@ -177,6 +112,12 @@
    "type": "Land"
   },
   {
+   "name": "Commander's Sphere",
+   "qty": 1,
+   "role": "ramp",
+   "type": "Artifact"
+  },
+  {
    "name": "Conqueror's Flail",
    "qty": 1,
    "role": "eng",
@@ -237,10 +178,22 @@
    "type": "Creature"
   },
   {
+   "name": "Electrostatic Infantry",
+   "qty": 1,
+   "role": "eng",
+   "type": "Creature"
+  },
+  {
    "name": "Field-Tested Frying Pan",
    "qty": 1,
    "role": "eng",
    "type": "Artifact"
+  },
+  {
+   "name": "Force of Virtue",
+   "qty": 1,
+   "role": "win",
+   "type": "Enchantment"
   },
   {
    "name": "Full Throttle",
@@ -285,6 +238,12 @@
    "type": "Land"
   },
   {
+   "name": "Hero's Heirloom",
+   "qty": 1,
+   "role": "eng",
+   "type": "Artifact"
+  },
+  {
    "name": "Hidden Footblade",
    "qty": 1,
    "role": "eng",
@@ -307,12 +266,6 @@
    "qty": 1,
    "role": "rem",
    "type": "Instant"
-  },
-  {
-   "name": "Kemba, Kha Enduring",
-   "qty": 1,
-   "role": "eng",
-   "type": "Creature"
   },
   {
    "name": "Konda's Banner",
@@ -370,7 +323,7 @@
   },
   {
    "name": "Mountain",
-   "qty": 12,
+   "qty": 10,
    "role": "land",
    "type": "Land"
   },
@@ -423,12 +376,6 @@
    "type": "Sorcery"
   },
   {
-   "name": "Rogue's Gloves",
-   "qty": 1,
-   "role": "draw",
-   "type": "Artifact"
-  },
-  {
    "name": "Rugged Prairie",
    "qty": 1,
    "role": "land",
@@ -439,12 +386,6 @@
    "qty": 1,
    "role": "win",
    "type": "Sorcery"
-  },
-  {
-   "name": "Short Sword",
-   "qty": 1,
-   "role": "eng",
-   "type": "Artifact"
   },
   {
    "name": "Sol Ring",
@@ -507,6 +448,12 @@
    "type": "Artifact"
   },
   {
+   "name": "Vanquisher's Axe",
+   "qty": 1,
+   "role": "eng",
+   "type": "Artifact"
+  },
+  {
    "name": "Vow to Erebor",
    "qty": 1,
    "role": "prot",
@@ -517,12 +464,6 @@
    "qty": 1,
    "role": "eng",
    "type": "Artifact"
-  },
-  {
-   "name": "War Flare",
-   "qty": 1,
-   "role": "win",
-   "type": "Instant"
   },
   {
    "name": "War of the Last Alliance",
@@ -547,36 +488,25 @@
  "format": "Commander",
  "name": "Man-At-Arms: Dwarven Armory",
  "notes": [
-  "Nov 25, 2026 (late): KEEP Continue? — the family tables run lots of board wipes. Stage 1 and Stage 2 still list it as a cut; swap those cuts (e.g. Stage 1: Delina for Well-Worn Spatula; Stage 2: Dwarven Mauler) when the removal package is settled.",
-  "Nov 25, 2026 (late): In: Sol Ring (for a Mountain), Command Tower (for a Plains); basics now 12/12. Both still need sleeving (unchecked on the sleeved list). Sol Ring/Command Tower removed from the Stage 1, Stage 2 and Nov 3 diffs since the main list has them now. Pending with middle kid: cut Kemba and War Flare (may already be cut physically; unconfirmed) for more removal (Path to Exile owned; Chaos Warp, Generous Gift, Winds of Abandon as pickups) after his win over Andrew's Jace deck via Austere Command and Celebrate the Mountain-king.",
-  "Nov 25, 2026: middle kid found Relentless Assault and Seize the Day. In: Relentless Assault (for Fortify), Seize the Day (for Amber Gristle O'Maul — her discard-your-hand attack trigger fights an Equipment deck that holds cards for after combat). Both unsleeved from the checklist. Stage 1 now cuts War Flare instead of Fortify; Stage 2 cuts War Flare and Kami's Flare instead of Fortify and Amber. If he still wants Gimli's Fury, cut Hobbit's Sting or War Flare.",
-  "Nov 23, 2026 (later): middle kid's four picks (Gimli's Fury, Jhoira's Familiar, Path of Anger's Flame, Haunted Plate Mail) were tried in, then swapped back out pending a talk with him. Suggested home for Gimli's Fury if he wants it: cut Amber Gristle O'Maul instead of Hobbit's Sting.",
-  "Nov 23, 2026: rebuilt as the best 99 from the Dwarf pile on hand tonight (127 cards). In: Bloodforged Battle-Axe, Gimli, Counter of Kills, Sting, Bilbo's Sword, +2 Plains. Out: Electrostatic Infantry (now in Gandalf), Brawler's Plate, Torch Gauntlet, -2 Mountains (13/13 split; white pips outnumber red). Left in the box: second copies (Erebor Flamesmith, Iron Hills Blacksmith, Thorin Oakenshield, Dwarven Shortsword, War of the Last Alliance), the other Erebor Flamesmith, Fiery Inscription, Glamdring (too few instants/sorceries), Mana Geyser, Hex Magic, Bull Rush, Path of Anger's Flame, Smaug's Fury, Gimli's Fury, Ranger's Firebrand, Jhoira's Familiar, Changeling Berserker, Haunted Plate Mail, 4 Mountains, 3 Plains.",
-  "Nov 19, 2026: main list replaced with his actual sleeved deck, trimmed from 123 cards to 100. Removed 5 duplicates (Thorin Oakenshield, Iron Hills Blacksmith, Dwarven Shortsword, War of the Last Alliance, Erebor Flamesmith), 6 basics (40 to 34 lands), and 12 weak cards: the second Erebor Flamesmith, Fiery Inscription, Mana Geyser, Hex Magic, Bull Rush, Path of Anger's Flame, Smaug's Fury, Gimli's Fury, Ranger's Firebrand, Changeling Berserker, Jhoira's Familiar, Glamdring. The old Nov 3 build is saved as the 'Nov 3 plan' version.",
-  "Upgrade path: Stage 1 (owned cards) → Stage 2 (about $4 of bulk Dwarves) → the 'adds' list (dollar-plus cards, cheapest first).",
-  "With Bruenor out, every Equipment is +2/+0 on its own, so cheap junk Equipment is worth more here than pump spells.",
-  "Check: the deck has a Nettlecyst; the three you've noted are in Doom Unrivaled, Winter Soldier and Black Panther. Sram and Puresteel Paladin are also in the Bucky deck.",
+  "Nov 28, 2026: rebuilt from a photo of the physical deck (photo is the source of truth). Secret Lair names: Raph's Jitte = Umezawa's Jitte, Ronin's Arsenal = Conqueror's Flail, Charge of Eternia = Full Throttle, He-Man's Battle Harness = Konda's Banner. In: Electrostatic Infantry (he has two copies, so one stays here and one in Gandalf), Force of Virtue, Hero's Heirloom, Vanquisher's Axe, Arcane Signet, Commander's Sphere (Sol Ring and Command Tower in hand). Cut to reach 99: Kemba, Charismatic Vanguard, Jousting Lance, Rogue's Gloves, Short Sword, 1 Plains, 3 Mountains (pile had 13/13 basics). War Flare was already out. 31 lands: 12 Plains, 10 Mountains, 9 nonbasics, plus 6 rocks.",
+  "Versions are now Main / Upgrade / Ideal; the old Stage 1, Stage 2 and Nov 3 plan versions were replaced.",
+  "Game Changer swaps (same in every version, for Bracket 3): Enlightened Tutor for Vanquisher's Axe; Smothering Tithe for Boros Signet; Jeska's Will for Conqueror's Flail.",
+  "Keep forever: Meteoric Mace, Continue? (family tables run lots of wipes), Field-Tested Frying Pan, Well-Worn Spatula.",
   "Commander is the Man-At-Arms printing of Bruenor Battlehammer: each creature gets +2/+0 per attached Equipment, and the first equip each turn is free."
  ],
  "order": 42,
  "owner": "Middle",
- "source": "Best 99 from the Dwarf pile on hand Nov 23 2026 (Claude); card text from mtg-data",
+ "source": "Photo of the physical deck, Nov 28 2026 (Claude); card text from mtg-data",
  "target": 100,
  "themeLabel": "Dwarf army",
- "updated": "Nov 25, 2026",
+ "updated": "Nov 28, 2026",
  "variants": [
   {
    "adds": [],
    "bracket": "High Bracket 2",
-   "bracketGoal": "0 Game Changers · no purchases",
-   "id": "stage-1",
+   "bracketGoal": "0 Game Changers · about $23 of cheap swaps",
+   "id": "upgrade",
    "in": [
-    {
-     "name": "Arcane Signet",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Artifact"
-    },
     {
      "name": "Path to Exile",
      "qty": 1,
@@ -584,107 +514,16 @@
      "type": "Instant"
     },
     {
-     "name": "Hard-Won Jitte",
+     "name": "Winds of Abandon",
      "qty": 1,
-     "role": "eng",
-     "type": "Artifact"
-    },
-    {
-     "name": "Delina, Wild Mage",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    }
-   ],
-   "label": "Stage 1",
-   "name": "Man-At-Arms — Stage 1: cards already owned",
-   "notes": [
-    "Nov 25, 2026 (late): Sol Ring is now in the main list, so it and its Mountain cut came out of this diff.",
-    "Arcane Signet replaces War Flare (was Fortify until Nov 25, when Relentless Assault took Fortify's slot).",
-    "Path to Exile replaces Kemba, Kha Enduring (the deck's only Cat, so her attach trigger rarely does anything). Austere Command stays: choosing enchantments + creatures with mana value 4+ spares nearly all his Dwarves, and Bastion Protector or Mithril Coat saves Bruenor (MV 4).",
-    "Hard-Won Jitte (double strike) replaces Hidden Footblade; with Bruenor every Equipment is already +2/+0, so double strike doubles all of it.",
-    "Delina is Orko from the He-Man Secret Lair; she replaces Continue?."
-   ],
-   "out": [
-    {
-     "name": "War Flare",
-     "qty": 1
-    },
-    {
-     "name": "Kemba, Kha Enduring",
-     "qty": 1
-    },
-    {
-     "name": "Hidden Footblade",
-     "qty": 1
-    },
-    {
-     "name": "Continue?",
-     "qty": 1
-    }
-   ],
-   "source": "Claude, Nov 19 2026, from cards the notes say are owned; updated Nov 25 2026",
-   "updated": "Nov 25, 2026"
-  },
-  {
-   "adds": [],
-   "bracket": "High Bracket 2",
-   "bracketGoal": "0 Game Changers · about $4 of bulk added on top of Stage 1",
-   "id": "stage-2",
-   "in": [
-    {
-     "name": "Arcane Signet",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Artifact"
-    },
-    {
-     "name": "Path to Exile",
-     "qty": 1,
-     "role": "rem",
-     "type": "Instant"
+     "role": "wipe",
+     "type": "Sorcery"
     },
     {
      "name": "Hard-Won Jitte",
      "qty": 1,
      "role": "eng",
      "type": "Artifact"
-    },
-    {
-     "name": "Delina, Wild Mage",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Fíli the Pathfinder",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "An Unexpected Party",
-     "qty": 1,
-     "role": "win",
-     "type": "Enchantment"
-    },
-    {
-     "name": "Balin, Loremaster",
-     "qty": 1,
-     "role": "draw",
-     "type": "Creature"
-    },
-    {
-     "name": "Dáin Ironfoot",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Depala, Pilot Exemplar",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
     },
     {
      "name": "Reyav, Master Smith",
@@ -693,324 +532,7 @@
      "type": "Creature"
     },
     {
-     "name": "Warchanter Skald",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Dwarven Hammer",
-     "qty": 1,
-     "role": "eng",
-     "type": "Artifact"
-    },
-    {
-     "name": "Éowyn, Lady of Rohan",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Chaos Warp",
-     "qty": 1,
-     "role": "rem",
-     "type": "Instant"
-    },
-    {
-     "name": "The Lonely Mountain",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Path of Ancestry",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    }
-   ],
-   "label": "Stage 2",
-   "name": "Man-At-Arms — Stage 2: bulk Dwarf pickups",
-   "notes": [
-    "Includes all of Stage 1.",
-    "Nov 25, 2026 (late): Sol Ring and Command Tower are now in the main list, so they and two basic cuts came out of this diff (now cuts 2 Mountains; ends 10 Mountains / 12 Plains, same as before).",
-    "Every Stage 2 add was under about 50 cents at the last price pull; several may already be in your extras.",
-    "Fíli the Pathfinder, An Unexpected Party, Balin, Dáin Ironfoot, Depala, Reyav and Warchanter Skald turn it from a pile of Dwarves into a Dwarf deck: tokens, anthems, double strike and refills.",
-    "Lands go to 33 with 5 mana rocks plus Treasure makers.",
-    "Austere Command stays in; Gimli's Axe is the extra cut instead.",
-    "Nov 25, 2026: War Flare and Kami's Flare (Chaos Warp covers its removal slot) replace Fortify and Amber Gristle O'Maul as cuts, since those two are already out of the main list."
-   ],
-   "out": [
-    {
-     "name": "Mountain",
-     "qty": 2
-    },
-    {
-     "name": "War Flare",
-     "qty": 1
-    },
-    {
-     "name": "Hidden Footblade",
-     "qty": 1
-    },
-    {
-     "name": "Continue?",
-     "qty": 1
-    },
-    {
-     "name": "Kemba, Kha Enduring",
-     "qty": 1
-    },
-    {
-     "name": "Bombur, Gentle Dreamer",
-     "qty": 1
-    },
-    {
-     "name": "Kami's Flare",
-     "qty": 1
-    },
-    {
-     "name": "Well-Worn Spatula",
-     "qty": 1
-    },
-    {
-     "name": "Short Sword",
-     "qty": 1
-    },
-    {
-     "name": "Barrow-Blade",
-     "qty": 1
-    },
-    {
-     "name": "Field-Tested Frying Pan",
-     "qty": 1
-    },
-    {
-     "name": "Requisition Raid",
-     "qty": 1
-    },
-    {
-     "name": "Now for Wrath, Now for Ruin!",
-     "qty": 1
-    },
-    {
-     "name": "Hobbit's Sting",
-     "qty": 1
-    },
-    {
-     "name": "Gimli's Axe",
-     "qty": 1
-    }
-   ],
-   "source": "Claude, Nov 19 2026; prices from the Nov 12 card-data pull; updated Nov 25 2026",
-   "updated": "Nov 25, 2026"
-  },
-  {
-   "adds": [],
-   "bracket": "High Bracket 2",
-   "bracketGoal": "0 Game Changers",
-   "id": "nov3-plan",
-   "in": [
-    {
-     "name": "Aerial Responder",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "An Unexpected Party",
-     "qty": 1,
-     "role": "win",
-     "type": "Enchantment"
-    },
-    {
-     "name": "Arcane Signet",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Artifact"
-    },
-    {
-     "name": "Balin, Loremaster",
-     "qty": 1,
-     "role": "draw",
-     "type": "Creature"
-    },
-    {
-     "name": "Bearded Axe",
-     "qty": 1,
-     "role": "eng",
-     "type": "Artifact"
-    },
-    {
-     "name": "Bifur, Melodic Rider",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Blackblade Reforged",
-     "qty": 1,
-     "role": "eng",
-     "type": "Artifact"
-    },
-    {
-     "name": "Bladehold War-Whip",
-     "qty": 1,
-     "role": "eng",
-     "type": "Artifact"
-    },
-    {
-     "name": "Boros Charm",
-     "qty": 1,
-     "role": "prot",
-     "type": "Instant"
-    },
-    {
-     "name": "Boros Garrison",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Chaos Warp",
-     "qty": 1,
-     "role": "rem",
-     "type": "Instant"
-    },
-    {
-     "name": "Danitha Capashen, Paragon",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Delina, Wild Mage",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Depala, Pilot Exemplar",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Diamond Pick-Axe",
-     "qty": 1,
-     "role": "eng",
-     "type": "Artifact"
-    },
-    {
-     "name": "Dwarven Hammer",
-     "qty": 1,
-     "role": "eng",
-     "type": "Artifact"
-    },
-    {
-     "name": "Dwarven Mine",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Dwarven Recruiter",
-     "qty": 1,
-     "role": "tutor",
-     "type": "Creature"
-    },
-    {
-     "name": "Dwarven Reinforcements",
-     "qty": 1,
-     "role": "win",
-     "type": "Sorcery"
-    },
-    {
-     "name": "Dáin Ironfoot",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Dáin of the Ancient Halls",
-     "qty": 1,
-     "role": "win",
-     "type": "Creature"
-    },
-    {
-     "name": "Dáin, Lord of the Iron Hills",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Evolving Wilds",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Fairgrounds Warden",
-     "qty": 1,
-     "role": "rem",
-     "type": "Creature"
-    },
-    {
-     "name": "Fearless Liberator",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Fíli and Kíli, Joyous",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Creature"
-    },
-    {
-     "name": "Fíli the Pathfinder",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Generous Gift",
-     "qty": 1,
-     "role": "rem",
-     "type": "Instant"
-    },
-    {
-     "name": "Gimli of the Glittering Caves",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Giott, King of the Dwarves",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Hard-Won Jitte",
-     "qty": 1,
-     "role": "eng",
-     "type": "Artifact"
-    },
-    {
-     "name": "Hero's Blade",
-     "qty": 1,
-     "role": "eng",
-     "type": "Artifact"
-    },
-    {
-     "name": "Iron Hills",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Iron Hills Stalwart",
+     "name": "Thorin, King of Durin's Folk",
      "qty": 1,
      "role": "eng",
      "type": "Creature"
@@ -1022,9 +544,33 @@
      "type": "Creature"
     },
     {
-     "name": "Loran's Escape",
+     "name": "Fíli and Kíli, Joyous",
+     "qty": 1,
+     "role": "ramp",
+     "type": "Creature"
+    },
+    {
+     "name": "Bearded Axe",
+     "qty": 1,
+     "role": "eng",
+     "type": "Artifact"
+    },
+    {
+     "name": "Swiftfoot Boots",
      "qty": 1,
      "role": "prot",
+     "type": "Artifact"
+    },
+    {
+     "name": "Chaos Warp",
+     "qty": 1,
+     "role": "rem",
+     "type": "Instant"
+    },
+    {
+     "name": "Generous Gift",
+     "qty": 1,
+     "role": "rem",
      "type": "Instant"
     },
     {
@@ -1040,10 +586,103 @@
      "type": "Land"
     },
     {
+     "name": "The Lonely Mountain",
+     "qty": 1,
+     "role": "land",
+     "type": "Land"
+    }
+   ],
+   "label": "Upgrade",
+   "name": "Man-At-Arms — Upgrade: bang-for-the-buck",
+   "notes": [
+    "Path to Exile and Hard-Won Jitte are already owned; the rest is about $23 at the Nov card-data prices (Winds of Abandon ~$5, Thorin King ~$3.45, Fíli and Kíli ~$3.40, Bearded Axe ~$3.40, Open the Armory ~$2.70; everything else under $2).",
+    "Stays at 31 lands: Path of Ancestry and The Lonely Mountain replace a Plains and a Mountain.",
+    "Game Changer swaps (same in every version, for Bracket 3): Enlightened Tutor for Vanquisher's Axe; Smothering Tithe for Boros Signet; Jeska's Will for Conqueror's Flail."
+   ],
+   "out": [
+    {
+     "name": "Practiced Scrollsmith",
+     "qty": 1
+    },
+    {
+     "name": "Requisition Raid",
+     "qty": 1
+    },
+    {
+     "name": "Hidden Footblade",
+     "qty": 1
+    },
+    {
+     "name": "Dwarven Mauler",
+     "qty": 1
+    },
+    {
+     "name": "Glóin, Dwarf Emissary",
+     "qty": 1
+    },
+    {
+     "name": "Mind Stone",
+     "qty": 1
+    },
+    {
+     "name": "Talisman of Conviction",
+     "qty": 1
+    },
+    {
+     "name": "Vulshok Splitter",
+     "qty": 1
+    },
+    {
+     "name": "Barrow-Blade",
+     "qty": 1
+    },
+    {
+     "name": "Kami's Flare",
+     "qty": 1
+    },
+    {
+     "name": "Hobbit's Sting",
+     "qty": 1
+    },
+    {
+     "name": "Now for Wrath, Now for Ruin!",
+     "qty": 1
+    },
+    {
+     "name": "Plains",
+     "qty": 1
+    },
+    {
+     "name": "Mountain",
+     "qty": 1
+    }
+   ],
+   "source": "Claude, Nov 28 2026, from the photo-verified main list",
+   "updated": "Nov 28, 2026"
+  },
+  {
+   "adds": [],
+   "bracket": "Maxed Bracket 2",
+   "bracketGoal": "0 Game Changers · Upgrade plus ~$190 of big-money cards; 3 Game Changer swaps for maxed Bracket 3",
+   "id": "ideal",
+   "in": [
+    {
      "name": "Path to Exile",
      "qty": 1,
      "role": "rem",
      "type": "Instant"
+    },
+    {
+     "name": "Winds of Abandon",
+     "qty": 1,
+     "role": "wipe",
+     "type": "Sorcery"
+    },
+    {
+     "name": "Hard-Won Jitte",
+     "qty": 1,
+     "role": "eng",
+     "type": "Artifact"
     },
     {
      "name": "Reyav, Master Smith",
@@ -1052,31 +691,55 @@
      "type": "Creature"
     },
     {
-     "name": "Rogue's Passage",
+     "name": "Thorin, King of Durin's Folk",
      "qty": 1,
-     "role": "land",
-     "type": "Land"
+     "role": "eng",
+     "type": "Creature"
     },
     {
-     "name": "Sunbaked Canyon",
+     "name": "Kíli the Resourceful",
      "qty": 1,
-     "role": "land",
-     "type": "Land"
+     "role": "draw",
+     "type": "Creature"
     },
     {
-     "name": "Sword of the Animist",
+     "name": "Fíli and Kíli, Joyous",
+     "qty": 1,
+     "role": "ramp",
+     "type": "Creature"
+    },
+    {
+     "name": "Bearded Axe",
      "qty": 1,
      "role": "eng",
      "type": "Artifact"
     },
     {
-     "name": "Temple of Triumph",
+     "name": "Swiftfoot Boots",
      "qty": 1,
-     "role": "land",
-     "type": "Land"
+     "role": "prot",
+     "type": "Artifact"
     },
     {
-     "name": "Terramorphic Expanse",
+     "name": "Chaos Warp",
+     "qty": 1,
+     "role": "rem",
+     "type": "Instant"
+    },
+    {
+     "name": "Generous Gift",
+     "qty": 1,
+     "role": "rem",
+     "type": "Instant"
+    },
+    {
+     "name": "Open the Armory",
+     "qty": 1,
+     "role": "tutor",
+     "type": "Sorcery"
+    },
+    {
+     "name": "Path of Ancestry",
      "qty": 1,
      "role": "land",
      "type": "Land"
@@ -1088,203 +751,74 @@
      "type": "Land"
     },
     {
-     "name": "Thorin, King of Durin's Folk",
+     "name": "Sword of Feast and Famine",
      "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Thorin, Mountain-king",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Vibranium Energy Daggers",
-     "qty": 1,
-     "role": "eng",
+     "role": "ramp",
      "type": "Artifact"
     },
     {
-     "name": "Warchanter Skald",
+     "name": "Sword of Fire and Ice",
+     "qty": 1,
+     "role": "draw",
+     "type": "Artifact"
+    },
+    {
+     "name": "Dáin of the Ancient Halls",
+     "qty": 1,
+     "role": "win",
+     "type": "Creature"
+    },
+    {
+     "name": "Stoneforge Mystic",
+     "qty": 1,
+     "role": "tutor",
+     "type": "Creature"
+    },
+    {
+     "name": "Sigarda's Aid",
+     "qty": 1,
+     "role": "eng",
+     "type": "Enchantment"
+    },
+    {
+     "name": "Akroma's Will",
+     "qty": 1,
+     "role": "prot",
+     "type": "Instant"
+    },
+    {
+     "name": "Gimli of the Glittering Caves",
      "qty": 1,
      "role": "eng",
      "type": "Creature"
     },
     {
-     "name": "Wind-Scarred Crag",
+     "name": "Embercleave",
      "qty": 1,
-     "role": "land",
-     "type": "Land"
+     "role": "win",
+     "type": "Artifact"
     },
     {
-     "name": "Éowyn, Lady of Rohan",
+     "name": "Fighter Class",
      "qty": 1,
-     "role": "eng",
-     "type": "Creature"
+     "role": "tutor",
+     "type": "Enchantment"
     },
     {
-     "name": "Óin the Brave",
+     "name": "Flawless Maneuver",
      "qty": 1,
-     "role": "eng",
-     "type": "Creature"
+     "role": "prot",
+     "type": "Instant"
     }
    ],
-   "label": "Nov 3 plan",
-   "name": "Man-At-Arms — original Nov 3 vault build",
+   "label": "Ideal",
+   "name": "Man-At-Arms — Ideal",
    "notes": [
-    "Kept for reference while the sleeved deck works toward it. Dáin of the Ancient Halls is now about $36, so it is no longer a bulk pick.",
-    "Nov 25, 2026 (late): Sol Ring and Command Tower moved into the main list, so this diff no longer adds them and cuts one fewer Mountain and Plains."
+    "Includes all of the Upgrade.",
+    "Big-money adds: Sword of Feast and Famine ~$37, Dáin of the Ancient Halls ~$36, Stoneforge Mystic ~$29, Sword of Fire and Ice ~$17, Sigarda's Aid ~$17, Akroma's Will ~$15, Gimli of the Glittering Caves ~$13, Embercleave ~$9.50, Fighter Class ~$9, Flawless Maneuver ~$7.60. Goes over the $150 league cap.",
+    "Game Changer swaps (same in every version, for Bracket 3): Enlightened Tutor for Vanquisher's Axe; Smothering Tithe for Boros Signet; Jeska's Will for Conqueror's Flail."
    ],
    "out": [
-    {
-     "name": "Adaptive Omnitool",
-     "qty": 1
-    },
-    {
-     "name": "Relentless Assault",
-     "qty": 1
-    },
-    {
-     "name": "Andúril, Flame of the West",
-     "qty": 1
-    },
-    {
-     "name": "Argentum Armor",
-     "qty": 1
-    },
-    {
-     "name": "Austere Command",
-     "qty": 1
-    },
-    {
-     "name": "Barrow-Blade",
-     "qty": 1
-    },
-    {
-     "name": "Bastion Protector",
-     "qty": 1
-    },
-    {
-     "name": "Brawler's Plate",
-     "qty": 1
-    },
-    {
-     "name": "Burn, Burn, Tree and Fern",
-     "qty": 1
-    },
-    {
-     "name": "Celebrate the Mountain-king",
-     "qty": 1
-    },
-    {
-     "name": "Champion's Helm",
-     "qty": 1
-    },
-    {
-     "name": "Clifftop Retreat",
-     "qty": 1
-    },
-    {
-     "name": "Conqueror's Flail",
-     "qty": 1
-    },
-    {
-     "name": "Continue?",
-     "qty": 1
-    },
-    {
-     "name": "Darksteel Axe",
-     "qty": 1
-    },
-    {
-     "name": "Disenchant",
-     "qty": 1
-    },
-    {
-     "name": "Field-Tested Frying Pan",
-     "qty": 1
-    },
-    {
-     "name": "Seize the Day",
-     "qty": 1
-    },
-    {
-     "name": "Furycalm Snarl",
-     "qty": 1
-    },
-    {
-     "name": "Gimli's Axe",
-     "qty": 1
-    },
-    {
-     "name": "Glóin, Dwarf Emissary",
-     "qty": 1
-    },
-    {
-     "name": "Great Hall of the Citadel",
-     "qty": 1
-    },
-    {
-     "name": "Hidden Footblade",
-     "qty": 1
-    },
-    {
-     "name": "Hobbit's Sting",
-     "qty": 1
-    },
-    {
-     "name": "Kami's Flare",
-     "qty": 1
-    },
-    {
-     "name": "Kemba, Kha Enduring",
-     "qty": 1
-    },
-    {
-     "name": "Lorehold Charm",
-     "qty": 1
-    },
-    {
-     "name": "Loxodon Warhammer",
-     "qty": 1
-    },
-    {
-     "name": "Mask of Memory",
-     "qty": 1
-    },
-    {
-     "name": "Meteoric Mace",
-     "qty": 1
-    },
-    {
-     "name": "Mines of Moria",
-     "qty": 1
-    },
-    {
-     "name": "Mithril Coat",
-     "qty": 1
-    },
-    {
-     "name": "Mountain",
-     "qty": 3
-    },
-    {
-     "name": "Nettlecyst",
-     "qty": 1
-    },
-    {
-     "name": "Now for Wrath, Now for Ruin!",
-     "qty": 1
-    },
-    {
-     "name": "O-Naginata",
-     "qty": 1
-    },
-    {
-     "name": "Plains",
-     "qty": 1
-    },
     {
      "name": "Practiced Scrollsmith",
      "qty": 1
@@ -1294,35 +828,23 @@
      "qty": 1
     },
     {
-     "name": "Rogue's Gloves",
+     "name": "Hidden Footblade",
      "qty": 1
     },
     {
-     "name": "Short Sword",
+     "name": "Dwarven Mauler",
      "qty": 1
     },
     {
-     "name": "Sting, Bilbo's Sword",
+     "name": "Glóin, Dwarf Emissary",
      "qty": 1
     },
     {
-     "name": "Sting, the Glinting Dagger",
+     "name": "Mind Stone",
      "qty": 1
     },
     {
-     "name": "Sunscorched Divide",
-     "qty": 1
-    },
-    {
-     "name": "The Grey Havens",
-     "qty": 1
-    },
-    {
-     "name": "Torch Gauntlet",
-     "qty": 1
-    },
-    {
-     "name": "Umezawa's Jitte",
+     "name": "Talisman of Conviction",
      "qty": 1
     },
     {
@@ -1330,20 +852,72 @@
      "qty": 1
     },
     {
-     "name": "War Flare",
+     "name": "Barrow-Blade",
      "qty": 1
     },
     {
-     "name": "War of the Last Alliance",
+     "name": "Kami's Flare",
      "qty": 1
     },
     {
-     "name": "Well-Worn Spatula",
+     "name": "Hobbit's Sting",
+     "qty": 1
+    },
+    {
+     "name": "Now for Wrath, Now for Ruin!",
+     "qty": 1
+    },
+    {
+     "name": "Plains",
+     "qty": 1
+    },
+    {
+     "name": "Mountain",
+     "qty": 1
+    },
+    {
+     "name": "Dwarven Mattock",
+     "qty": 1
+    },
+    {
+     "name": "Dwarven Shortsword",
+     "qty": 1
+    },
+    {
+     "name": "Seize the Day",
+     "qty": 1
+    },
+    {
+     "name": "Dori, Bearer of Friends",
+     "qty": 1
+    },
+    {
+     "name": "Sting, the Glinting Dagger",
+     "qty": 1
+    },
+    {
+     "name": "Lorehold Charm",
+     "qty": 1
+    },
+    {
+     "name": "Bombur, Gentle Dreamer",
+     "qty": 1
+    },
+    {
+     "name": "Loxodon Warhammer",
+     "qty": 1
+    },
+    {
+     "name": "Gimli's Axe",
+     "qty": 1
+    },
+    {
+     "name": "Vow to Erebor",
      "qty": 1
     }
    ],
-   "source": "Built by Claude Nov 3, 2026 (was the main list until Nov 19)",
-   "updated": "Nov 3, 2026"
+   "source": "Claude, Nov 28 2026",
+   "updated": "Nov 28, 2026"
   }
  ]
 }

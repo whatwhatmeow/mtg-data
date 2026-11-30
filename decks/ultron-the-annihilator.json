@@ -1,209 +1,179 @@
 {
  "adds": [
   {
-   "name": "Kingpin, Wilson Fisk",
-   "status": "check",
-   "why": "In the 99 (added Nov 24, confirm you own it or buy, about $0.50). 3/6 menace Villain: two Treasures once a turn when you sacrifice a creature; each Treasure drains with Ultron. Replaced Common Crook."
-  },
-  {
-   "name": "Genesis of the Daleks",
-   "status": "check",
-   "why": "In the 99 (added Nov 24, confirm you own it or buy, about $0.43). Six 3/3 menace Dalek artifact tokens over three turns. Sacrifice most before chapter IV so the villainous choice favors you. Replaced Sign in Blood."
-  },
-  {
-   "name": "Phyrexian Scriptures",
-   "status": "check",
-   "why": "In the 99 (added Nov 24, confirm you own it or buy, about $0.25-$0.90). Near one-sided wipe: Ultron and the artifact army survive. Chapter I: make Disciple of the Vault (or Plunderer) an artifact. Sacrifice your other nonartifact creatures before chapter II. Replaced Village Rites."
-  },
-  {
-   "name": "Idol of Oblivion",
-   "status": "check",
-   "why": "In the 99 (added Nov 24, confirm you own it or buy). Draws most turns since a token is made almost every turn; make the token before tapping it. Replaced Hot Dog Cart."
+   "name": "Ashnod's Altar",
+   "status": "wishlist",
+   "why": "Buy wave 1 (#1, ~$8.92). Swap out: Arcane Signet. Sacrifice a creature for {C}{C}: the big turns come from here."
   },
   {
    "name": "Disciple of the Vault",
    "status": "wishlist",
-   "why": "In the 99 (buy). A second drain on every artifact that dies: two life a sacrifice with Ultron."
-  },
-  {
-   "name": "Marionette Master",
-   "status": "wishlist",
-   "why": "In the 99 (buy). Three Servos, and every artifact of yours that dies drains one opponent for Marionette's power."
-  },
-  {
-   "name": "Mirkwood Bats",
-   "status": "wishlist",
-   "why": "In the 99 (buy). Drains on every token made and every token sacrificed."
-  },
-  {
-   "name": "Pitiless Plunderer",
-   "status": "wishlist",
-   "why": "In the 99 (buy). Treasure for each creature that dies: the Treasure drains again when you use it."
-  },
-  {
-   "name": "Bastion of Remembrance",
-   "status": "wishlist",
-   "why": "In the 99 (buy). Drain on every creature death."
-  },
-  {
-   "name": "Zulaport Cutthroat",
-   "status": "wishlist",
-   "why": "In the 99 (buy). Drain on every creature death."
-  },
-  {
-   "name": "Doom Reigns Supreme",
-   "status": "check",
-   "why": "In the 99 (check). Drains on every Villain that enters, and Ultron's tokens are Robot Villains. Yours is on Loki's list (D tier); take it if Loki isn't built, or buy one."
-  },
-  {
-   "name": "Mirrorworks",
-   "status": "wishlist",
-   "why": "In the 99 (buy). Copies nontoken artifacts too."
-  },
-  {
-   "name": "Viscera Seer",
-   "status": "wishlist",
-   "why": "In the 99 (buy). Free sacrifice outlet."
-  },
-  {
-   "name": "Ashnod's Altar",
-   "status": "wishlist",
-   "why": "In the 99 (buy). Sacrifice a creature for {C}{C}: the big turns come from here."
+   "why": "Buy wave 1 (#2, ~$0.90). Swap out: Crossbones, Malicious Mercenary. A second drain on every artifact that dies: two life a sacrifice with Ultron."
   },
   {
    "name": "Skullclamp",
    "status": "wishlist",
-   "why": "In the 99 (buy). Yours is in Cloud. Servos, Myr and Robot tokens become two cards each."
+   "why": "Buy wave 1 (#3, ~$3.18). Swap out: Eerie Gravestone. Yours is in Cloud. Servos, Myr and Robot tokens become two cards each."
   },
   {
-   "name": "Deadly Dispute",
-   "status": "owned",
-   "why": "In the 99 (owned: your second copy; the first stays in Doom Unrivaled). Every artifact sacrificed drains with Ultron, and the Treasure drains again."
-  },
-  {
-   "name": "Trading Post",
-   "status": "check",
-   "why": "In the 99 (precon spare). Spare from the ripped Marvel precons. Sac a creature to get an artifact back."
-  },
-  {
-   "name": "Servo Schematic",
+   "name": "Pitiless Plunderer",
    "status": "wishlist",
-   "why": "In the 99 (buy). Servo when it enters and when it dies."
+   "why": "Buy wave 1 (#4, ~$3.44). Swap out: Common Crook. Treasure for each creature that dies: the Treasure drains again when you use it."
+  },
+  {
+   "name": "Zulaport Cutthroat",
+   "status": "wishlist",
+   "why": "Buy wave 1 (#5, ~$1.13). Swap out: Arnim Zola, Bio-Fanatic. Drain on every creature death."
+  },
+  {
+   "name": "Mirkwood Bats",
+   "status": "wishlist",
+   "why": "Buy wave 1 (#6, ~$1.08). Swap out: Merciless Enforcers. Drains on every token made and every token sacrificed."
+  },
+  {
+   "name": "Marionette Master",
+   "status": "wishlist",
+   "why": "Buy wave 1 (#7, ~$1.46). Swap out: Steel Hellkite. Three Servos, and every artifact of yours that dies drains one opponent for Marionette's power."
+  },
+  {
+   "name": "Bastion of Remembrance",
+   "status": "wishlist",
+   "why": "Buy wave 1 (#8, ~$0.28). Swap out: Hot Dog Cart. Drain on every creature death."
+  },
+  {
+   "name": "Viscera Seer",
+   "status": "wishlist",
+   "why": "Buy wave 1 (#9, ~$0.54). Swap out: Mechanical Mobster. Free sacrifice outlet."
+  },
+  {
+   "name": "Idol of Oblivion",
+   "status": "check",
+   "why": "Buy wave 2 (#10, ~$1.82). One is in Namor; check for a spare. Swap out: Sign in Blood. Draws most turns since a token is made almost every turn; make the token before tapping it."
+  },
+  {
+   "name": "Genesis of the Daleks",
+   "status": "wishlist",
+   "why": "Buy wave 2 (#11, ~$0.43). Swap out: Baron Strucker, HYDRA Overlord. Six 3/3 menace Dalek artifact tokens over three turns. Sacrifice most before chapter IV so the villainous choice favors you."
+  },
+  {
+   "name": "Phyrexian Scriptures",
+   "status": "wishlist",
+   "why": "Buy wave 2 (#12, ~$0.58). Swap out: Risky Research. Near one-sided wipe: Ultron and the artifact army survive; chapter I makes Disciple or Plunderer an artifact. Sacrifice your other nonartifact creatures before chapter II."
+  },
+  {
+   "name": "Doom Reigns Supreme",
+   "status": "check",
+   "why": "Buy wave 2 (#13, ~$0.32). Yours is on Loki's list (D tier): take it if Loki isn't sleeved. Swap out: Tombstone, Career Criminal. Drains on every Villain that enters, and Ultron's tokens are Robot Villains."
   },
   {
    "name": "Myr Battlesphere",
    "status": "wishlist",
-   "why": "In the 99 (buy). Five bodies; a Construct, so Overlord pumps it."
+   "why": "Buy wave 2 (#14, ~$0.24). Swap out: News Helicopter. Five bodies; a Construct, so Overlord pumps it."
   },
   {
-   "name": "Ichor Wellspring",
+   "name": "Servo Schematic",
    "status": "wishlist",
-   "why": "In the 99 (buy). Draw on enter and on death."
-  },
-  {
-   "name": "Coveted Jewel",
-   "status": "check",
-   "why": "In the 99 (precon spare). Spare from the ripped Marvel precons."
-  },
-  {
-   "name": "Read the Bones",
-   "status": "wishlist",
-   "why": "In the 99 (buy)."
+   "why": "Buy wave 2 (#15, ~$0.26). Swap out: Living Brain, Mechanical Marvel. Servo when it enters and when it dies."
   },
   {
    "name": "Infernal Grasp",
    "status": "wishlist",
-   "why": "In the 99 (buy)."
+   "why": "Buy wave 2 (#16, ~$0.28). Swap out: Venom's Hunger."
   },
   {
    "name": "Go for the Throat",
    "status": "wishlist",
-   "why": "In the 99 (buy)."
+   "why": "Buy wave 2 (#17, ~$0.26). Swap out: Hour of Defeat."
   },
   {
    "name": "Bone Shards",
    "status": "wishlist",
-   "why": "In the 99 (buy). Sacrifice a token to kill a creature or planeswalker."
+   "why": "Buy wave 2 (#18, ~$0.18). Swap out: Dark Deed. Sacrifice a token to kill a creature or planeswalker."
   },
   {
    "name": "Bitter Triumph",
    "status": "wishlist",
-   "why": "In the 99 (buy)."
+   "why": "Buy wave 2 (#19, ~$0.32). Swap out: Scorpion's Sting."
   },
   {
    "name": "Feed the Swarm",
    "status": "wishlist",
-   "why": "In the 99 (buy). Yours are on Loki's and Sauron's lists. Hits enchantments too."
+   "why": "Buy wave 2 (#20, ~$0.23). Swap out: Icy Manipulator. Yours are on Loki's and Sauron's lists. Hits enchantments too."
   },
   {
-   "name": "Meteor Golem",
-   "status": "check",
-   "why": "In the 99 (precon spare). Spare from the ripped precons. Kept Nov 24 by choice: answers anything and drains when sacrificed."
+   "name": "Read the Bones",
+   "status": "wishlist",
+   "why": "Buy wave 3 (#21, ~$0.20). Swap out: Visions of Villainy."
+  },
+  {
+   "name": "Mirrorworks",
+   "status": "wishlist",
+   "why": "Buy wave 3 (#22, ~$1.91). Swap out: Isolinear Processor. Copies nontoken artifacts too."
   },
   {
    "name": "Massacre Wurm",
    "status": "wishlist",
-   "why": "In the 99 (buy). Wipes small creatures, drains for each."
+   "why": "Buy wave 3 (#23, ~$2.78). Swap out: Sandman's Quicksand. Wipes small creatures, drains for each."
   },
   {
    "name": "Swiftfoot Boots",
    "status": "wishlist",
-   "why": "In the 99 (buy). Hexproof and haste for Ultron."
-  },
-  {
-   "name": "Throne of the High City",
-   "status": "check",
-   "why": "In the 99 (precon spare). Spare from the ripped Marvel precons."
-  },
-  {
-   "name": "Myriad Landscape",
-   "status": "wishlist",
-   "why": "In the 99 (buy)."
+   "why": "Buy wave 3 (#24, ~$1.22). Swap out: Stolen Stark Tech. Hexproof and haste for Ultron."
   },
   {
    "name": "War Room",
    "status": "wishlist",
-   "why": "In the 99 (buy). Draw for 1 life."
-  },
-  {
-   "name": "Buried Ruin",
-   "status": "wishlist",
-   "why": "In the 99 (buy). Gets an artifact back."
-  },
-  {
-   "name": "Darksteel Citadel",
-   "status": "wishlist",
-   "why": "In the 99 (buy). Artifact land for Metalwork and Cranial Plating."
-  },
-  {
-   "name": "Treasure Vault",
-   "status": "wishlist",
-   "why": "In the 99 (buy). Cash in for Treasures late: each drains."
+   "why": "Buy wave 3 (#25, ~$1.67). Swap out: a Swamp. Draw for 1 life."
   },
   {
    "name": "Castle Locthwain",
    "status": "wishlist",
-   "why": "In the 99 (buy). Untapped Swamp-ish land that draws."
+   "why": "Buy wave 3 (#26, ~$1.07). Swap out: a Swamp. Untapped Swamp-ish land that draws."
+  },
+  {
+   "name": "Treasure Vault",
+   "status": "wishlist",
+   "why": "Buy wave 3 (#27, ~$1.12). Swap out: a Swamp. Cash in for Treasures late: each drains."
+  },
+  {
+   "name": "Buried Ruin",
+   "status": "wishlist",
+   "why": "Buy wave 3 (#28, ~$0.26). Swap out: a Swamp. Gets an artifact back."
+  },
+  {
+   "name": "Darksteel Citadel",
+   "status": "wishlist",
+   "why": "Buy wave 3 (#29, ~$0.49). Swap out: a Swamp. Artifact land for Metalwork and Cranial Plating."
+  },
+  {
+   "name": "Myriad Landscape",
+   "status": "wishlist",
+   "why": "Buy wave 3 (#30, ~$0.18). Swap out: a Swamp."
+  },
+  {
+   "name": "Ichor Wellspring",
+   "status": "wishlist",
+   "why": "Option, ~$0.29: draw on enter and on death. Dropped from the buy list Nov 28 when both Visions went in."
   },
   {
    "name": "Liliana, Dreadhorde General",
    "status": "wishlist",
-   "why": "Upgrade, about $10. A card for every creature that dies. Suggested cut: re-pick at upgrade time (Village Rites already cut Nov 24)."
+   "why": "Upgrade, about $10. A card for every creature that dies. Comes after the buy waves."
   },
   {
    "name": "Grim Hireling",
    "status": "wishlist",
-   "why": "Upgrade, about $11. Two Treasures on combat damage; Treasures drain. Suggested cut: re-pick at upgrade time (Village Rites already cut Nov 24)."
+   "why": "Upgrade, about $11. Two Treasures on combat damage; Treasures drain. Comes after the buy waves."
   },
   {
    "name": "Revel in Riches",
    "status": "wishlist",
-   "why": "Upgrade, about $20. Treasures off opposing deaths, and an alternate win. Suggested cut: re-pick at upgrade time (Hot Dog Cart already cut Nov 24)."
+   "why": "Upgrade, about $20. Treasures off opposing deaths, and an alternate win. Comes after the buy waves."
   },
   {
    "name": "Roaming Throne",
    "status": "wishlist",
-   "why": "Upgrade, about $47. Name Robot: Ultron's token trigger and Ultron, Artificial Malevolence's copy trigger both happen twice. Suggested cut: re-pick at upgrade time (Sign in Blood already cut Nov 24)."
+   "why": "Upgrade, about $47. Name Robot: Ultron's token trigger and Ultron, Artificial Malevolence's copy trigger both happen twice. Comes after the buy waves."
   },
   {
    "name": "Galactus, Devourer of Worlds",
@@ -231,21 +201,6 @@
    "why": "Cut Nov 23 for Chief of the Foundry. Five mana and slow; back in if you want more recursion."
   },
   {
-   "name": "Eerie Gravestone",
-   "status": "owned",
-   "why": "Cut Nov 23 for Doctor Doom."
-  },
-  {
-   "name": "The Vision",
-   "status": "check",
-   "why": "In the 99 (check binder; Marvel rare, about $0.54). Flying 2/5 Robot: each noncreature spell gives double strike, indestructible or a card."
-  },
-  {
-   "name": "Vision, Synthezoid Avenger",
-   "status": "check",
-   "why": "Alternative Vision, likely a spare from the ripped Avengers precon. Flying Robot that grows or phases out on opponents' spells. Swap it for The Vision if that's the copy you have."
-  },
-  {
    "name": "Myr Retriever",
    "status": "wishlist",
    "why": "Cut Nov 23 for The Vision (was a buy)."
@@ -256,27 +211,12 @@
    "why": "Cut Nov 23 for Ultron Drone: neither it nor its Villain token is an artifact, so no Ultron drain and no Chief or Overlord pump."
   },
   {
-   "name": "Common Crook",
-   "status": "owned",
-   "why": "Cut Nov 24 for Kingpin, Wilson Fisk."
-  },
-  {
-   "name": "Sign in Blood",
-   "status": "owned",
-   "why": "Cut Nov 24 for Genesis of the Daleks."
-  },
-  {
-   "name": "Hot Dog Cart",
-   "status": "owned",
-   "why": "Cut Nov 24 for Idol of Oblivion."
-  },
-  {
    "name": "Village Rites",
    "status": "wishlist",
    "why": "Cut Nov 24 for Phyrexian Scriptures (was a buy; no longer needed)."
   }
  ],
- "baseLabel": "Main (built from cuts and spares)",
+ "baseLabel": "Sleeve today (owned cards + stand-ins)",
  "bracket": "Bracket 2",
  "bracketGoal": "0 Game Changers, no infinite combos · built to hold up at a Bracket 3 table",
  "cards": [
@@ -299,51 +239,51 @@
    "type": "Creature"
   },
   {
-   "name": "Disciple of the Vault",
+   "name": "Crossbones, Malicious Mercenary",
    "qty": 1,
    "role": "win",
    "type": "Creature"
   },
   {
-   "name": "Marionette Master",
+   "name": "Steel Hellkite",
+   "qty": 1,
+   "role": "rem",
+   "type": "Creature"
+  },
+  {
+   "name": "Merciless Enforcers",
    "qty": 1,
    "role": "win",
    "type": "Creature"
   },
   {
-   "name": "Mirkwood Bats",
-   "qty": 1,
-   "role": "win",
-   "type": "Creature"
-  },
-  {
-   "name": "Pitiless Plunderer",
+   "name": "Common Crook",
    "qty": 1,
    "role": "ramp",
    "type": "Creature"
   },
   {
-   "name": "Bastion of Remembrance",
+   "name": "Hot Dog Cart",
    "qty": 1,
-   "role": "win",
-   "type": "Enchantment"
+   "role": "ramp",
+   "type": "Artifact"
   },
   {
-   "name": "Zulaport Cutthroat",
+   "name": "Arnim Zola, Bio-Fanatic",
    "qty": 1,
-   "role": "win",
+   "role": "eng",
    "type": "Creature"
   },
   {
-   "name": "Doom Reigns Supreme",
+   "name": "Tombstone, Career Criminal",
    "qty": 1,
-   "role": "win",
-   "type": "Enchantment"
+   "role": "recur",
+   "type": "Creature"
   },
   {
-   "name": "Mirrorworks",
+   "name": "Isolinear Processor",
    "qty": 1,
-   "role": "eng",
+   "role": "draw",
    "type": "Artifact"
   },
   {
@@ -359,13 +299,13 @@
    "type": "Enchantment"
   },
   {
-   "name": "Viscera Seer",
+   "name": "Mechanical Mobster",
    "qty": 1,
-   "role": "eng",
+   "role": "draw",
    "type": "Creature"
   },
   {
-   "name": "Ashnod's Altar",
+   "name": "Arcane Signet",
    "qty": 1,
    "role": "ramp",
    "type": "Artifact"
@@ -377,7 +317,7 @@
    "type": "Creature"
   },
   {
-   "name": "Skullclamp",
+   "name": "Eerie Gravestone",
    "qty": 1,
    "role": "draw",
    "type": "Artifact"
@@ -389,10 +329,10 @@
    "type": "Instant"
   },
   {
-   "name": "Phyrexian Scriptures",
+   "name": "Risky Research",
    "qty": 1,
-   "role": "wipe",
-   "type": "Enchantment"
+   "role": "draw",
+   "type": "Sorcery"
   },
   {
    "name": "Nasty End",
@@ -413,13 +353,13 @@
    "type": "Creature"
   },
   {
-   "name": "Servo Schematic",
+   "name": "Living Brain, Mechanical Marvel",
    "qty": 1,
    "role": "eng",
-   "type": "Artifact"
+   "type": "Creature"
   },
   {
-   "name": "Myr Battlesphere",
+   "name": "News Helicopter",
    "qty": 1,
    "role": "win",
    "type": "Creature"
@@ -437,10 +377,10 @@
    "type": "Artifact"
   },
   {
-   "name": "Idol of Oblivion",
+   "name": "Sign in Blood",
    "qty": 1,
    "role": "draw",
-   "type": "Artifact"
+   "type": "Sorcery"
   },
   {
    "name": "Kingpin, Wilson Fisk",
@@ -485,10 +425,10 @@
    "type": "Creature"
   },
   {
-   "name": "Ichor Wellspring",
+   "name": "Vision, Synthezoid Avenger",
    "qty": 1,
-   "role": "draw",
-   "type": "Artifact"
+   "role": "prot",
+   "type": "Creature"
   },
   {
    "name": "Doctor Doom",
@@ -581,46 +521,46 @@
    "type": "Creature"
   },
   {
-   "name": "Read the Bones",
+   "name": "Visions of Villainy",
    "qty": 1,
    "role": "draw",
-   "type": "Sorcery"
-  },
-  {
-   "name": "Genesis of the Daleks",
-   "qty": 1,
-   "role": "win",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Infernal Grasp",
-   "qty": 1,
-   "role": "rem",
    "type": "Instant"
   },
   {
-   "name": "Go for the Throat",
+   "name": "Baron Strucker, HYDRA Overlord",
    "qty": 1,
-   "role": "rem",
-   "type": "Instant"
+   "role": "eng",
+   "type": "Creature"
   },
   {
-   "name": "Bone Shards",
+   "name": "Venom's Hunger",
    "qty": 1,
    "role": "rem",
    "type": "Sorcery"
   },
   {
-   "name": "Bitter Triumph",
+   "name": "Hour of Defeat",
    "qty": 1,
    "role": "rem",
    "type": "Instant"
   },
   {
-   "name": "Feed the Swarm",
+   "name": "Dark Deed",
    "qty": 1,
    "role": "rem",
-   "type": "Sorcery"
+   "type": "Instant"
+  },
+  {
+   "name": "Scorpion's Sting",
+   "qty": 1,
+   "role": "rem",
+   "type": "Instant"
+  },
+  {
+   "name": "Icy Manipulator",
+   "qty": 1,
+   "role": "rem",
+   "type": "Artifact"
   },
   {
    "name": "The Spot's Portal",
@@ -647,10 +587,10 @@
    "type": "Sorcery"
   },
   {
-   "name": "Massacre Wurm",
+   "name": "Sandman's Quicksand",
    "qty": 1,
    "role": "wipe",
-   "type": "Creature"
+   "type": "Sorcery"
   },
   {
    "name": "Exsanguinate",
@@ -665,7 +605,7 @@
    "type": "Artifact"
   },
   {
-   "name": "Swiftfoot Boots",
+   "name": "Stolen Stark Tech",
    "qty": 1,
    "role": "prot",
    "type": "Artifact"
@@ -707,44 +647,8 @@
    "type": "Land"
   },
   {
-   "name": "Myriad Landscape",
-   "qty": 1,
-   "role": "land",
-   "type": "Land"
-  },
-  {
-   "name": "War Room",
-   "qty": 1,
-   "role": "land",
-   "type": "Land"
-  },
-  {
-   "name": "Buried Ruin",
-   "qty": 1,
-   "role": "land",
-   "type": "Land"
-  },
-  {
-   "name": "Darksteel Citadel",
-   "qty": 1,
-   "role": "land",
-   "type": "Land"
-  },
-  {
-   "name": "Treasure Vault",
-   "qty": 1,
-   "role": "land",
-   "type": "Land"
-  },
-  {
-   "name": "Castle Locthwain",
-   "qty": 1,
-   "role": "land",
-   "type": "Land"
-  },
-  {
    "name": "Swamp",
-   "qty": 22,
+   "qty": 28,
    "role": "land",
    "type": "Land"
   }
@@ -758,6 +662,9 @@
  "format": "Commander",
  "name": "Ultron: Age of Annihilation",
  "notes": [
+  "Nov 28, 2026: Andrew owns both colorless Visions, so both are in: The Vision for Spider-Slayer and Vision, Synthezoid Avenger for Codex Shredder. Ichor Wellspring (Codex Shredder's planned buy) and The Vision dropped off the buy list.",
+  "Nov 28, 2026: News Helicopter (Marvel common: 3-mana flying artifact Construct, makes a 1/1 Citizen) in for Steel Seraph, which is white and not legal here.",
+  "Nov 28, 2026: main list is now the sleeve-today build from cards you own: the 45 free cards, Kingpin, Deadly Dispute, the precon spares, and 26 owned stand-ins (Marvel commons/uncommons you have playsets of, your Steel Hellkites, Icy Manipulator, the cards cut from this deck, a house Arcane Signet, and Isolinear Processor, which you said belongs here; it's still in Doom Unrivaled's list). The 6 lands you don't own are Swamps for now (28 Swamps). Each buy in the planned adds names the stand-in it replaces; the buy-everything list is the 'Fully Built' version. Buy total about $37 at cheapest printings (wave 1, the nine biggest upgrades: about $21).",
   "Nov 25, 2026: Andrew has two Deadly Dispute, so one stays in Doom Unrivaled and the second goes here. Marked owned; off the buy list.",
   "Nov 24, 2026: four swaps. Kingpin, Wilson Fisk in for Common Crook (two Treasures once a turn off any creature sacrifice; Villain for Doom Reigns Supreme). Genesis of the Daleks in for Sign in Blood (six 3/3 menace artifact Daleks; sacrifice most before chapter IV). Phyrexian Scriptures in for Village Rites (near one-sided wipe: the artifact army and Ultron survive; chapter I makes Disciple or Plunderer an artifact; sacrifice your other nonartifact creatures before chapter II). Idol of Oblivion in for Hot Dog Cart (draws most turns; make a token first). Meteor Golem kept by choice. Considered and passed: Graaz (forces the aristocrats to attack, resets sizes to 5/3), Charcoal Diamond (enters tapped; Mind Stone or Arcane Signet better if a rock is wanted).",
   "Nov 23, 2026: Ultron Drone back in for Agents of HYDRA (the only creature here whose body and token are both nonartifact).",
@@ -776,6 +683,304 @@
  "source": "Nov 23, 2026 build from deck cuts, the Doom Unrivaled bench, the ripped precons and Marvel commons; replaces the Ultron, Artificial Malevolence build",
  "target": 100,
  "themeLabel": "Robot army aristocrats: every artifact that dies drains",
- "updated": "Nov 25, 2026",
- "variants": []
+ "updated": "Nov 28, 2026",
+ "variants": [
+  {
+   "adds": [],
+   "bracket": "Bracket 2",
+   "bracketGoal": "0 Game Changers, no infinite combos · built to hold up at a Bracket 3 table",
+   "id": "full",
+   "in": [
+    {
+     "name": "Disciple of the Vault",
+     "qty": 1,
+     "role": "win",
+     "type": "Creature"
+    },
+    {
+     "name": "Marionette Master",
+     "qty": 1,
+     "role": "win",
+     "type": "Creature"
+    },
+    {
+     "name": "Mirkwood Bats",
+     "qty": 1,
+     "role": "win",
+     "type": "Creature"
+    },
+    {
+     "name": "Pitiless Plunderer",
+     "qty": 1,
+     "role": "ramp",
+     "type": "Creature"
+    },
+    {
+     "name": "Bastion of Remembrance",
+     "qty": 1,
+     "role": "win",
+     "type": "Enchantment"
+    },
+    {
+     "name": "Zulaport Cutthroat",
+     "qty": 1,
+     "role": "win",
+     "type": "Creature"
+    },
+    {
+     "name": "Mirrorworks",
+     "qty": 1,
+     "role": "eng",
+     "type": "Artifact"
+    },
+    {
+     "name": "Viscera Seer",
+     "qty": 1,
+     "role": "eng",
+     "type": "Creature"
+    },
+    {
+     "name": "Ashnod's Altar",
+     "qty": 1,
+     "role": "ramp",
+     "type": "Artifact"
+    },
+    {
+     "name": "Skullclamp",
+     "qty": 1,
+     "role": "draw",
+     "type": "Artifact"
+    },
+    {
+     "name": "Servo Schematic",
+     "qty": 1,
+     "role": "eng",
+     "type": "Artifact"
+    },
+    {
+     "name": "Myr Battlesphere",
+     "qty": 1,
+     "role": "win",
+     "type": "Creature"
+    },
+    {
+     "name": "Read the Bones",
+     "qty": 1,
+     "role": "draw",
+     "type": "Sorcery"
+    },
+    {
+     "name": "Infernal Grasp",
+     "qty": 1,
+     "role": "rem",
+     "type": "Instant"
+    },
+    {
+     "name": "Go for the Throat",
+     "qty": 1,
+     "role": "rem",
+     "type": "Instant"
+    },
+    {
+     "name": "Bone Shards",
+     "qty": 1,
+     "role": "rem",
+     "type": "Sorcery"
+    },
+    {
+     "name": "Bitter Triumph",
+     "qty": 1,
+     "role": "rem",
+     "type": "Instant"
+    },
+    {
+     "name": "Feed the Swarm",
+     "qty": 1,
+     "role": "rem",
+     "type": "Sorcery"
+    },
+    {
+     "name": "Massacre Wurm",
+     "qty": 1,
+     "role": "wipe",
+     "type": "Creature"
+    },
+    {
+     "name": "Swiftfoot Boots",
+     "qty": 1,
+     "role": "prot",
+     "type": "Artifact"
+    },
+    {
+     "name": "Genesis of the Daleks",
+     "qty": 1,
+     "role": "win",
+     "type": "Enchantment"
+    },
+    {
+     "name": "Phyrexian Scriptures",
+     "qty": 1,
+     "role": "wipe",
+     "type": "Enchantment"
+    },
+    {
+     "name": "Idol of Oblivion",
+     "qty": 1,
+     "role": "draw",
+     "type": "Artifact"
+    },
+    {
+     "name": "Doom Reigns Supreme",
+     "qty": 1,
+     "role": "win",
+     "type": "Enchantment"
+    },
+    {
+     "name": "Myriad Landscape",
+     "qty": 1,
+     "role": "land",
+     "type": "Land"
+    },
+    {
+     "name": "War Room",
+     "qty": 1,
+     "role": "land",
+     "type": "Land"
+    },
+    {
+     "name": "Buried Ruin",
+     "qty": 1,
+     "role": "land",
+     "type": "Land"
+    },
+    {
+     "name": "Darksteel Citadel",
+     "qty": 1,
+     "role": "land",
+     "type": "Land"
+    },
+    {
+     "name": "Treasure Vault",
+     "qty": 1,
+     "role": "land",
+     "type": "Land"
+    },
+    {
+     "name": "Castle Locthwain",
+     "qty": 1,
+     "role": "land",
+     "type": "Land"
+    }
+   ],
+   "label": "Fully Built",
+   "name": "Ultron: Age of Annihilation (Fully Built)",
+   "notes": [
+    "Every buy from the planned adds swapped in for its stand-in, and the 6 lands for 6 Swamps."
+   ],
+   "out": [
+    {
+     "name": "Crossbones, Malicious Mercenary",
+     "qty": 1
+    },
+    {
+     "name": "Steel Hellkite",
+     "qty": 1
+    },
+    {
+     "name": "Merciless Enforcers",
+     "qty": 1
+    },
+    {
+     "name": "Common Crook",
+     "qty": 1
+    },
+    {
+     "name": "Hot Dog Cart",
+     "qty": 1
+    },
+    {
+     "name": "Arnim Zola, Bio-Fanatic",
+     "qty": 1
+    },
+    {
+     "name": "Isolinear Processor",
+     "qty": 1
+    },
+    {
+     "name": "Mechanical Mobster",
+     "qty": 1
+    },
+    {
+     "name": "Arcane Signet",
+     "qty": 1
+    },
+    {
+     "name": "Eerie Gravestone",
+     "qty": 1
+    },
+    {
+     "name": "Living Brain, Mechanical Marvel",
+     "qty": 1
+    },
+    {
+     "name": "News Helicopter",
+     "qty": 1
+    },
+    {
+     "name": "Visions of Villainy",
+     "qty": 1
+    },
+    {
+     "name": "Venom's Hunger",
+     "qty": 1
+    },
+    {
+     "name": "Hour of Defeat",
+     "qty": 1
+    },
+    {
+     "name": "Dark Deed",
+     "qty": 1
+    },
+    {
+     "name": "Scorpion's Sting",
+     "qty": 1
+    },
+    {
+     "name": "Icy Manipulator",
+     "qty": 1
+    },
+    {
+     "name": "Sandman's Quicksand",
+     "qty": 1
+    },
+    {
+     "name": "Stolen Stark Tech",
+     "qty": 1
+    },
+    {
+     "name": "Baron Strucker, HYDRA Overlord",
+     "qty": 1
+    },
+    {
+     "name": "Risky Research",
+     "qty": 1
+    },
+    {
+     "name": "Sign in Blood",
+     "qty": 1
+    },
+    {
+     "name": "Tombstone, Career Criminal",
+     "qty": 1
+    },
+    {
+     "name": "Swamp",
+     "qty": 6
+    }
+   ],
+   "source": "The Nov 25, 2026 list with every buy in",
+   "updated": "Nov 28, 2026"
+  }
+ ]
 }

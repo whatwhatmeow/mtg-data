@@ -10,7 +10,7 @@ Filled from a vault export (the vault page's "Export for GitHub" button), unpack
 python tools/import_vault_export.py vault-export.json
 ```
 
-Last import: Nov 25, 2026 (all 37 decks, sleeved checkmarks); Scarab God added. Simulators kept from the repo (newer than the vault copies).
+Last import: Nov 29, 2026 (all 37 decks, sleeved checkmarks) from the fixed Export for GitHub button (it now reads live vault data, not the device cache).
 
 
 Nov 23, 2026: vault consolidated to 28 decks in S/A/B/C/D tiers (tier map in the vault's meta/tiers doc). Retired decks are kept in `_retired/` for reference; Quintorius (Lorehold Spirit precon) added.

@@ -3,27 +3,127 @@
   {
    "name": "Winds of Abandon",
    "status": "planned",
-   "why": "Nov 25, 2026 house pick for every white S-B deck. 2 mana: exile one creature you don't control; overload {4}{W}{W}: one-sided exile wipe that leaves T'Challa and the Vibranium board alone (better here than Vanquish the Horde or Scourglass). About $5-8 (Mystical Archive printing is cheapest). Cut not chosen."
+   "why": "Nov 25, 2026 house pick for every white S-B deck. 2 mana: exile one creature you don't control; overload {4}{W}{W}: one-sided exile wipe that leaves T'Challa and the Vibranium board alone. About $5-8 (Mystical Archive printing is cheapest). Cut not chosen."
   },
   {
-   "name": "Court of Bounty",
+   "name": "The One Ring",
+   "status": "planned",
+   "why": "Bracket 3 Game Changer #1, replacing Trading Post. 4-mana artifact (Vibranium-castable, grows T'Challa): a turn of protection, then escalating card draw. Your copy is earmarked for Sauron's Bracket 3 version, so share it or pick another."
+  },
+  {
+   "name": "Smothering Tithe",
+   "status": "planned",
+   "why": "Bracket 3 Game Changer #2, replacing Harmonize. Treasures are artifacts: they feed Shuri, Colossus, Panther Robot, Nettlecyst and Omnitool."
+  },
+  {
+   "name": "Enlightened Tutor",
+   "status": "planned",
+   "why": "Bracket 3 Game Changer #3, replacing Heart-Shaped Herb. Finds Divine Visitation, The One Ring, Super-Soldier Serum or Steel Seraph."
+  },
+  {
+   "name": "Teferi's Protection",
+   "status": "planned",
+   "why": "Bracket 3 alternate Game Changer. Saves the board and keeps the monarch for a turn cycle."
+  },
+  {
+   "name": "Aura Shards",
+   "status": "planned",
+   "why": "Bracket 3 alternate Game Changer (GW). Every creature you make destroys an artifact or enchantment. Heavy-handed at most tables."
+  },
+  {
+   "name": "Talisman of Unity",
+   "status": "planned",
+   "why": "Not on hand (Nov 25); Wayfarer's Bauble holds its slot. A 2-mana G/W rock that counts for Puresteel metalcraft and improvise; swap back in if a copy turns up."
+  },
+  {
+   "name": "Mind's Eye",
    "status": "owned",
-   "why": "From the History of Heroes kit (Nov 16). Makes you the monarch and drops a land or creature each upkeep. Vibranium can't pay for it. Suggested cut: Fleecemane Lion."
+   "why": "Cut Nov 25 for Bast. 5-MV artifact that grows T'Challa and draws without the monarch, but each draw costs {1}. Swap back if the deck runs dry."
+  },
+  {
+   "name": "Dora Milaje Elite",
+   "status": "owned",
+   "why": "In the deck; next cut candidate if another slot is needed (Nov 25)."
+  },
+  {
+   "name": "Gilded Lotus",
+   "status": "owned",
+   "why": "Solid option. 5 MV, so Vibranium pays for it and it grows T'Challa; taps for three of one color, which casts the green/white spells Vibranium can't."
+  },
+  {
+   "name": "Iron Man Armor",
+   "status": "planned",
+   "why": "Not on hand (Nov 25); Steel Seraph holds its slot. Cheap equipment that attaches itself and gives flying."
+  },
+  {
+   "name": "Genji Glove",
+   "status": "verify",
+   "why": "On hold until Cloud's Glove is confirmed. If a third copy is free, it's a strong equipment add."
+  },
+  {
+   "name": "Kaldra Compleat",
+   "status": "planned",
+   "why": "Benched for the token package."
+  },
+  {
+   "name": "Idol of Oblivion",
+   "status": "planned",
+   "why": "Strong option, replacing Selesnya Signet. Every Vibranium token T'Challa makes lets Idol tap to draw: steady draw that doesn't need the monarch. Late game: {8}, sacrifice for a 10/10."
   },
   {
    "name": "Arc Reactor",
    "status": "owned",
-   "why": "Freed by the Tony Stark fold (Nov 16). Five-mana artifact with improvise that grows T'Challa; sidegrade for Thran Dynamo."
+   "why": "Freed by the Tony Stark fold. Sidegrade for Thran Dynamo: 5 mana with improvise, still grows T'Challa; taps for {C}{C}{C} but enters tapped."
+  },
+  {
+   "name": "Darksteel Plate",
+   "status": "planned",
+   "why": "Benched for Helm of the Host. Makes one creature indestructible against destroy wipes; doesn't stop exile."
+  },
+  {
+   "name": "Bastion Protector",
+   "status": "planned",
+   "why": "Option. 3-mana 3/3: T'Challa gets +2/+2 and indestructible. Swap for Take up the Shield."
+  },
+  {
+   "name": "Agent Phil Coulson",
+   "status": "planned",
+   "why": "Low option. Not enough Heroes here."
+  },
+  {
+   "name": "Thought Vessel",
+   "status": "verify",
+   "why": "Both copies in use (Avengers Assemble, Doom Unrivaled). Alternate rock if a spare turns up."
+  },
+  {
+   "name": "Dispatch",
+   "status": "planned",
+   "why": "Not on hand (Nov 25). Overwhelming Stampede holds its slot."
+  },
+  {
+   "name": "Valorous Stance",
+   "status": "planned",
+   "why": "Not on hand (Nov 25). Take up the Shield holds its slot."
+  },
+  {
+   "name": "Seraph Sanctuary",
+   "status": "owned",
+   "why": "Considered Nov 25 and skipped: colorless land that only gains a little life, and the deck is WW-heavy."
+  },
+  {
+   "name": "Court of Bounty",
+   "status": "owned",
+   "why": "From the History of Heroes kit. Makes you the monarch and drops a land or creature each upkeep. Vibranium can't pay for it."
   },
   {
    "name": "Mjölnir, Storm Hammer",
    "status": "verify",
-   "why": "One copy from the History of Heroes kit, currently listed in Captain America: Shield Throw. If that deck is not built, it belongs here: a four-mana artifact Vibranium pays for, and it attaches itself."
+   "why": "One copy from the History of Heroes kit, listed in Captain America: Shield Throw. A four-mana artifact Vibranium pays for, and it attaches itself."
   }
  ],
- "baseLabel": "Precon",
- "bracket": "Bracket 2",
- "bracketGoal": "Stock Wakanda Forever precon · 0 Game Changers",
+ "baseLabel": "Crown & Forge",
+ "bracket": "Bracket 2 (high)",
+ "bracketGoal": "0 Game Changers · swap in 3 for a high Bracket 3",
  "cards": [
   {
    "name": "Bast, Panther Goddess",
@@ -32,57 +132,27 @@
    "type": "Creature"
   },
   {
-   "name": "Birds of Paradise",
+   "name": "Big Mother Mouser",
    "qty": 1,
-   "role": "ramp",
+   "role": "win",
+   "type": "Creature"
+  },
+  {
+   "name": "Black Panther, Most Dangerous",
+   "qty": 1,
+   "role": "prot",
+   "type": "Creature"
+  },
+  {
+   "name": "Black Panther, Wakandan King",
+   "qty": 1,
+   "role": "draw",
    "type": "Creature"
   },
   {
    "name": "Dora Milaje Elite",
    "qty": 1,
    "role": "prot",
-   "type": "Creature"
-  },
-  {
-   "name": "Everett K. Ross, Hapless Attaché",
-   "qty": 1,
-   "role": "draw",
-   "type": "Creature"
-  },
-  {
-   "name": "Fleecemane Lion",
-   "qty": 1,
-   "role": "other",
-   "type": "Creature"
-  },
-  {
-   "name": "Hatut Zeraze Strike Force",
-   "qty": 1,
-   "role": "rem",
-   "type": "Creature"
-  },
-  {
-   "name": "Ingenious Smith",
-   "qty": 1,
-   "role": "draw",
-   "type": "Creature"
-  },
-  {
-   "name": "Loyal Guardian",
-   "qty": 1,
-   "role": "other",
-   "type": "Creature"
-  },
-  {
-   "name": "Loyal Retainers",
-   "qty": 1,
-   "role": "recur",
-   "type": "Creature"
-  },
-  {
-   "name": "M'Baku, Jabari Chieftain",
-   "qty": 1,
-   "role": "eng",
    "type": "Creature"
   },
   {
@@ -99,6 +169,12 @@
   },
   {
    "name": "Nakia, Wakandan Operative",
+   "qty": 1,
+   "role": "eng",
+   "type": "Creature"
+  },
+  {
+   "name": "Okoye, Dora Milaje Leader",
    "qty": 1,
    "role": "eng",
    "type": "Creature"
@@ -122,6 +198,12 @@
    "type": "Creature"
   },
   {
+   "name": "Puresteel Paladin",
+   "qty": 1,
+   "role": "draw",
+   "type": "Creature"
+  },
+  {
    "name": "Queen Mother Ramonda",
    "qty": 1,
    "role": "eng",
@@ -137,6 +219,12 @@
    "name": "Solemn Simulacrum",
    "qty": 1,
    "role": "ramp",
+   "type": "Creature"
+  },
+  {
+   "name": "Steel Seraph",
+   "qty": 1,
+   "role": "eng",
    "type": "Creature"
   },
   {
@@ -158,10 +246,28 @@
    "type": "Creature"
   },
   {
+   "name": "Wakandan Drone Flock",
+   "qty": 1,
+   "role": "eng",
+   "type": "Creature"
+  },
+  {
    "name": "Zuri, Warrior of Wakanda",
    "qty": 1,
    "role": "eng",
    "type": "Creature"
+  },
+  {
+   "name": "Adaptive Omnitool",
+   "qty": 1,
+   "role": "tutor",
+   "type": "Artifact"
+  },
+  {
+   "name": "Aladdin's Ring",
+   "qty": 1,
+   "role": "rem",
+   "type": "Artifact"
   },
   {
    "name": "Arcane Signet",
@@ -170,21 +276,9 @@
    "type": "Artifact"
   },
   {
-   "name": "Conduit of Worlds",
+   "name": "Captain America's Shield",
    "qty": 1,
-   "role": "recur",
-   "type": "Artifact"
-  },
-  {
-   "name": "Coveted Jewel",
-   "qty": 1,
-   "role": "ramp",
-   "type": "Artifact"
-  },
-  {
-   "name": "Gilded Lotus",
-   "qty": 1,
-   "role": "ramp",
+   "role": "prot",
    "type": "Artifact"
   },
   {
@@ -218,21 +312,21 @@
    "type": "Artifact"
   },
   {
-   "name": "Midnight Angel Armor",
+   "name": "Mind Stone",
    "qty": 1,
-   "role": "eng",
-   "type": "Artifact"
-  },
-  {
-   "name": "Mind's Eye",
-   "qty": 1,
-   "role": "draw",
+   "role": "ramp",
    "type": "Artifact"
   },
   {
    "name": "N'Yami-Class Mother Ship",
    "qty": 1,
    "role": "win",
+   "type": "Artifact"
+  },
+  {
+   "name": "Nettlecyst",
+   "qty": 1,
+   "role": "eng",
    "type": "Artifact"
   },
   {
@@ -248,9 +342,9 @@
    "type": "Artifact"
   },
   {
-   "name": "Scourglass",
+   "name": "Selesnya Signet",
    "qty": 1,
-   "role": "wipe",
+   "role": "ramp",
    "type": "Artifact"
   },
   {
@@ -263,6 +357,12 @@
    "name": "Sol Ring",
    "qty": 1,
    "role": "ramp",
+   "type": "Artifact"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "qty": 1,
+   "role": "prot",
    "type": "Artifact"
   },
   {
@@ -302,15 +402,21 @@
    "type": "Artifact"
   },
   {
+   "name": "Wayfarer's Bauble",
+   "qty": 1,
+   "role": "ramp",
+   "type": "Artifact"
+  },
+  {
    "name": "Whispersilk Cloak",
    "qty": 1,
    "role": "prot",
    "type": "Artifact"
   },
   {
-   "name": "Ancestral Communion",
+   "name": "Don't Move",
    "qty": 1,
-   "role": "recur",
+   "role": "wipe",
    "type": "Sorcery"
   },
   {
@@ -338,12 +444,6 @@
    "type": "Sorcery"
   },
   {
-   "name": "Vanquish the Horde",
-   "qty": 1,
-   "role": "wipe",
-   "type": "Sorcery"
-  },
-  {
    "name": "Wakanda Forever!",
    "qty": 1,
    "role": "draw",
@@ -351,12 +451,6 @@
   },
   {
    "name": "Beast Within",
-   "qty": 1,
-   "role": "rem",
-   "type": "Instant"
-  },
-  {
-   "name": "Dispatch",
    "qty": 1,
    "role": "rem",
    "type": "Instant"
@@ -374,7 +468,19 @@
    "type": "Instant"
   },
   {
-   "name": "Valorous Stance",
+   "name": "Path to Exile",
+   "qty": 1,
+   "role": "rem",
+   "type": "Instant"
+  },
+  {
+   "name": "Swords to Plowshares",
+   "qty": 1,
+   "role": "rem",
+   "type": "Instant"
+  },
+  {
+   "name": "Take up the Shield",
    "qty": 1,
    "role": "prot",
    "type": "Instant"
@@ -386,10 +492,16 @@
    "type": "Enchantment"
   },
   {
-   "name": "Greater Good",
+   "name": "Super-Soldier Serum",
    "qty": 1,
-   "role": "draw",
+   "role": "prot",
    "type": "Enchantment"
+  },
+  {
+   "name": "Ancient Den",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
   },
   {
    "name": "Bountiful Promenade",
@@ -434,13 +546,13 @@
    "type": "Land"
   },
   {
-   "name": "Scattered Groves",
+   "name": "Rogue's Passage",
    "qty": 1,
    "role": "land",
    "type": "Land"
   },
   {
-   "name": "Scavenger Grounds",
+   "name": "Scattered Groves",
    "qty": 1,
    "role": "land",
    "type": "Land"
@@ -453,12 +565,6 @@
   },
   {
    "name": "Sunpetal Grove",
-   "qty": 1,
-   "role": "land",
-   "type": "Land"
-  },
-  {
-   "name": "Terramorphic Expanse",
    "qty": 1,
    "role": "land",
    "type": "Land"
@@ -477,7 +583,7 @@
   },
   {
    "name": "Forest",
-   "qty": 12,
+   "qty": 11,
    "role": "land",
    "type": "Land"
   },
@@ -496,386 +602,30 @@
   "T'Challa, the Black Panther"
  ],
  "format": "Commander",
- "name": "Black Panther: Vibranium Forge",
+ "name": "Black Panther: Crown & Forge",
  "notes": [
-  "Nov 25, 2026: main list reset to the exact stock Wakanda Forever precon (Birds of Paradise and Scourglass back; the Avacyn's Pilgrim and Aladdin's Ring edits moved into Crown & Forge or dropped). The Vibranium Forge version was cut; Crown & Forge is the one working version. Sleeved checklist trimmed to the Crown & Forge cards that were already checked. Dropped the old Talisman of Progress/Hierarchy idea: neither is legal in a G/W deck.",
+  "Nov 27, 2026: Crown & Forge is now the main list; the stock Wakanda Forever precon list was deleted from the vault (it was the only other version).",
   "Nov 23, 2026: now the oldest's A-tier deck (swapped with Hulk).",
-  "Stock precon. Six directions: big artifacts, monarch, commander equipment, go-wide tokens, +1/+1 counters, and generic ramp. Scrollvault rates it a 4.6/10 Bracket 2 deck.",
   "Vibranium tokens are indestructible artifacts that tap for {C}, and that mana can only cast artifact spells. T'Challa makes one when he enters or attacks and gets two +1/+1 counters whenever you cast an artifact with mana value 4 or more.",
-  "Weak spots: Divine Visitation, Martial Coup, Overwhelming Stampede, Vanquish the Horde and Harmonize can't use Vibranium mana. Coveted Jewel hands opponents mana and the crown in one hit. M'Baku gives an opponent the monarch."
+  "Plan: T'Challa attacks every turn for Vibranium, and the 4+ mana artifacts it pays for grow him and the team. Monarch is the card engine: Okoye, Ramonda, Nakia, T'Chaka, Palace Jailer, Spear, Frogs, Fight for the Throne, Herb and Throne of the High City. Evasion and vigilance keep the crown: Steel Seraph, Whispersilk Cloak, Rogue's Passage, Captain America's Shield, Super-Soldier Serum. Tokens crew the ships and become Angels: Divine Visitation turns Okoye's Soldiers, Kimoyo Beads, Royal Talon, Trading Post Goats, Mouser Robots and Martial Coup into 4/4 fliers.",
+  "Helm of the Host is a top engine: Hammer of Nazahn attaches it free on entry (or Super-Soldier Serum on attack), and each combat makes a hasty, nonlegendary T'Challa copy that makes Vibranium on entering and attacking and grows with every 4+ artifact. With Divine Visitation out the copy becomes a 4/4 hasty Angel instead, so pick which one to lean on.",
+  "Counts (physically verified Nov 25): 22 creatures, 26 noncreature artifacts, 6 instants, 6 sorceries, 2 enchantments, 37 lands (12 Plains, 11 Forest, 14 nonbasic) = 99 + T'Challa. Roughly 10 ramp pieces plus Vibranium, 11 Equipment, 11 removal or wipes, 8 protection pieces.",
+  "Bracket 2: no Game Changers, no infinite combos, no land destruction. For Bracket 3, swap Trading Post, Harmonize and Heart-Shaped Herb for The One Ring, Smothering Tithe and Enlightened Tutor.",
+  "Don't Move: cast before combat and don't attack or crew that turn. Vibranium tokens aren't creatures, so tap them freely.",
+  "Super-Soldier Serum turns Colossus Hammer into a free +10/+10 on attack if you want a spicier swap.",
+  "Nov 9: Puresteel Paladin in for Ingenious Smith. With three artifacts every Equipment has equip {0} (Helm of the Host included), and each Equipment entering draws a card.",
+  "Nov 19: Mind Stone in for Birds of Paradise. An artifact rock counts for Puresteel metalcraft and improvise, doesn't die to wipes or Don't Move, and cycles for a card late.",
+  "Nov 24: Aladdin's Ring in for Scourglass. Scourglass wiped T'Challa and nearly every creature in the deck. The Ring is repeatable removal or reach (4 damage to any target), Vibranium can pay for it, and as an 8-MV artifact it triggers Zuri/W'Kabi/T'Challa and discounts Metalwork Colossus by 8.",
+  "Nov 25: Take up the Shield in for Valorous Stance and Overwhelming Stampede back in for Dispatch (neither on hand). Stampede is a one-card alpha strike once the board is wide; hold it for that.",
+  "Nov 25: Steel Seraph in for Iron Man Armor (not on hand). Same flying job plus vigilance or lifelink each combat, and it's a 6-MV artifact that grows T'Challa. Panther Habit and King Solomon's Frogs stay: both are among the deck's best cards.",
+  "Nov 25: Bast, Panther Goddess back in for Mind's Eye (Andrew's call; Dora Milaje Elite was the other candidate).",
+  "Nov 25: Wayfarer's Bauble in for Talisman of Unity (not on hand). Fetch a Plains; it's ramp that survives wipes as a land."
  ],
  "order": 47,
  "owner": "Oldest",
- "source": "Stock Wakanda Forever precon list (mtg.wtf), re-checked Nov 25, 2026",
+ "source": "Streamlined by Claude from the Vibranium Forge build plus the options list, Nov 8, 2026; made the main list Nov 27, 2026",
  "target": 100,
  "themeLabel": "Vibranium & monarch",
- "updated": "Nov 25, 2026",
- "variants": [
-  {
-   "adds": [
-    {
-     "name": "The One Ring",
-     "status": "planned",
-     "why": "Bracket 3 Game Changer #1, replacing Trading Post. 4-mana artifact (Vibranium-castable, grows T'Challa): a turn of protection, then escalating card draw. Your copy is earmarked for Sauron's Bracket 3 version, so share it or pick another."
-    },
-    {
-     "name": "Smothering Tithe",
-     "status": "planned",
-     "why": "Bracket 3 Game Changer #2, replacing Harmonize. Treasures are artifacts: they feed Shuri, Colossus, Panther Robot, Nettlecyst and Omnitool."
-    },
-    {
-     "name": "Enlightened Tutor",
-     "status": "planned",
-     "why": "Bracket 3 Game Changer #3, replacing Heart-Shaped Herb. Finds Divine Visitation, The One Ring, Super-Soldier Serum or Steel Seraph."
-    },
-    {
-     "name": "Teferi's Protection",
-     "status": "planned",
-     "why": "Bracket 3 alternate Game Changer. Saves the board and keeps the monarch for a turn cycle."
-    },
-    {
-     "name": "Aura Shards",
-     "status": "planned",
-     "why": "Bracket 3 alternate Game Changer (GW). Every creature you make destroys an artifact or enchantment. Heavy-handed at most tables."
-    },
-    {
-     "name": "Talisman of Unity",
-     "status": "planned",
-     "why": "Not on hand (Nov 25); Wayfarer's Bauble holds its slot. A 2-mana G/W rock that counts for Puresteel metalcraft and improvise; swap back in if a copy turns up."
-    },
-    {
-     "name": "Mind's Eye",
-     "status": "owned",
-     "why": "Cut Nov 25 for Bast. 5-MV artifact that grows T'Challa and draws without the monarch, but each draw costs {1}. Swap back if the deck runs dry."
-    },
-    {
-     "name": "Dora Milaje Elite",
-     "status": "owned",
-     "why": "Next cut candidate if another slot is needed (Nov 25)."
-    },
-    {
-     "name": "Gilded Lotus",
-     "status": "owned",
-     "why": "Solid option (cut from the stock list). 5 MV, so Vibranium pays for it and it grows T'Challa; taps for three of one color, which casts the green/white spells Vibranium can't. Nobody can steal it, unlike Coveted Jewel."
-    },
-    {
-     "name": "Iron Man Armor",
-     "status": "planned",
-     "why": "Not on hand (Nov 25); Steel Seraph holds its slot. Cheap equipment that attaches itself and gives flying."
-    },
-    {
-     "name": "Genji Glove",
-     "status": "verify",
-     "why": "On hold until Cloud's Glove is confirmed. If a third copy is free, it's a strong equipment add."
-    },
-    {
-     "name": "Kaldra Compleat",
-     "status": "planned",
-     "why": "Benched for the token package."
-    },
-    {
-     "name": "Idol of Oblivion",
-     "status": "planned",
-     "why": "Strong option, replacing Selesnya Signet. Vibranium tokens are tokens, so every time T'Challa makes one, Idol taps to draw a card: steady draw that doesn't need the monarch. Late game: {8}, sacrifice for a 10/10 (with Divine Visitation out it becomes a 4/4 Angel instead)."
-    },
-    {
-     "name": "Arc Reactor",
-     "status": "owned",
-     "why": "Sidegrade option for Thran Dynamo. 5 mana with improvise, so tapping Vibranium tokens and other artifacts often makes it cheap, and it still grows T'Challa. Taps for {C}{C}{C} but enters tapped."
-    },
-    {
-     "name": "Darksteel Plate",
-     "status": "planned",
-     "why": "Benched for Helm of the Host. Makes one creature indestructible against destroy wipes; doesn't stop exile."
-    },
-    {
-     "name": "Bastion Protector",
-     "status": "planned",
-     "why": "Option. 3-mana 3/3: T'Challa gets +2/+2 and indestructible, so destroy wipes stop costing you commander tax. Swap for Take up the Shield or Darksteel Plate."
-    },
-    {
-     "name": "Agent Phil Coulson",
-     "status": "planned",
-     "why": "Low option. 2-mana 2/2 vigilance; tap to put a +1/+1 counter on each other Hero. Not enough Heroes here."
-    },
-    {
-     "name": "Thought Vessel",
-     "status": "verify",
-     "why": "Both copies in use (Avengers Assemble, Doom Unrivaled). Alternate rock if a spare turns up."
-    },
-    {
-     "name": "Dispatch",
-     "status": "planned",
-     "why": "Not on hand (Nov 25). Overwhelming Stampede holds its slot."
-    },
-    {
-     "name": "Valorous Stance",
-     "status": "planned",
-     "why": "Not on hand (Nov 25). Take up the Shield holds its slot."
-    },
-    {
-     "name": "Seraph Sanctuary",
-     "status": "owned",
-     "why": "Considered Nov 25 and skipped: a colorless land that only gains a little life, and the deck is WW-heavy."
-    },
-    {
-     "name": "Court of Bounty",
-     "status": "owned",
-     "why": "From the History of Heroes kit. Makes you the monarch and drops a land or creature each upkeep. Vibranium can't pay for it."
-    },
-    {
-     "name": "Mjölnir, Storm Hammer",
-     "status": "verify",
-     "why": "One copy from the History of Heroes kit, listed in Captain America: Shield Throw. A four-mana artifact Vibranium pays for, and it attaches itself."
-    }
-   ],
-   "bracket": "Bracket 2 (high)",
-   "bracketGoal": "0 Game Changers · swap in 3 for a high Bracket 3",
-   "id": "crown",
-   "in": [
-    {
-     "name": "Black Panther, Wakandan King",
-     "qty": 1,
-     "role": "draw",
-     "type": "Creature"
-    },
-    {
-     "name": "Black Panther, Most Dangerous",
-     "qty": 1,
-     "role": "prot",
-     "type": "Creature"
-    },
-    {
-     "name": "Okoye, Dora Milaje Leader",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Wakandan Drone Flock",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Big Mother Mouser",
-     "qty": 1,
-     "role": "win",
-     "type": "Creature"
-    },
-    {
-     "name": "Wayfarer's Bauble",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Artifact"
-    },
-    {
-     "name": "Selesnya Signet",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Artifact"
-    },
-    {
-     "name": "Adaptive Omnitool",
-     "qty": 1,
-     "role": "tutor",
-     "type": "Artifact"
-    },
-    {
-     "name": "Captain America's Shield",
-     "qty": 1,
-     "role": "prot",
-     "type": "Artifact"
-    },
-    {
-     "name": "Nettlecyst",
-     "qty": 1,
-     "role": "eng",
-     "type": "Artifact"
-    },
-    {
-     "name": "Steel Seraph",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Swiftfoot Boots",
-     "qty": 1,
-     "role": "prot",
-     "type": "Artifact"
-    },
-    {
-     "name": "Don't Move",
-     "qty": 1,
-     "role": "wipe",
-     "type": "Sorcery"
-    },
-    {
-     "name": "Swords to Plowshares",
-     "qty": 1,
-     "role": "rem",
-     "type": "Instant"
-    },
-    {
-     "name": "Path to Exile",
-     "qty": 1,
-     "role": "rem",
-     "type": "Instant"
-    },
-    {
-     "name": "Super-Soldier Serum",
-     "qty": 1,
-     "role": "prot",
-     "type": "Enchantment"
-    },
-    {
-     "name": "Ancient Den",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Rogue's Passage",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Puresteel Paladin",
-     "qty": 1,
-     "role": "draw",
-     "type": "Creature"
-    },
-    {
-     "name": "Mind Stone",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Artifact"
-    },
-    {
-     "name": "Take up the Shield",
-     "qty": 1,
-     "role": "prot",
-     "type": "Instant"
-    },
-    {
-     "name": "Aladdin's Ring",
-     "qty": 1,
-     "role": "rem",
-     "type": "Artifact"
-    }
-   ],
-   "label": "Crown & Forge",
-   "name": "Black Panther: Crown & Forge",
-   "notes": [
-    "Plan: T'Challa attacks every turn for Vibranium, and the 4+ mana artifacts it pays for grow him and the team. Monarch is the card engine: Okoye, Ramonda, Nakia, T'Chaka, Palace Jailer, Spear, Frogs, Fight for the Throne, Herb and Throne of the High City. Evasion and vigilance keep the crown: Steel Seraph, Whispersilk Cloak, Rogue's Passage, Captain America's Shield, Super-Soldier Serum. Tokens crew the ships and become Angels: Divine Visitation turns Okoye's Soldiers, Kimoyo Beads, Royal Talon, Trading Post Goats, Mouser Robots and Martial Coup into 4/4 fliers.",
-    "Helm of the Host is a top engine: Hammer of Nazahn attaches it free on entry (or Super-Soldier Serum on attack), and each combat makes a hasty, nonlegendary T'Challa copy that makes Vibranium on entering and attacking and grows with every 4+ artifact. With Divine Visitation out the copy becomes a 4/4 hasty Angel instead, so pick which one to lean on.",
-    "Cut directions: Vanquish the Horde, Scourglass, +1/+1 counter filler (Loyal Guardian, Fleecemane Lion), slow value (Gilded Lotus, Conduit, Coveted Jewel, Greater Good, Mind's Eye) and conditional cards (Everett Ross, Hatut Zeraze, M'Baku, Loyal Retainers, Midnight Angel Armor, Ancestral Communion).",
-    "Counts (physically verified Nov 25): 22 creatures, 26 noncreature artifacts, 6 instants, 6 sorceries, 2 enchantments, 37 lands (12 Plains, 11 Forest, 14 nonbasic) = 99 + T'Challa. Roughly 10 ramp pieces plus Vibranium, 11 Equipment, 11 removal or wipes, 8 protection pieces.",
-    "Bracket 2: no Game Changers, no infinite combos, no land destruction. For Bracket 3, swap Trading Post, Harmonize and Heart-Shaped Herb for The One Ring, Smothering Tithe and Enlightened Tutor.",
-    "Don't Move: cast before combat and don't attack or crew that turn. Vibranium tokens aren't creatures, so tap them freely.",
-    "Super-Soldier Serum turns Colossus Hammer into a free +10/+10 on attack if you want a spicier swap.",
-    "Nov 9: Puresteel Paladin in for Ingenious Smith. With three artifacts every Equipment has equip {0} (Helm of the Host included), and each Equipment entering draws a card.",
-    "Nov 19: Mind Stone in for Birds of Paradise. An artifact rock counts for Puresteel metalcraft and improvise, doesn't die to wipes or Don't Move, and cycles for a card late.",
-    "Nov 24: Aladdin's Ring in for Scourglass. Scourglass wiped T'Challa and nearly every creature in the deck. The Ring is repeatable removal or reach (4 damage to any target), Vibranium can pay for it, and as an 8-MV artifact it triggers Zuri/W'Kabi/T'Challa and discounts Metalwork Colossus by 8.",
-    "Nov 25: Take up the Shield in for Valorous Stance and Overwhelming Stampede back in for Dispatch (neither on hand). Stampede is a one-card alpha strike once the board is wide; hold it for that.",
-    "Nov 25: Steel Seraph in for Iron Man Armor (not on hand). Same flying job plus vigilance or lifelink each combat, and it's a 6-MV artifact that grows T'Challa. Panther Habit and King Solomon's Frogs stay: both are among the deck's best cards.",
-    "Nov 25: Bast, Panther Goddess back in for Mind's Eye (Andrew's call; Dora Milaje Elite was the other candidate).",
-    "Nov 25: Wayfarer's Bauble in for Talisman of Unity (not on hand). Fetch a Plains; it's ramp that survives wipes as a land."
-   ],
-   "out": [
-    {
-     "name": "Everett K. Ross, Hapless Attaché",
-     "qty": 1
-    },
-    {
-     "name": "Fleecemane Lion",
-     "qty": 1
-    },
-    {
-     "name": "Hatut Zeraze Strike Force",
-     "qty": 1
-    },
-    {
-     "name": "Loyal Guardian",
-     "qty": 1
-    },
-    {
-     "name": "Loyal Retainers",
-     "qty": 1
-    },
-    {
-     "name": "M'Baku, Jabari Chieftain",
-     "qty": 1
-    },
-    {
-     "name": "Conduit of Worlds",
-     "qty": 1
-    },
-    {
-     "name": "Coveted Jewel",
-     "qty": 1
-    },
-    {
-     "name": "Gilded Lotus",
-     "qty": 1
-    },
-    {
-     "name": "Midnight Angel Armor",
-     "qty": 1
-    },
-    {
-     "name": "Ancestral Communion",
-     "qty": 1
-    },
-    {
-     "name": "Vanquish the Horde",
-     "qty": 1
-    },
-    {
-     "name": "Greater Good",
-     "qty": 1
-    },
-    {
-     "name": "Scavenger Grounds",
-     "qty": 1
-    },
-    {
-     "name": "Terramorphic Expanse",
-     "qty": 1
-    },
-    {
-     "name": "Forest",
-     "qty": 1
-    },
-    {
-     "name": "Ingenious Smith",
-     "qty": 1
-    },
-    {
-     "name": "Birds of Paradise",
-     "qty": 1
-    },
-    {
-     "name": "Dispatch",
-     "qty": 1
-    },
-    {
-     "name": "Valorous Stance",
-     "qty": 1
-    },
-    {
-     "name": "Scourglass",
-     "qty": 1
-    },
-    {
-     "name": "Mind's Eye",
-     "qty": 1
-    }
-   ],
-   "source": "Streamlined by Claude from the Vibranium Forge build plus the options list, Nov 8, 2026",
-   "updated": "Nov 25, 2026"
-  }
- ]
+ "updated": "Nov 27, 2026",
+ "variants": []
 }

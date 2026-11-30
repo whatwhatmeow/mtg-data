@@ -49,8 +49,8 @@
    "name": "Azusa's Many Journeys",
    "qty": 1,
    "role": "ramp",
-   "type": "Enchantment",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Enchantment"
   },
   {
    "name": "Baldur's Gate",
@@ -68,8 +68,8 @@
    "name": "Binding the Old Gods",
    "qty": 1,
    "role": "rem",
-   "type": "Enchantment",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Enchantment"
   },
   {
    "name": "Birds of Paradise",
@@ -123,8 +123,8 @@
    "name": "City of Death",
    "qty": 1,
    "role": "ramp",
-   "type": "Enchantment",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Enchantment"
   },
   {
    "name": "Cliffgate",
@@ -214,8 +214,8 @@
    "name": "Fable of the Mirror-Breaker",
    "qty": 1,
    "role": "draw",
-   "type": "Enchantment",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Enchantment"
   },
   {
    "name": "Fabled Passage",
@@ -251,8 +251,8 @@
    "name": "Freed from the Real",
    "qty": 1,
    "role": "win",
-   "type": "Enchantment",
-   "sub": "Aura"
+   "sub": "Aura",
+   "type": "Enchantment"
   },
   {
    "name": "Gateway Plaza",
@@ -342,15 +342,15 @@
    "name": "Kiora Bests the Sea God",
    "qty": 1,
    "role": "rem",
-   "type": "Enchantment",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Enchantment"
   },
   {
    "name": "Lightning Greaves",
    "qty": 1,
    "role": "prot",
-   "type": "Artifact",
-   "sub": "Equipment"
+   "sub": "Equipment",
+   "type": "Artifact"
   },
   {
    "name": "Manor Gate",
@@ -404,8 +404,8 @@
    "name": "Pemmin's Aura",
    "qty": 1,
    "role": "win",
-   "type": "Enchantment",
-   "sub": "Aura"
+   "sub": "Aura",
+   "type": "Enchantment"
   },
   {
    "name": "Perplex",
@@ -507,43 +507,43 @@
    "name": "Summon: Bahamut",
    "qty": 1,
    "role": "rem",
-   "type": "Creature",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Creature"
   },
   {
    "name": "Summon: Fenrir",
    "qty": 1,
    "role": "ramp",
-   "type": "Creature",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Creature"
   },
   {
    "name": "Summon: Knights of Round",
    "qty": 1,
    "role": "eng",
-   "type": "Creature",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Creature"
   },
   {
    "name": "Summon: Primal Odin",
    "qty": 1,
    "role": "rem",
-   "type": "Creature",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Creature"
   },
   {
    "name": "Summon: Titan",
    "qty": 1,
    "role": "eng",
-   "type": "Creature",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Creature"
   },
   {
    "name": "Summon: Yojimbo",
    "qty": 1,
    "role": "rem",
-   "type": "Creature",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Creature"
   },
   {
    "name": "Sythis, Harvest's Hand",
@@ -561,22 +561,22 @@
    "name": "The Cruelty of Gix",
    "qty": 1,
    "role": "tutor",
-   "type": "Enchantment",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Enchantment"
   },
   {
    "name": "The Eldest Reborn",
    "qty": 1,
    "role": "rem",
-   "type": "Enchantment",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Enchantment"
   },
   {
    "name": "The Kami War",
    "qty": 1,
    "role": "rem",
-   "type": "Enchantment",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Enchantment"
   },
   {
    "name": "The One Ring",
@@ -588,8 +588,8 @@
    "name": "The World Spell",
    "qty": 1,
    "role": "tutor",
-   "type": "Enchantment",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Enchantment"
   },
   {
    "name": "The World Tree",
@@ -601,8 +601,8 @@
    "name": "There and Back Again",
    "qty": 1,
    "role": "win",
-   "type": "Enchantment",
-   "sub": "Saga"
+   "sub": "Saga",
+   "type": "Enchantment"
   },
   {
    "name": "Thran Portal",

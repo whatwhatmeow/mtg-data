@@ -1,108 +1,44 @@
 {
- "adds": [
-  {
-   "name": "Winds of Abandon",
-   "status": "planned",
-   "why": "Nov 25, 2026 house pick for every white S-B deck. 2 mana: exile one creature you don't control; overload {4}{W}{W}: one-sided exile wipe. About $5-8 (Mystical Archive printing is cheapest). Cut not chosen."
-  },
-  {
-   "name": "Binding the Old Gods",
-   "status": "planned",
-   "why": "In 76% of EDHREC decks for this commander (synergy +72%). Swap for Strionic Resonator. Impact #1, value #1."
-  },
-  {
-   "name": "There and Back Again",
-   "status": "planned",
-   "why": "In 72% of EDHREC decks for this commander (synergy +69%). Swap for your call (no clear filler left). Impact #2, value #13."
-  },
-  {
-   "name": "Satsuki, the Living Lore",
-   "status": "planned",
-   "why": "In 72% of EDHREC decks for this commander (synergy +69%). Swap for Starfield Mystic. Impact #3, value #3."
-  },
-  {
-   "name": "Narci, Fable Singer",
-   "status": "planned",
-   "why": "In 68% of EDHREC decks for this commander (synergy +65%). Swap for Herald of the Pantheon. Impact #4, value #14."
-  },
-  {
-   "name": "Sythis, Harvest's Hand",
-   "status": "planned",
-   "why": "In 71% of EDHREC decks for this commander (synergy +62%). Swap for your call (no clear filler left). Impact #5, value #8."
-  },
-  {
-   "name": "Goldberry, River-Daughter",
-   "status": "planned",
-   "why": "In 66% of EDHREC decks for this commander (synergy +64%). Swap for your call (no clear filler left). Impact #6, value #4."
-  },
-  {
-   "name": "The Bath Song",
-   "status": "owned",
-   "why": "In 65% of EDHREC decks for this commander (synergy +62%). Swap for your call (no clear filler left). Impact #7, value #2."
-  },
-  {
-   "name": "Sanctum Weaver",
-   "status": "planned",
-   "why": "In 68% of EDHREC decks for this commander (synergy +60%). Swap for your call (no clear filler left). Impact #8, value #10."
-  },
-  {
-   "name": "Jukai Naturalist",
-   "status": "planned",
-   "why": "In 59% of EDHREC decks for this commander (synergy +52%). Swap for your call (no clear filler left). Impact #9, value #5."
-  },
-  {
-   "name": "Setessan Champion",
-   "status": "planned",
-   "why": "In 57% of EDHREC decks for this commander (synergy +52%). Swap for your call (no clear filler left). Impact #10, value #11."
-  },
-  {
-   "name": "Summon: Primal Odin",
-   "status": "planned",
-   "why": "In 54% of EDHREC decks for this commander (synergy +49%). Swap for your call (no clear filler left). Impact #11, value #7."
-  },
-  {
-   "name": "Eidolon of Blossoms",
-   "status": "planned",
-   "why": "In 50% of EDHREC decks for this commander (synergy +44%). Swap for your call (no clear filler left). Impact #12, value #9."
-  },
-  {
-   "name": "Enchantress's Presence",
-   "status": "planned",
-   "why": "In 48% of EDHREC decks for this commander (synergy +41%). Swap for your call (no clear filler left). Impact #13, value #6."
-  },
-  {
-   "name": "Sterling Grove",
-   "status": "planned",
-   "why": "In 44% of EDHREC decks for this commander (synergy +37%). Swap for your call (no clear filler left). Impact #14, value #12."
-  }
- ],
- "baseLabel": "From the cuts",
+ "adds": [],
+ "baseLabel": "Main (from photo)",
  "bracket": "Bracket 2",
- "bracketGoal": "0 Game Changers · Sagas and enchantments · built from Tom's Bombs cuts",
+ "bracketGoal": "0 Game Changers · Summons & Sagas · Main / Upgrade / Ideal",
  "cards": [
   {
-   "name": "Archon of Sun's Grace",
-   "qty": 1,
-   "role": "eng",
-   "type": "Creature"
-  },
-  {
-   "name": "Battle at the Helvault",
+   "name": "Blink",
    "qty": 1,
    "role": "rem",
    "type": "Enchantment"
   },
   {
-   "name": "Destiny Spinner",
+   "name": "Scroll of Isildur",
    "qty": 1,
-   "role": "prot",
-   "type": "Creature"
+   "role": "rem",
+   "type": "Enchantment"
   },
   {
-   "name": "Evolution Sage",
+   "name": "One Ring to Rule Them All",
    "qty": 1,
-   "role": "eng",
-   "type": "Creature"
+   "role": "wipe",
+   "type": "Enchantment"
+  },
+  {
+   "name": "The Aesir Escape Valhalla",
+   "qty": 1,
+   "role": "recur",
+   "type": "Enchantment"
+  },
+  {
+   "name": "The Elder Dragon War",
+   "qty": 1,
+   "role": "wipe",
+   "type": "Enchantment"
+  },
+  {
+   "name": "The Bath Song",
+   "qty": 1,
+   "role": "draw",
+   "type": "Enchantment"
   },
   {
    "name": "Firja's Retribution",
@@ -111,63 +47,201 @@
    "type": "Enchantment"
   },
   {
-   "name": "Garnet, Princess of Alexandria",
+   "name": "Battle at the Helvault",
    "qty": 1,
-   "role": "eng",
-   "type": "Creature"
-  },
-  {
-   "name": "Gatecreeper Vine",
-   "qty": 1,
-   "role": "eng",
-   "type": "Creature"
-  },
-  {
-   "name": "Historian's Boon",
-   "qty": 1,
-   "role": "draw",
+   "role": "rem",
    "type": "Enchantment"
   },
   {
-   "name": "Kiora Bests the Sea God",
-   "qty": 1,
-   "role": "draw",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Mirrormade",
+   "name": "In the Darkness Bind Them",
    "qty": 1,
    "role": "eng",
    "type": "Enchantment"
   },
   {
-   "name": "O'aka, Traveling Merchant",
-   "qty": 1,
-   "role": "eng",
-   "type": "Creature"
-  },
-  {
-   "name": "One Ring to Rule Them All",
-   "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Power Conduit",
-   "qty": 1,
-   "role": "eng",
-   "type": "Artifact"
-  },
-  {
-   "name": "Prismatic Omen",
-   "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Summon: Knights of Round",
+   "name": "Three Blind Mice",
    "qty": 1,
    "role": "win",
+   "type": "Enchantment"
+  },
+  {
+   "name": "War of the Last Alliance",
+   "qty": 1,
+   "role": "tutor",
+   "type": "Enchantment"
+  },
+  {
+   "name": "The Fall of Lord Konda",
+   "qty": 1,
+   "role": "rem",
+   "type": "Enchantment"
+  },
+  {
+   "name": "Old Fat Spider Can't See Me",
+   "qty": 1,
+   "role": "prot",
+   "type": "Enchantment"
+  },
+  {
+   "name": "Down in the Valley",
+   "qty": 1,
+   "role": "ramp",
+   "type": "Enchantment"
+  },
+  {
+   "name": "Tale of Tinúviel",
+   "qty": 1,
+   "role": "recur",
+   "type": "Enchantment"
+  },
+  {
+   "name": "The Akroan War",
+   "qty": 1,
+   "role": "rem",
+   "type": "Enchantment"
+  },
+  {
+   "name": "Genesis of the Daleks",
+   "qty": 1,
+   "role": "eng",
+   "type": "Enchantment"
+  },
+  {
+   "name": "The Horus Heresy",
+   "qty": 1,
+   "role": "rem",
+   "type": "Enchantment"
+  },
+  {
+   "name": "Song of Eärendil",
+   "qty": 1,
+   "role": "draw",
+   "type": "Enchantment"
+  },
+  {
+   "name": "Showdown of the Skalds",
+   "qty": 1,
+   "role": "draw",
+   "type": "Enchantment"
+  },
+  {
+   "name": "Fall of Gil-galad",
+   "qty": 1,
+   "role": "rem",
+   "type": "Enchantment"
+  },
+  {
+   "name": "Battle for Bretagard",
+   "qty": 1,
+   "role": "eng",
+   "type": "Enchantment"
+  },
+  {
+   "name": "The Weatherseed Treaty",
+   "qty": 1,
+   "role": "ramp",
+   "type": "Enchantment"
+  },
+  {
+   "name": "Death in Heaven",
+   "qty": 1,
+   "role": "other",
+   "type": "Enchantment"
+  },
+  {
+   "name": "Summon: Magus Sisters",
+   "qty": 1,
+   "role": "rem",
+   "type": "Creature"
+  },
+  {
+   "name": "Summon: Anima",
+   "qty": 1,
+   "role": "draw",
+   "type": "Creature"
+  },
+  {
+   "name": "Summon: G.F. Ifrit",
+   "qty": 1,
+   "role": "draw",
+   "type": "Creature"
+  },
+  {
+   "name": "Summon: Shiva",
+   "qty": 1,
+   "role": "rem",
+   "type": "Creature"
+  },
+  {
+   "name": "Summon: Valefor",
+   "qty": 1,
+   "role": "rem",
+   "type": "Creature"
+  },
+  {
+   "name": "Summon: Primal Garuda",
+   "qty": 1,
+   "role": "rem",
+   "type": "Creature"
+  },
+  {
+   "name": "Summon: Ixion",
+   "qty": 1,
+   "role": "rem",
+   "type": "Creature"
+  },
+  {
+   "name": "Summon: Kujata",
+   "qty": 1,
+   "role": "rem",
+   "type": "Creature"
+  },
+  {
+   "name": "Summon: Brynhildr",
+   "qty": 1,
+   "role": "draw",
+   "type": "Creature"
+  },
+  {
+   "name": "Barbara Wright",
+   "qty": 1,
+   "role": "eng",
+   "type": "Creature"
+  },
+  {
+   "name": "Satsuki, the Living Lore",
+   "qty": 1,
+   "role": "eng",
+   "type": "Creature"
+  },
+  {
+   "name": "Flux Channeler",
+   "qty": 1,
+   "role": "eng",
+   "type": "Creature"
+  },
+  {
+   "name": "Sigurd, Jarl of Ravensthorpe",
+   "qty": 1,
+   "role": "eng",
+   "type": "Creature"
+  },
+  {
+   "name": "Zur, Eternal Schemer",
+   "qty": 1,
+   "role": "prot",
+   "type": "Creature"
+  },
+  {
+   "name": "Ian Chesterton",
+   "qty": 1,
+   "role": "eng",
+   "type": "Creature"
+  },
+  {
+   "name": "The Sixth Doctor",
+   "qty": 1,
+   "role": "eng",
    "type": "Creature"
   },
   {
@@ -177,274 +251,142 @@
    "type": "Creature"
   },
   {
-   "name": "The Aesir Escape Valhalla",
+   "name": "Aminatou, Veil Piercer",
    "qty": 1,
    "role": "eng",
-   "type": "Enchantment"
+   "type": "Creature"
   },
   {
-   "name": "The Horus Heresy",
+   "name": "Archon of Sun's Grace",
    "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
+   "role": "win",
+   "type": "Creature"
   },
   {
-   "name": "The Kami War",
-   "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Three Blind Mice",
-   "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Weaver of Harmony",
+   "name": "O'aka, Traveling Merchant",
    "qty": 1,
    "role": "draw",
    "type": "Creature"
   },
   {
-   "name": "Zur, Eternal Schemer",
+   "name": "Xavier Sal, Infested Captain",
    "qty": 1,
    "role": "eng",
    "type": "Creature"
   },
   {
-   "name": "Swords to Plowshares",
-   "qty": 1,
-   "role": "rem",
-   "type": "Instant"
-  },
-  {
-   "name": "Path to Exile",
-   "qty": 1,
-   "role": "rem",
-   "type": "Instant"
-  },
-  {
-   "name": "The Eldest Reborn",
-   "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Elspeth Conquers Death",
-   "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Farseek",
-   "qty": 1,
-   "role": "ramp",
-   "type": "Sorcery"
-  },
-  {
-   "name": "Scroll of Isildur",
-   "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Sigurd, Jarl of Ravensthorpe",
+   "name": "Goldberry, River-Daughter",
    "qty": 1,
    "role": "eng",
    "type": "Creature"
-  },
-  {
-   "name": "Birth of the Imperium",
-   "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Summon: Fenrir",
-   "qty": 1,
-   "role": "eng",
-   "type": "Creature"
-  },
-  {
-   "name": "Summon: Yojimbo",
-   "qty": 1,
-   "role": "eng",
-   "type": "Creature"
-  },
-  {
-   "name": "Resurgent Belief",
-   "qty": 1,
-   "role": "eng",
-   "type": "Sorcery"
-  },
-  {
-   "name": "The First Iroan Games",
-   "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Barbara Wright",
-   "qty": 1,
-   "role": "eng",
-   "type": "Creature"
-  },
-  {
-   "name": "Cultivate",
-   "qty": 1,
-   "role": "ramp",
-   "type": "Sorcery"
   },
   {
    "name": "Scholar of New Horizons",
    "qty": 1,
-   "role": "eng",
+   "role": "ramp",
    "type": "Creature"
   },
   {
-   "name": "Song of Eärendil",
+   "name": "Historian's Boon",
    "qty": 1,
    "role": "eng",
    "type": "Enchantment"
   },
   {
-   "name": "The Weatherseed Treaty",
+   "name": "Sigil of the Empty Throne",
    "qty": 1,
    "role": "eng",
    "type": "Enchantment"
   },
   {
-   "name": "The Akroan War",
+   "name": "Mirrormade",
    "qty": 1,
    "role": "eng",
    "type": "Enchantment"
+  },
+  {
+   "name": "Prismatic Omen",
+   "qty": 1,
+   "role": "ramp",
+   "type": "Enchantment"
+  },
+  {
+   "name": "Conduit of Worlds",
+   "qty": 1,
+   "role": "recur",
+   "type": "Artifact"
   },
   {
    "name": "Dance of the Manse",
    "qty": 1,
-   "role": "eng",
+   "role": "win",
    "type": "Sorcery"
   },
   {
-   "name": "War of the Last Alliance",
+   "name": "Resurgent Belief",
    "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Nature's Lore",
-   "qty": 1,
-   "role": "ramp",
+   "role": "recur",
    "type": "Sorcery"
   },
   {
-   "name": "Jugan Defends the Temple",
+   "name": "Eerie Ultimatum",
    "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "The Elder Dragon War",
-   "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Michiko's Reign of Truth",
-   "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Estrid's Invocation",
-   "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Ghen, Arcanum Weaver",
-   "qty": 1,
-   "role": "eng",
-   "type": "Creature"
-  },
-  {
-   "name": "Rampant Growth",
-   "qty": 1,
-   "role": "ramp",
+   "role": "win",
    "type": "Sorcery"
   },
   {
-   "name": "Summon: Valefor",
+   "name": "Stock Up",
    "qty": 1,
-   "role": "eng",
-   "type": "Creature"
+   "role": "draw",
+   "type": "Sorcery"
   },
   {
-   "name": "The Misty Mountains Cold",
+   "name": "Negate",
    "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Herald of the Pantheon",
-   "qty": 1,
-   "role": "eng",
-   "type": "Creature"
-  },
-  {
-   "name": "Flicker of Fate",
-   "qty": 1,
-   "role": "eng",
+   "role": "prot",
    "type": "Instant"
   },
   {
-   "name": "Starfield Mystic",
+   "name": "Sol Ring",
    "qty": 1,
-   "role": "eng",
-   "type": "Creature"
+   "role": "ramp",
+   "type": "Artifact"
   },
   {
-   "name": "Inventive Iteration",
+   "name": "Arcane Signet",
    "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
+   "role": "ramp",
+   "type": "Artifact"
   },
   {
-   "name": "Phyrexian Scriptures",
+   "name": "Commander's Sphere",
    "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
+   "role": "ramp",
+   "type": "Artifact"
   },
   {
-   "name": "Satyr Enchanter",
+   "name": "Inherited Envelope",
    "qty": 1,
-   "role": "draw",
-   "type": "Creature"
+   "role": "ramp",
+   "type": "Artifact"
   },
   {
-   "name": "Summon: Titan",
+   "name": "Hot Dog Cart",
    "qty": 1,
-   "role": "eng",
-   "type": "Creature"
+   "role": "ramp",
+   "type": "Artifact"
   },
   {
-   "name": "Strionic Resonator",
+   "name": "Power Conduit",
    "qty": 1,
    "role": "eng",
    "type": "Artifact"
   },
   {
-   "name": "Fable of the Mirror-Breaker",
+   "name": "Kodama's Reach",
    "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Urza's Saga",
-   "qty": 1,
-   "role": "land",
-   "type": "Land"
+   "role": "ramp",
+   "type": "Sorcery"
   },
   {
    "name": "Command Tower",
@@ -459,19 +401,13 @@
    "type": "Land"
   },
   {
-   "name": "Path of Ancestry",
+   "name": "Spire of Industry",
    "qty": 1,
    "role": "land",
    "type": "Land"
   },
   {
-   "name": "Battlefield Forge",
-   "qty": 1,
-   "role": "land",
-   "type": "Land"
-  },
-  {
-   "name": "Adarkar Wastes",
+   "name": "Nesting Grounds",
    "qty": 1,
    "role": "land",
    "type": "Land"
@@ -483,7 +419,31 @@
    "type": "Land"
   },
   {
+   "name": "Karplusan Forest",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
    "name": "Caves of Koilos",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Battlefield Forge",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Yavimaya Coast",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Underground River",
    "qty": 1,
    "role": "land",
    "type": "Land"
@@ -501,13 +461,73 @@
    "type": "Land"
   },
   {
-   "name": "Underground River",
+   "name": "Sulfurous Springs",
    "qty": 1,
    "role": "land",
    "type": "Land"
   },
   {
-   "name": "Terramorphic Expanse",
+   "name": "Adarkar Wastes",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Clifftop Retreat",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Sunpetal Grove",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Fetid Heath",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Viridescent Bog",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Overflowing Basin",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Foreboding Landscape",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Perilous Landscape",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Bountiful Landscape",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Shattered Landscape",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Deceptive Landscape",
    "qty": 1,
    "role": "land",
    "type": "Land"
@@ -519,32 +539,32 @@
    "type": "Land"
   },
   {
-   "name": "Forest",
-   "qty": 5,
-   "role": "land",
-   "type": "Land"
-  },
-  {
    "name": "Plains",
-   "qty": 5,
+   "qty": 2,
    "role": "land",
    "type": "Land"
   },
   {
    "name": "Island",
-   "qty": 5,
-   "role": "land",
-   "type": "Land"
-  },
-  {
-   "name": "Mountain",
-   "qty": 5,
+   "qty": 2,
    "role": "land",
    "type": "Land"
   },
   {
    "name": "Swamp",
-   "qty": 6,
+   "qty": 2,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Mountain",
+   "qty": 2,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Forest",
+   "qty": 2,
    "role": "land",
    "type": "Land"
   }
@@ -562,15 +582,268 @@
  "format": "Commander",
  "name": "Tom Bombadil (oldest)",
  "notes": [
-  "Nov 23, 2026: Built for the oldest from Tom's Bombs cuts (B tier).",
-  "From Andrew's cuts: Archon of Sun's Grace, Battle at the Helvault, Destiny Spinner, Evolution Sage, Firja's Retribution, Garnet, Princess of Alexandria, Gatecreeper Vine, Historian's Boon, Kiora Bests the Sea God, Mirrormade, O'aka, Traveling Merchant, One Ring to Rule Them All, Power Conduit, Prismatic Omen, Summon: Knights of Round, Terra, Magical Adept, The Aesir Escape Valhalla, The Horus Heresy, The Kami War, Three Blind Mice, Weaver of Harmony, Zur, Eternal Schemer, Urza's Saga.",
-  "To buy to finish the 99 (about $35): The Eldest Reborn, Elspeth Conquers Death, Farseek, Scroll of Isildur, Sigurd, Jarl of Ravensthorpe, Birth of the Imperium, Summon: Fenrir, Summon: Yojimbo, Resurgent Belief, The First Iroan Games, Barbara Wright, Cultivate, Scholar of New Horizons, Song of Eärendil, The Weatherseed Treaty, The Akroan War, Dance of the Manse, War of the Last Alliance, Nature's Lore, Jugan Defends the Temple, The Elder Dragon War, Michiko's Reign of Truth, Estrid's Invocation, Ghen, Arcanum Weaver, Rampant Growth, Summon: Valefor, The Misty Mountains Cold, Herald of the Pantheon, Flicker of Fate, Starfield Mystic, Inventive Iteration, Phyrexian Scriptures, Satyr Enchanter, Summon: Titan, Strionic Resonator, Fable of the Mirror-Breaker, Command Tower, Exotic Orchard.",
-  "Lands lean on Andrew's spare pain lands; Command Tower and Exotic Orchard are second copies (Andrew's are in Tom's Bombs)."
+  "Nov 28, 2026: Rebuilt from a photo of the oldest's card pile (photo = source of truth; anything in the photo was an option). Straightforward Summons & Sagas deck. NOT sleeved yet — the oldest builds it himself; sleeved checklist left empty.",
+  "Plan: Barbara Wright gives read ahead → skip to final chapters → Tom flips the next Saga. Satsuki/Sigurd/Flux add lore; Ian Chesterton + Sixth Doctor copy Sagas. Counter-removers (O'aka, Xavier, Goldberry, Power Conduit, Scholar, Nesting Grounds) re-trigger a chosen chapter each turn and keep 'until this Saga leaves' removal/steals permanent.",
+  "Win cons: Eerie Ultimatum (returns every Saga), Dance of the Manse X≥6 (Sagas return as 4/4s), Three Blind Mice infinite (token copy via Ian/Sixth Doctor/Esper Terra + Barbara read ahead to chapter II → endless Mice tokens; Archon makes Pegasi, Sigurd adds counters), Resurgent Belief as slow backup.",
+  "Weak spots: graveyard hate kills the finishers; Main has no instant removal.",
+  "Fall of the Thran cut (mass land destruction = Bracket 4). Pemmin's Aura and Freed from the Real were in the pile but not used — free for the Hydra deck.",
+  "Bench from the photo (43): Gatecreeper Vine, Garnet x2, Sylvan Scrying, Archelos, Steel Hellkite, Continue?, Arcane Signet (2nd), District Guide, Explore the Underdark, Open the Gates, Pemmin's Aura, Freed from the Real, Ghen, Tameshi, The Kenriths' Royal Funeral, Summoner's Grimoire, Samwise, Oliphaunt, Mind Stone, Fall of the Thran, Heaven Sent, Summon: G.F. Cerberus, Summon: Esper Ramuh, Yotia Declares War, Ascent of the Worthy, Origin of Spider-Man, Michiko's Reign of Truth, Summon: Fat Chocobo, Summon: Good King Mog XII, Kraven's Last Hunt, Oath of the Grey Host, The Trickster-God's Heist, War of the Last Alliance (2nd), Tale of Tinúviel (2nd), The Grey Havens, Baxter Building, Rogue's Passage, Unclaimed Territory, Lake-town, Mirkwood, Los Diablos Missile Base, Nesting Grounds (2nd).",
+  "Game Changer swaps (Bracket 3, same in every version): Demonic Tutor in for Stock Up; Enlightened Tutor in for Tale of Tinúviel; Smothering Tithe in for In the Darkness Bind Them."
  ],
  "order": 46,
  "owner": "Oldest",
- "source": "Built by Claude Nov 23, 2026 from the 23 spells and Urza's Saga cut from Andrew's sleeved Tom's Bombs list, cheap Tom staples not in Andrew's list, and Andrew's spare pain lands.",
+ "source": "Rebuilt by Claude Nov 28, 2026 from a photo of the oldest's physical card pile.",
  "target": 100,
- "themeLabel": "Sagas",
- "updated": "Nov 23, 2026"
+ "themeLabel": "Summons & Sagas",
+ "updated": "Nov 28, 2026",
+ "variants": [
+  {
+   "adds": [
+    {
+     "name": "Swords to Plowshares",
+     "status": "buy",
+     "why": "$0.18 · Instant removal (out: Summon: Primal Garuda)"
+    },
+    {
+     "name": "Path to Exile",
+     "status": "buy",
+     "why": "$0.70 · Instant removal; Magus Sisters is random (out: Summon: Magus Sisters)"
+    },
+    {
+     "name": "Farseek",
+     "status": "buy",
+     "why": "$0.41 · Ramp that fetches Triomes later (out: Summon: Brynhildr)"
+    },
+    {
+     "name": "Nature's Lore",
+     "status": "buy",
+     "why": "$1.93 · Ramp (out: Fall of Gil-galad)"
+    },
+    {
+     "name": "Chromatic Lantern",
+     "status": "buy",
+     "why": "$0.59 · All lands tap for any colour; casts Eerie on time (out: Hot Dog Cart)"
+    },
+    {
+     "name": "Estrid's Invocation",
+     "status": "buy",
+     "why": "$0.38 · Copies best Saga and re-enters each upkeep; with Barbara = final chapter + Tom trigger every turn (out: Battle for Bretagard)"
+    },
+    {
+     "name": "Elspeth Conquers Death",
+     "status": "buy",
+     "why": "$0.54 · Exile any permanent, then reanimate (out: Summon: Kujata)"
+    },
+    {
+     "name": "Binding the Old Gods",
+     "status": "buy",
+     "why": "$0.20 · Removal + ramp (out: Death in Heaven)"
+    },
+    {
+     "name": "The Kami War",
+     "status": "buy",
+     "why": "$1.94 · 5-colour removal Saga (out: Showdown of the Skalds)"
+    },
+    {
+     "name": "Enchantress's Presence",
+     "status": "buy",
+     "why": "$1.04 · Draw on every Saga cast (out: The Bath Song)"
+    },
+    {
+     "name": "Satyr Enchanter",
+     "status": "buy",
+     "why": "$0.91 · Draw on every Saga cast (out: Summon: Anima)"
+    },
+    {
+     "name": "The Creation of Avacyn",
+     "status": "buy",
+     "why": "$0.25 · 3-mana tutor Saga: finds Barbara or Eerie (out: Down in the Valley)"
+    },
+    {
+     "name": "Arcane Denial",
+     "status": "buy",
+     "why": "$1.99 · Hard counter; protects the loop (out: Negate)"
+    },
+    {
+     "name": "Herald of the Pantheon",
+     "status": "buy",
+     "why": "$2.42 · Sagas cost 1 less (out: Summon: G.F. Ifrit)"
+    },
+    {
+     "name": "Fabled Passage",
+     "status": "buy",
+     "why": "$0.77 · Better land (out: one Mountain)"
+    },
+    {
+     "name": "Lightning Greaves",
+     "status": "buy",
+     "why": "$2.59 · Protects Barbara Wright (out: Inherited Envelope)"
+    }
+   ],
+   "bracket": "Bracket 2",
+   "bracketGoal": "0 Game Changers · 16 cheap swaps (~$17)",
+   "id": "upgrade",
+   "in": [
+    "Swords to Plowshares",
+    "Path to Exile",
+    "Farseek",
+    "Nature's Lore",
+    "Chromatic Lantern",
+    "Estrid's Invocation",
+    "Elspeth Conquers Death",
+    "Binding the Old Gods",
+    "The Kami War",
+    "Enchantress's Presence",
+    "Satyr Enchanter",
+    "The Creation of Avacyn",
+    "Arcane Denial",
+    "Herald of the Pantheon",
+    "Fabled Passage",
+    "Lightning Greaves"
+   ],
+   "label": "Upgrade",
+   "name": "Upgrade (bang-for-the-buck)",
+   "notes": [
+    "16 swaps vs Main, ~$17 total: instant removal, ramp/fixing for Eerie Ultimatum, Saga card draw, Creation of Avacyn tutor, Greaves for Barbara.",
+    "Game Changer swaps (Bracket 3, same in every version): Demonic Tutor in for Stock Up; Enlightened Tutor in for Tale of Tinúviel; Smothering Tithe in for In the Darkness Bind Them."
+   ],
+   "out": [
+    "Summon: Primal Garuda",
+    "Summon: Magus Sisters",
+    "Summon: Brynhildr",
+    "Fall of Gil-galad",
+    "Hot Dog Cart",
+    "Battle for Bretagard",
+    "Summon: Kujata",
+    "Death in Heaven",
+    "Showdown of the Skalds",
+    "The Bath Song",
+    "Summon: Anima",
+    "Down in the Valley",
+    "Negate",
+    "Summon: G.F. Ifrit",
+    "Mountain",
+    "Inherited Envelope"
+   ],
+   "source": "Claude, Nov 28 2026",
+   "updated": "Nov 28, 2026"
+  },
+  {
+   "adds": [
+    {
+     "name": "Narci, Fable Singer",
+     "status": "buy",
+     "why": "$17.98 · Each final chapter drains every opponent for the Saga's MV (out: Summon: Valefor)"
+    },
+    {
+     "name": "Doubling Season",
+     "status": "buy",
+     "why": "$32.22 · Double lore counters; doubles the Mice loop (out: Commander's Sphere)"
+    },
+    {
+     "name": "Urza's Saga",
+     "status": "buy",
+     "why": "$32.10 · Saga land (out: Spire of Industry)"
+    },
+    {
+     "name": "Sylvan Library",
+     "status": "buy",
+     "why": "$25.73 · Card selection (takes Upgrade's Herald of the Pantheon slot)"
+    },
+    {
+     "name": "Bloom Tender",
+     "status": "buy",
+     "why": "$13.29 · 5-colour ramp (out: Kodama's Reach)"
+    },
+    {
+     "name": "Summon: Knights of Round",
+     "status": "buy",
+     "why": "$13.21 · Big Saga (out: Summon: Shiva)"
+    },
+    {
+     "name": "Swan Song",
+     "status": "buy",
+     "why": "$12.19 · Protects the graveyard plan (takes Upgrade's Arcane Denial slot)"
+    },
+    {
+     "name": "Zagoth Triome",
+     "status": "buy",
+     "why": "$20.64 · Fixing; Farseek/Nature's Lore fetch it (out: Evolving Wilds)"
+    },
+    {
+     "name": "Savai Triome",
+     "status": "buy",
+     "why": "$18.56 · Fixing (out: Overflowing Basin)"
+    },
+    {
+     "name": "Raugrin Triome",
+     "status": "buy",
+     "why": "$16.05 · Fixing (out: Exotic Orchard)"
+    }
+   ],
+   "bracket": "Bracket 2",
+   "bracketGoal": "0 Game Changers · Upgrade + 10 big-money swaps (~$200 more)",
+   "id": "ideal",
+   "in": [
+    "Swords to Plowshares",
+    "Path to Exile",
+    "Farseek",
+    "Nature's Lore",
+    "Chromatic Lantern",
+    "Estrid's Invocation",
+    "Elspeth Conquers Death",
+    "Binding the Old Gods",
+    "The Kami War",
+    "Enchantress's Presence",
+    "Satyr Enchanter",
+    "The Creation of Avacyn",
+    "Fabled Passage",
+    "Lightning Greaves",
+    "Narci, Fable Singer",
+    "Doubling Season",
+    "Urza's Saga",
+    "Sylvan Library",
+    "Bloom Tender",
+    "Summon: Knights of Round",
+    "Swan Song",
+    "Zagoth Triome",
+    "Savai Triome",
+    "Raugrin Triome"
+   ],
+   "label": "Ideal",
+   "name": "Ideal",
+   "notes": [
+    "Upgrade's swaps plus 10 big-money swaps (~$202): Narci, Doubling Season, Urza's Saga, Sylvan Library (replaces Herald), Bloom Tender, Knights of Round, Swan Song (replaces Arcane Denial), 3 Triomes. Buy the Upgrade cards first; only the 10 listed adds are new here.",
+    "Game Changer swaps (Bracket 3, same in every version): Demonic Tutor in for Stock Up; Enlightened Tutor in for Tale of Tinúviel; Smothering Tithe in for In the Darkness Bind Them."
+   ],
+   "out": [
+    "Summon: Primal Garuda",
+    "Summon: Magus Sisters",
+    "Summon: Brynhildr",
+    "Fall of Gil-galad",
+    "Hot Dog Cart",
+    "Battle for Bretagard",
+    "Summon: Kujata",
+    "Death in Heaven",
+    "Showdown of the Skalds",
+    "The Bath Song",
+    "Summon: Anima",
+    "Down in the Valley",
+    "Negate",
+    "Summon: G.F. Ifrit",
+    "Mountain",
+    "Inherited Envelope",
+    "Summon: Valefor",
+    "Commander's Sphere",
+    "Spire of Industry",
+    "Kodama's Reach",
+    "Summon: Shiva",
+    "Evolving Wilds",
+    "Overflowing Basin",
+    "Exotic Orchard"
+   ],
+   "source": "Claude, Nov 28 2026",
+   "updated": "Nov 28, 2026"
+  }
+ ]
 }

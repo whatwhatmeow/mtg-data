@@ -1,11 +1,6 @@
 {
  "adds": [
   {
-   "name": "Electrostatic Infantry",
-   "status": "planned",
-   "why": "39¢ and his must-have. First buy."
-  },
-  {
    "name": "Veyran, Voice of Duality",
    "status": "planned",
    "why": "$2.60. Makes Gandalf trigger twice per spell."
@@ -70,15 +65,27 @@
    "type": "Creature"
   },
   {
+   "name": "Electrostatic Infantry",
+   "qty": 1,
+   "role": "win",
+   "type": "Creature"
+  },
+  {
+   "name": "Firefist Adept",
+   "qty": 1,
+   "role": "rem",
+   "type": "Creature"
+  },
+  {
    "name": "Gandalf, Friend of the Shire",
    "qty": 1,
    "role": "eng",
    "type": "Creature"
   },
   {
-   "name": "Ghitu Journeymage",
+   "name": "Ghitu Lavarunner",
    "qty": 1,
-   "role": "win",
+   "role": "eng",
    "type": "Creature"
   },
   {
@@ -196,6 +203,18 @@
    "type": "Instant"
   },
   {
+   "name": "Arcane Denial",
+   "qty": 1,
+   "role": "rem",
+   "type": "Instant"
+  },
+  {
+   "name": "Big Score",
+   "qty": 1,
+   "role": "draw",
+   "type": "Instant"
+  },
+  {
    "name": "Brainstorm",
    "qty": 1,
    "role": "draw",
@@ -214,13 +233,43 @@
    "type": "Instant"
   },
   {
-   "name": "Feed the Flames",
+   "name": "Fact or Fiction",
+   "qty": 1,
+   "role": "draw",
+   "type": "Instant"
+  },
+  {
+   "name": "Izzet Charm",
    "qty": 1,
    "role": "rem",
    "type": "Instant"
   },
   {
-   "name": "Izzet Charm",
+   "name": "Lightning Bolt",
+   "qty": 1,
+   "role": "rem",
+   "type": "Instant"
+  },
+  {
+   "name": "Molten Duplication",
+   "qty": 1,
+   "role": "eng",
+   "type": "Sorcery"
+  },
+  {
+   "name": "Muddle the Mixture",
+   "qty": 1,
+   "role": "tutor",
+   "type": "Instant"
+  },
+  {
+   "name": "Mystical Dispute",
+   "qty": 1,
+   "role": "rem",
+   "type": "Instant"
+  },
+  {
+   "name": "Negate",
    "qty": 1,
    "role": "rem",
    "type": "Instant"
@@ -233,12 +282,6 @@
   },
   {
    "name": "Prismari Command",
-   "qty": 1,
-   "role": "rem",
-   "type": "Instant"
-  },
-  {
-   "name": "Scorching Dragonfire",
    "qty": 1,
    "role": "rem",
    "type": "Instant"
@@ -262,6 +305,18 @@
    "type": "Sorcery"
   },
   {
+   "name": "Faithless Looting",
+   "qty": 1,
+   "role": "draw",
+   "type": "Sorcery"
+  },
+  {
+   "name": "Fiery Confluence",
+   "qty": 1,
+   "role": "rem",
+   "type": "Sorcery"
+  },
+  {
    "name": "Firebolt",
    "qty": 1,
    "role": "rem",
@@ -280,15 +335,15 @@
    "type": "Sorcery"
   },
   {
-   "name": "Stock Up",
+   "name": "Mana Geyser",
    "qty": 1,
-   "role": "draw",
+   "role": "ramp",
    "type": "Sorcery"
   },
   {
-   "name": "Tome Blast",
+   "name": "Stock Up",
    "qty": 1,
-   "role": "rem",
+   "role": "draw",
    "type": "Sorcery"
   },
   {
@@ -298,6 +353,18 @@
    "type": "Sorcery"
   },
   {
+   "name": "Sol Ring",
+   "qty": 1,
+   "role": "ramp",
+   "type": "Artifact"
+  },
+  {
+   "name": "Arcane Signet",
+   "qty": 1,
+   "role": "ramp",
+   "type": "Artifact"
+  },
+  {
    "name": "Izzet Signet",
    "qty": 1,
    "role": "ramp",
@@ -305,6 +372,12 @@
   },
   {
    "name": "Talisman of Creativity",
+   "qty": 1,
+   "role": "ramp",
+   "type": "Artifact"
+  },
+  {
+   "name": "Mind Stone",
    "qty": 1,
    "role": "ramp",
    "type": "Artifact"
@@ -322,10 +395,34 @@
    "type": "Artifact"
   },
   {
+   "name": "Glamdring",
+   "qty": 1,
+   "role": "eng",
+   "type": "Artifact"
+  },
+  {
    "name": "Fiery Inscription",
    "qty": 1,
    "role": "win",
    "type": "Enchantment"
+  },
+  {
+   "name": "Command Tower",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Path of Ancestry",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Frostboil Snarl",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
   },
   {
    "name": "Cascade Bluffs",
@@ -358,80 +455,8 @@
    "type": "Land"
   },
   {
-   "name": "Sol Ring",
-   "qty": 1,
-   "role": "ramp",
-   "type": "Artifact"
-  },
-  {
-   "name": "Arcane Signet",
-   "qty": 1,
-   "role": "ramp",
-   "type": "Artifact"
-  },
-  {
-   "name": "Command Tower",
-   "qty": 1,
-   "role": "land",
-   "type": "Land"
-  },
-  {
-   "name": "Lightning Bolt",
-   "qty": 1,
-   "role": "rem",
-   "type": "Instant"
-  },
-  {
-   "name": "Mana Geyser",
-   "qty": 1,
-   "role": "ramp",
-   "type": "Sorcery"
-  },
-  {
-   "name": "Fact or Fiction",
-   "qty": 1,
-   "role": "draw",
-   "type": "Instant"
-  },
-  {
-   "name": "Arcane Denial",
-   "qty": 1,
-   "role": "rem",
-   "type": "Instant"
-  },
-  {
-   "name": "Negate",
-   "qty": 1,
-   "role": "rem",
-   "type": "Instant"
-  },
-  {
-   "name": "Muddle the Mixture",
-   "qty": 1,
-   "role": "tutor",
-   "type": "Instant"
-  },
-  {
-   "name": "Big Score",
-   "qty": 1,
-   "role": "draw",
-   "type": "Instant"
-  },
-  {
-   "name": "Faithless Looting",
-   "qty": 1,
-   "role": "draw",
-   "type": "Sorcery"
-  },
-  {
-   "name": "Glamdring",
-   "qty": 1,
-   "role": "eng",
-   "type": "Artifact"
-  },
-  {
    "name": "Island",
-   "qty": 17,
+   "qty": 12,
    "role": "land",
    "type": "Land"
   },
@@ -452,21 +477,22 @@
  "format": "Commander",
  "name": "Gandalf the Grey: Izzet Wizards",
  "notes": [
+  "Nov 28, 2026: main list rebuilt from a photo of his physical deck, confirmed with him card by card. Gone: Feed the Flames, Ghitu Journeymage, Scorching Dragonfire, Tome Blast, 5 Islands. New in: Electrostatic Infantry (his must-have, finally sleeved), Firefist Adept, Ghitu Lavarunner, Molten Duplication, Fiery Confluence, Mystical Dispute. That left 97, so Dad added Path of Ancestry, Frostboil Snarl and Mind Stone → exactly 100 with 33 lands. The three versions below are from Nov 24 and get rebuilt next as Upgrade + Ideal.",
   "Nov 24, 2026 (final for tonight): Glamdring back in for Shock — they'd rather have the sword. Shock goes back to the bulk box.",
   "Nov 24, 2026 (sleeving tonight, part 2): Faithless Looting from the house in for Red Mage's Rapier (one more cheap spell for Gandalf).",
   "Nov 24, 2026 (sleeving tonight): bulk found at home goes in — Fact or Fiction (for Jace's Ingenuity), Arcane Denial (for Spellshift), Negate (for Blue Elemental Blast), Muddle the Mixture (for Jace's Ruse), Big Score (for Elemental Summoning), Shock (for Glamdring). Bilbo, Retired Burglar is locked in every version at his request (\"The Goat\").",
   "Nov 24, 2026 (later still): Mana Geyser back in for Illusion Spinners — at a 4-player table it makes a pile of red mana for Grapeshot, Fiery Confluence or Expansion // Explosion. Kept in all three upgraded versions too.",
   "Nov 24, 2026 (later): sleeved Sol Ring (for Mana Geyser, which then came back), Arcane Signet (for Mind Stone), Command Tower (for an Island) and Lightning Bolt (for Ranger's Firebrand) from the house. Wizard's Rockets stays for now.",
-  "Nov 24, 2026: main list replaced with his newly sleeved 100 (146-card pile: 19 duplicates removed, then 27 cuts — 3 Island, 2 Mountain, Wizards of the _____, Shivan Dragon, Artisan of Forms, Captain of the Mists, Havengul Runebinder, Izzet Guildmage, Jalira, Kheru Spellsnatcher, Meletis Charlatan, Mystic Archaeologist, Reckless Scholar, Sage of Mysteries, Shaper Apprentice, Watertrap Weaver, Bazaar Trademage, Ghitu Lavarunner, Viashino Pyromancer, Izzet Staticaster, Flame Rift, Browse, Mystic Speculation, Totally Lost). Old Stage 1–3, Spellslinger B2 and Max B2 versions replaced by three: Bang for the Buck, Ideal (B2), Ideal (B3).",
+  "Nov 24, 2026: main list replaced with his newly sleeved 100 (146-card pile trimmed).",
   "Gandalf triggers only on instants and sorceries, choosing a mode not yet chosen: tap or untap, 3 damage to each opponent (4 with Tomik), copy the spell, or put Gandalf on top of the library. Blinking him resets the modes.",
-  "Middle kid's must-have: Electrostatic Infantry (in every upgraded version; first buy). Orko (Delina, Wild Mage) was considered: fun with Wizard enter effects, not a power upgrade; not added."
+  "Middle kid's must-have: Electrostatic Infantry (in every version). Orko (Delina, Wild Mage) was considered: fun with Wizard enter effects, not a power upgrade; not added."
  ],
  "order": 46,
  "owner": "Middle",
- "source": "His sleeved Wizard deck (Nov 24 2026), trimmed from 146 to 100 by Claude; card text from mtg-data",
+ "source": "Re-verified from a photo of his physical deck (Nov 28 2026), confirmed card by card with him",
  "target": 100,
  "themeLabel": "Spells + Wizards",
- "updated": "Nov 24, 2026",
+ "updated": "Nov 28, 2026",
  "variants": [
   {
    "adds": [],

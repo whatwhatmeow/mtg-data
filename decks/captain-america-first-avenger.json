@@ -448,8 +448,8 @@
    "type": "Creature"
   },
   {
-   "name": "Ardenn, Intrepid Archaeologist",
-   "own": "buy",
+   "name": "Captain America, Team Leader",
+   "own": "check",
    "qty": 1,
    "role": "eng",
    "type": "Creature"
@@ -637,14 +637,15 @@
   "Ownership tags on each card: have = confirmed owned; freed = from a deck folded Nov 16 or a precon cut; likely = Marvel common or uncommon, or your staples pile; check = owned but maybe sleeved elsewhere; buy = not known to be owned.",
   "Buy list (Nov 12 snapshot): about $6.50 for the six buy cards, plus the commander. Estimated, not simulated: commander-damage kills around turns 7-9.",
   "Bracket 2 check: 0 Game Changers, no extra turns, no land destruction, no two-card infinite. One tutor (Open the Armory) plus Captain America, Liberator and Sun-Spider.",
-  "Nov 23, 2026 (pending, not made yet): a spare Metalwork Colossus is set aside for this deck if it gets built (Andrew has 2 spares; the other goes to Winter Soldier). Argentum Armor, Hulkbuster, Mjölnir and the 2-mana rocks make it cheap here, and it's a second body to carry gear if Cap is removed."
+  "Nov 23, 2026 (pending, not made yet): a spare Metalwork Colossus is set aside for this deck if it gets built (Andrew has 2 spares; the other goes to Winter Soldier). Argentum Armor, Hulkbuster, Mjölnir and the 2-mana rocks make it cheap here, and it's a second body to carry gear if Cap is removed.",
+  "Nov 28, 2026: -Ardenn, Intrepid Archaeologist (was a buy card), +Captain America, Team Leader (Avengers Assemble precon face commander; likely a spare from the second set of Marvel precons ripped Nov 21, tagged check; the middle kid's copy stays his commander). Second body to carry gear and grants haste. Buy list is now five cards. Marvel-only version: Team Leader has a Marvel printing so it stays there too; Hot Dog Cart came out of that version's adds to keep it at 99."
  ],
  "order": 5.5,
  "owner": "Andrew",
  "source": "Built by Claude Nov 16, 2026 from Marvel-printed Equipment plus cards freed by the Nov 16 folds. Card text, colour identity and legality checked against mtg-data; ownership is tagged, not confirmed.",
  "target": 100,
  "themeLabel": "Catch & throw",
- "updated": "Nov 16, 2026",
+ "updated": "Nov 28, 2026",
  "variants": [
   {
    "bracket": "High Bracket 2",
@@ -706,12 +707,6 @@
      "role": "tutor",
      "sub": "Class",
      "type": "Enchantment"
-    },
-    {
-     "name": "Hot Dog Cart",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Artifact"
     },
     {
      "name": "Relic of Legends",
@@ -776,7 +771,8 @@
     "What replaces them: Helm of the Host copies Cap each combat, and each copy catches an Equipment of its own; The Spear of Bashenga makes you the monarch for cards; Panther Habit turns damage into counters; Masterwork of Ingenuity copies your best Equipment.",
     "Fighter Class is the single copy from the History of Heroes kit, also wanted by Cloud. If Cloud keeps it, run Iconic Shield here.",
     "Prices (Nov 12 snapshot) for the pieces you may not own: Helm of the Host $5.08, Captain America, Unbowed $1.79, Whispersilk Cloak $1.62, Masterwork of Ingenuity $1.50, Panther Habit $1.45, Unstable Molecule Suit $1.20. Several of these are in the Wakanda and Fantastic Four precons you already own.",
-    "Not simulated. Expect it about a turn slower than the open list."
+    "Not simulated. Expect it about a turn slower than the open list.",
+    "Nov 28, 2026: now 17 swaps. Ardenn left the main list for Captain America, Team Leader (Marvel printing, stays here), so Ardenn's out slot is gone and Hot Dog Cart was dropped from the ins."
    ],
    "out": [
     {
@@ -820,10 +816,6 @@
      "qty": 1
     },
     {
-     "name": "Ardenn, Intrepid Archaeologist",
-     "qty": 1
-    },
-    {
      "name": "Reyav, Master Smith",
      "qty": 1
     },
@@ -853,7 +845,7 @@
     }
    ],
    "source": "Nov 16, 2026; each card checked for a Marvel, Spider-Man, Marvel Commander, Marvel Jumpstart or Marvel Secret Lair printing in mtg-data",
-   "updated": "Nov 16, 2026"
+   "updated": "Nov 28, 2026"
   }
  ]
 }

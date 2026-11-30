@@ -2,7 +2,7 @@
  "adds": [],
  "baseLabel": "His list (B2)",
  "bracket": "Bracket 2",
- "bracketGoal": "0 Game Changers · his current sleeved list",
+ "bracketGoal": "0 Game Changers · best B2 from his pile · 20 Equipment · 36 lands",
  "cards": [
   {
    "name": "Aerith, Last Ancient",
@@ -53,6 +53,13 @@
    "type": "Creature"
   },
   {
+   "name": "Baseball Bat",
+   "qty": 1,
+   "role": "eng",
+   "sub": "Equipment",
+   "type": "Artifact"
+  },
+  {
    "name": "Bastion Protector",
    "qty": 1,
    "role": "prot",
@@ -78,6 +85,24 @@
    "type": "Land"
   },
   {
+   "name": "Boros Charm",
+   "qty": 1,
+   "role": "win",
+   "type": "Instant"
+  },
+  {
+   "name": "Brass Squire",
+   "qty": 1,
+   "role": "eng",
+   "type": "Creature"
+  },
+  {
+   "name": "Bronze Guardian",
+   "qty": 1,
+   "role": "eng",
+   "type": "Creature"
+  },
+  {
    "name": "Brushland",
    "qty": 1,
    "role": "land",
@@ -86,8 +111,20 @@
   {
    "name": "Bugenhagen, Wise Elder",
    "qty": 1,
+   "role": "ramp",
+   "type": "Creature"
+  },
+  {
+   "name": "Cait Sith, Fortune Teller",
+   "qty": 1,
    "role": "eng",
    "type": "Creature"
+  },
+  {
+   "name": "Call Damage Control",
+   "qty": 1,
+   "role": "recur",
+   "type": "Sorcery"
   },
   {
    "name": "Canopy Vista",
@@ -121,6 +158,12 @@
    "type": "Land"
   },
   {
+   "name": "Clever Concealment",
+   "qty": 1,
+   "role": "prot",
+   "type": "Instant"
+  },
+  {
    "name": "Clifftop Retreat",
    "qty": 1,
    "role": "land",
@@ -144,13 +187,6 @@
    "qty": 1,
    "role": "land",
    "type": "Land"
-  },
-  {
-   "name": "Conformer Shuriken",
-   "qty": 1,
-   "role": "eng",
-   "sub": "Equipment",
-   "type": "Artifact"
   },
   {
    "name": "Conqueror's Flail",
@@ -197,11 +233,10 @@
    "type": "Land"
   },
   {
-   "name": "Explorer's Scope",
+   "name": "Fighter Class",
    "qty": 1,
-   "role": "ramp",
-   "sub": "Equipment",
-   "type": "Artifact"
+   "role": "tutor",
+   "type": "Enchantment"
   },
   {
    "name": "Fire-Lit Thicket",
@@ -234,13 +269,20 @@
    "type": "Land"
   },
   {
+   "name": "Hammer of Nazahn",
+   "qty": 1,
+   "role": "eng",
+   "sub": "Equipment",
+   "type": "Artifact"
+  },
+  {
    "name": "Harmonize",
    "qty": 1,
    "role": "draw",
    "type": "Sorcery"
   },
   {
-   "name": "Heidegger, Shinra Executive",
+   "name": "Hellkite Tyrant",
    "qty": 1,
    "role": "eng",
    "type": "Creature"
@@ -251,25 +293,6 @@
    "role": "eng",
    "sub": "Equipment",
    "type": "Artifact"
-  },
-  {
-   "name": "Hero's Heirloom",
-   "qty": 1,
-   "role": "eng",
-   "sub": "Equipment",
-   "type": "Artifact"
-  },
-  {
-   "name": "Inspiring Statuary",
-   "qty": 1,
-   "role": "ramp",
-   "type": "Artifact"
-  },
-  {
-   "name": "Jhoira's Familiar",
-   "qty": 1,
-   "role": "ramp",
-   "type": "Creature"
   },
   {
    "name": "Jungle Shrine",
@@ -296,12 +319,6 @@
    "role": "draw",
    "sub": "Equipment",
    "type": "Artifact"
-  },
-  {
-   "name": "Mossfire Valley",
-   "qty": 1,
-   "role": "land",
-   "type": "Land"
   },
   {
    "name": "Mountain",
@@ -341,12 +358,6 @@
    "type": "Creature"
   },
   {
-   "name": "Professor Hojo",
-   "qty": 1,
-   "role": "eng",
-   "type": "Creature"
-  },
-  {
    "name": "Puresteel Paladin",
    "qty": 1,
    "role": "eng",
@@ -371,16 +382,17 @@
    "type": "Creature"
   },
   {
-   "name": "Regrowth",
-   "qty": 1,
-   "role": "recur",
-   "type": "Sorcery"
-  },
-  {
    "name": "Relentless Assault",
    "qty": 1,
    "role": "win",
    "type": "Sorcery"
+  },
+  {
+   "name": "Rogue's Gloves",
+   "qty": 1,
+   "role": "draw",
+   "sub": "Equipment",
+   "type": "Artifact"
   },
   {
    "name": "Rogue's Passage",
@@ -399,12 +411,6 @@
    "qty": 1,
    "role": "land",
    "type": "Land"
-  },
-  {
-   "name": "SOLDIER Military Program",
-   "qty": 1,
-   "role": "eng",
-   "type": "Enchantment"
   },
   {
    "name": "Sacred Peaks",
@@ -534,21 +540,9 @@
    "type": "Sorcery"
   },
   {
-   "name": "Unfinished Business",
-   "qty": 1,
-   "role": "recur",
-   "type": "Sorcery"
-  },
-  {
    "name": "Vandalblast",
    "qty": 1,
    "role": "rem",
-   "type": "Sorcery"
-  },
-  {
-   "name": "Vanquish the Horde",
-   "qty": 1,
-   "role": "wipe",
    "type": "Sorcery"
   },
   {
@@ -556,6 +550,13 @@
    "qty": 1,
    "role": "eng",
    "type": "Creature"
+  },
+  {
+   "name": "With Great Power . . .",
+   "qty": 1,
+   "role": "eng",
+   "sub": "Aura",
+   "type": "Enchantment"
   },
   {
    "name": "Wooded Ridgeline",
@@ -595,44 +596,37 @@
  "name": "Cloud's Limit Break",
  "notes": [
   "His changes from the stock precon (Oct 22 list): + Armored Skyhunter, Sram, Gamble, Relentless Assault, O-Naginata, Sword of Fire and Ice, Sword of Sinew and Steel, 2nd Sword of the Animist, Rogue's Passage; − Yuffie, Heidegger, Explorer's Scope, Secret Rendezvous, Austere Command, Clever Concealment, Furious Rise, SOLDIER Military Program, 1 Mountain.",
-  "Oct 22 land plan (texted to him): + Plaza of Heroes, Jetmir's Garden, Needleverge/Branchloft/Cragcrown Pathway, Karplusan Forest; − Scavenger Grounds, Ash Barrens, Path of Ancestry, Radiant Grove, Sacred Peaks, Wooded Ridgeline. Extras if wanted: Commercial District, Elegant Parlor, Lush Portico.",
-  "Nov 19, 2026: added two versions on his ask for the best 10-15 swaps: 'B3 · 15 swaps' (high Bracket 3) and 'Under $150' (budget format). Buy list made as a Sheet.",
-  "Nov 19, 2026 (evening): main list replaced with his new Mythic Tools scan. Scan fixes: 'Q, Stacking the Deck' was really Tifa, Martial Artist; 'Island' was really Slayers' Stronghold. Tifa is KEY in this deck, keep her.",
-  "Nov 19 cuts to get to 100: Balance (banned), Armageddon (mass land destruction, not allowed in B2/B3), 2nd Sword of the Animist (singleton), Wrath of God, Bronze Guardian, Elena, Cait Sith, Avalanche of Sector 7, Helitrooper, Hellkite Tyrant, Scavenger Grounds, Summon: Kujata.",
-  "Nov 19: his own adds since Oct: Swords to Plowshares, Austere Command, Regrowth, Jhoira's Familiar, Yuffie, Heidegger, Sting, Explorer's Scope, SOLDIER Military Program, 3rd Mountain. Gamble moved to the Hulk deck, so this list has 0 Game Changers.",
-  "Nov 19: retired the Oct 22 'B3' and 'B2 + Gamble' versions (built on the old list); their swap reasons are still in the planned adds list. Versions now: 'B3' and 'Under $150', both built on this list.",
-  "Nov 19 values (cheapest printings, Nov 12 data): main list about $73, B3 about $292, Under $150 about $149.",
-  "Nov 26, 2026: B3 version got a speed + strength pass (12 more swaps): faster mana (Talisman of Impulse, Fellwar Stone, Llanowar Elves, Avacyn's Pilgrim), untapped lands (Temple Garden, 3 Pathways), Bonesplitter, Sword of Feast and Famine, Tyvar's Stand. Equipment count unchanged (Equipment swapped only for Equipment). Lands 37 → 36.",
-  "Nov 28 VERSION RESET: three versions — Main (this list, his Nov 19 scan), Upgrade (replaces 'Under $150') and Ideal (replaces 'B3'). Old planned adds cleared. No sleeved checklist yet; Andrew will photograph his deck to confirm the main list.",
-  "GAME CHANGER SWAPS (same 3 on every version; up to his high Bracket 3): Enlightened Tutor, Smothering Tithe, Gamble (Gamble is shared with his Hulk deck; if there's one copy, use Jeska's Will). Cuts on this list: SOLDIER Military Program, Lifestream's Blessing, Professor Hojo."
+  "Nov 19, 2026: main list replaced with his Mythic Tools scan. Tifa is KEY in this deck, keep her. Gamble moved to the Hulk deck.",
+  "GAME CHANGER SWAPS (same 3 on every version; up to his high Bracket 3): Enlightened Tutor, Smothering Tithe, Gamble (Gamble is shared with his Hulk deck; if there's one copy, use Jeska's Will).",
+  "Nov 28, 2026 PHOTO REBUILD: Main rebuilt as the best B2 99 from his 115-card pile. Printings with Marvel/LOTR names: Black Panther's Claws = Hammer of Nazahn, Leo's Katana = Sword of Sinew and Steel, Patriotic Shield = Sword of Fire and Ice (MAR #100, Alex Ross), Skybreaker = Sword of the Animist (duplicate, cut).",
+  "Nov 28 cuts (16): Armageddon (MLD = Bracket 4; ~$195, to the binder), Skybreaker (2nd Sword of the Animist), Scavenger Grounds, Mossfire Valley, Avalanche of Sector 7, Heidegger, Helitrooper, Elena, Summon: Kujata, Jhoira's Familiar, Wrath of God, Vanquish the Horde, Unfinished Business, Inspiring Statuary, Explorer's Scope, SOLDIER Military Program.",
+  "Nov 28: not in his pile anymore (were on the old vault list): Conformer Shuriken, Hero's Heirloom, Professor Hojo, Regrowth.",
+  "Nov 28: Upgrade and Ideal versions were built on the old Nov 19 list and need rebuilding on this Main (several of their adds — Hammer of Nazahn, Boros Charm, Brass Squire — are now already in Main)."
  ],
  "order": 20,
  "owner": "Oldest",
- "source": "His list as scanned Nov 19, 2026 (Mythic Tools), scan errors fixed, 12 cuts",
+ "source": "Rebuilt Nov 28, 2026 from photos of his physical pile (115 cards) — photos are the source of truth",
  "target": 100,
  "themeLabel": "Suit up",
- "updated": "Nov 28, 2026 (version reset: Main / Upgrade / Ideal)",
+ "updated": "Nov 28, 2026 (best B2 Main from photos)",
  "variants": [
   {
-   "id": "upgrade",
-   "label": "Upgrade",
-   "name": "Cloud (Upgrade)",
+   "adds": [],
    "bracket": "Bracket 2",
    "bracketGoal": "0 Game Changers · cheap, high-value swaps · Equipment count 20",
-   "source": "Nov 28 2026 version reset (replaces 'Under $150')",
-   "updated": "Nov 28, 2026",
+   "id": "upgrade",
    "in": [
     {
      "name": "Talisman of Conviction",
      "qty": 1,
-     "type": "Artifact",
-     "role": "ramp"
+     "role": "ramp",
+     "type": "Artifact"
     },
     {
      "name": "Winds of Abandon",
      "qty": 1,
-     "type": "Sorcery",
-     "role": "wipe"
+     "role": "wipe",
+     "type": "Sorcery"
     },
     {
      "name": "Hammer of Nazahn",
@@ -644,8 +638,8 @@
     {
      "name": "Mother of Runes",
      "qty": 1,
-     "type": "Creature",
-     "role": "prot"
+     "role": "prot",
+     "type": "Creature"
     },
     {
      "name": "Fireshrieker",
@@ -671,32 +665,32 @@
     {
      "name": "Kor Outfitter",
      "qty": 1,
-     "type": "Creature",
-     "role": "eng"
+     "role": "eng",
+     "type": "Creature"
     },
     {
      "name": "Path to Exile",
      "qty": 1,
-     "type": "Instant",
-     "role": "rem"
+     "role": "rem",
+     "type": "Instant"
     },
     {
      "name": "Boros Charm",
      "qty": 1,
-     "type": "Instant",
-     "role": "win"
+     "role": "win",
+     "type": "Instant"
     },
     {
      "name": "Open the Armory",
      "qty": 1,
-     "type": "Sorcery",
-     "role": "tutor"
+     "role": "tutor",
+     "type": "Sorcery"
     },
     {
      "name": "Cragcrown Pathway",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     },
     {
      "name": "Quietus Spike",
@@ -708,21 +702,29 @@
     {
      "name": "Heroic Intervention",
      "qty": 1,
-     "type": "Instant",
-     "role": "prot"
+     "role": "prot",
+     "type": "Instant"
     },
     {
      "name": "Brass Squire",
      "qty": 1,
-     "type": "Creature",
-     "role": "eng"
+     "role": "eng",
+     "type": "Creature"
     },
     {
      "name": "Karplusan Forest",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     }
+   ],
+   "label": "Upgrade",
+   "name": "Cloud (Upgrade)",
+   "notes": [
+    "Upgrade (about $34; Hammer of Nazahn and Talisman of Conviction owned): Hammer of Nazahn for Dispatch, Talisman of Conviction for Conformer Shuriken, Path to Exile for Lifestream's Blessing, Kor Outfitter for Inspiring Statuary, Fireshrieker for Heidegger, Brass Squire for Vanquish the Horde, Quietus Spike for Trailblazer's Boots, Swiftfoot Boots for Hero's Heirloom, Blackblade Reforged for Hero's Blade, Open the Armory for SOLDIER Military Program, Cragcrown Pathway for Sacred Peaks, Karplusan Forest for Wooded Ridgeline, Mother of Runes ($4.63) for Explorer's Scope, Boros Charm ($4.59) for Professor Hojo, Winds of Abandon ($4.81) for Decimate, Heroic Intervention ($6.45) for Unfinished Business.",
+    "Equipment count stays 20; Tifa stays. The four over-$3 cards are best-value protection against the family table's wipes. About $105 total with his $73 list, so it fits the $150 league cap.",
+    "Not simulated (no Cloud sim): judgment picks.",
+    "GAME CHANGER SWAPS (same 3 on every version; up to his high Bracket 3): Enlightened Tutor, Smothering Tithe, Gamble (Gamble is shared with his Hulk deck; if there's one copy, use Jeska's Will). Cuts here: Talisman of Conviction, Open the Armory, Brass Squire."
    ],
    "out": [
     {
@@ -790,46 +792,38 @@
      "qty": 1
     }
    ],
-   "adds": [],
-   "notes": [
-    "Upgrade (about $34; Hammer of Nazahn and Talisman of Conviction owned): Hammer of Nazahn for Dispatch, Talisman of Conviction for Conformer Shuriken, Path to Exile for Lifestream's Blessing, Kor Outfitter for Inspiring Statuary, Fireshrieker for Heidegger, Brass Squire for Vanquish the Horde, Quietus Spike for Trailblazer's Boots, Swiftfoot Boots for Hero's Heirloom, Blackblade Reforged for Hero's Blade, Open the Armory for SOLDIER Military Program, Cragcrown Pathway for Sacred Peaks, Karplusan Forest for Wooded Ridgeline, Mother of Runes ($4.63) for Explorer's Scope, Boros Charm ($4.59) for Professor Hojo, Winds of Abandon ($4.81) for Decimate, Heroic Intervention ($6.45) for Unfinished Business.",
-    "Equipment count stays 20; Tifa stays. The four over-$3 cards are best-value protection against the family table's wipes. About $105 total with his $73 list, so it fits the $150 league cap.",
-    "Not simulated (no Cloud sim): judgment picks.",
-    "GAME CHANGER SWAPS (same 3 on every version; up to his high Bracket 3): Enlightened Tutor, Smothering Tithe, Gamble (Gamble is shared with his Hulk deck; if there's one copy, use Jeska's Will). Cuts here: Talisman of Conviction, Open the Armory, Brass Squire."
-   ]
+   "source": "Nov 28 2026 version reset (replaces 'Under $150')",
+   "updated": "Nov 28, 2026"
   },
   {
-   "id": "ideal",
-   "label": "Ideal",
-   "name": "Cloud (Ideal)",
+   "adds": [],
    "bracket": "Bracket 2",
    "bracketGoal": "Maxed Bracket 2 (0 Game Changers) · Equipment count 20",
-   "source": "Nov 28 2026 version reset (replaces 'B3'; its Game Changers are now the swap note)",
-   "updated": "Nov 28, 2026",
+   "id": "ideal",
    "in": [
     {
      "name": "Jetmir's Garden",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     },
     {
      "name": "Cloud, Midgar Mercenary",
      "qty": 1,
-     "type": "Creature",
-     "role": "tutor"
+     "role": "tutor",
+     "type": "Creature"
     },
     {
      "name": "Talisman of Conviction",
      "qty": 1,
-     "type": "Artifact",
-     "role": "ramp"
+     "role": "ramp",
+     "type": "Artifact"
     },
     {
      "name": "Winds of Abandon",
      "qty": 1,
-     "type": "Sorcery",
-     "role": "wipe"
+     "role": "wipe",
+     "type": "Sorcery"
     },
     {
      "name": "Hammer of Nazahn",
@@ -841,8 +835,8 @@
     {
      "name": "Mother of Runes",
      "qty": 1,
-     "type": "Creature",
-     "role": "prot"
+     "role": "prot",
+     "type": "Creature"
     },
     {
      "name": "Shadowspear",
@@ -868,44 +862,44 @@
     {
      "name": "Stoneforge Mystic",
      "qty": 1,
-     "type": "Creature",
-     "role": "tutor"
+     "role": "tutor",
+     "type": "Creature"
     },
     {
      "name": "Path to Exile",
      "qty": 1,
-     "type": "Instant",
-     "role": "rem"
+     "role": "rem",
+     "type": "Instant"
     },
     {
      "name": "Needleverge Pathway",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     },
     {
      "name": "Boros Charm",
      "qty": 1,
-     "type": "Instant",
-     "role": "win"
+     "role": "win",
+     "type": "Instant"
     },
     {
      "name": "Branchloft Pathway",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     },
     {
      "name": "Steelshaper's Gift",
      "qty": 1,
-     "type": "Sorcery",
-     "role": "tutor"
+     "role": "tutor",
+     "type": "Sorcery"
     },
     {
      "name": "Cragcrown Pathway",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     },
     {
      "name": "Embercleave",
@@ -917,27 +911,34 @@
     {
      "name": "Akroma's Will",
      "qty": 1,
-     "type": "Instant",
-     "role": "win"
+     "role": "win",
+     "type": "Instant"
     },
     {
      "name": "Heroic Intervention",
      "qty": 1,
-     "type": "Instant",
-     "role": "prot"
+     "role": "prot",
+     "type": "Instant"
     },
     {
      "name": "Sigarda's Aid",
      "qty": 1,
-     "type": "Enchantment",
-     "role": "eng"
+     "role": "eng",
+     "type": "Enchantment"
     },
     {
      "name": "Karplusan Forest",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     }
+   ],
+   "label": "Ideal",
+   "name": "Cloud (Ideal)",
+   "notes": [
+    "Ideal: the Upgrade plus Buster Sword ($41.09) for Blackblade Reforged, Stoneforge Mystic ($25.57) for Kor Outfitter, Shadowspear ($20.22) for Fireshrieker, Cloud, Midgar Mercenary ($18.54) for Barret Wallace, Sword of Feast and Famine ($35.17) for Swiftfoot Boots, Sigarda's Aid ($16.05) for Brass Squire, Akroma's Will ($15.66) for Ultimate Magic: Holy, Jetmir's Garden ($15.02) for Ash Barrens, Embercleave ($8.98) for Quietus Spike, Steelshaper's Gift ($8.03) for Open the Armory, Branchloft Pathway for Radiant Grove, Needleverge Pathway for Path of Ancestry.",
+    "Equipment count stays 20. No fetch or shock lands (Bracket 2 rule); with the Game Changer swaps this is his fast, brutal high Bracket 3 deck. The Nov 26 B3 speed pass ideas still apply there if wanted: Talisman of Impulse and Fellwar Stone (owned), Llanowar Elves, Avacyn's Pilgrim, Temple Garden (owned), Bonesplitter, Tyvar's Stand.",
+    "GAME CHANGER SWAPS (same 3 on every version; up to his high Bracket 3): Enlightened Tutor, Smothering Tithe, Gamble (Gamble is shared with his Hulk deck; if there's one copy, use Jeska's Will). Cuts here: Talisman of Conviction, Steelshaper's Gift, Boros Charm."
    ],
    "out": [
     {
@@ -1025,12 +1026,8 @@
      "qty": 1
     }
    ],
-   "adds": [],
-   "notes": [
-    "Ideal: the Upgrade plus Buster Sword ($41.09) for Blackblade Reforged, Stoneforge Mystic ($25.57) for Kor Outfitter, Shadowspear ($20.22) for Fireshrieker, Cloud, Midgar Mercenary ($18.54) for Barret Wallace, Sword of Feast and Famine ($35.17) for Swiftfoot Boots, Sigarda's Aid ($16.05) for Brass Squire, Akroma's Will ($15.66) for Ultimate Magic: Holy, Jetmir's Garden ($15.02) for Ash Barrens, Embercleave ($8.98) for Quietus Spike, Steelshaper's Gift ($8.03) for Open the Armory, Branchloft Pathway for Radiant Grove, Needleverge Pathway for Path of Ancestry.",
-    "Equipment count stays 20. No fetch or shock lands (Bracket 2 rule); with the Game Changer swaps this is his fast, brutal high Bracket 3 deck. The Nov 26 B3 speed pass ideas still apply there if wanted: Talisman of Impulse and Fellwar Stone (owned), Llanowar Elves, Avacyn's Pilgrim, Temple Garden (owned), Bonesplitter, Tyvar's Stand.",
-    "GAME CHANGER SWAPS (same 3 on every version; up to his high Bracket 3): Enlightened Tutor, Smothering Tithe, Gamble (Gamble is shared with his Hulk deck; if there's one copy, use Jeska's Will). Cuts here: Talisman of Conviction, Steelshaper's Gift, Boros Charm."
-   ]
+   "source": "Nov 28 2026 version reset (replaces 'B3'; its Game Changers are now the swap note)",
+   "updated": "Nov 28, 2026"
   }
  ]
 }

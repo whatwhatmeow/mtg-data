@@ -412,44 +412,48 @@
  "updated": "Nov 28, 2026 (version reset: Main / Upgrade / Ideal)",
  "variants": [
   {
-   "id": "upgrade",
-   "label": "Upgrade",
-   "name": "Lawyer Deck (Upgrade)",
+   "adds": [],
    "bracket": "High Bracket 3",
    "bracketGoal": "3 Game Changers (Grand Arbiter, Narset, Cyclonic Rift)",
-   "source": "Nov 28 2026 version reset",
-   "updated": "Nov 28, 2026",
+   "id": "upgrade",
    "in": [
     {
      "name": "Counterspell",
      "qty": 1,
-     "type": "Instant",
-     "role": "rem"
+     "role": "rem",
+     "type": "Instant"
     },
     {
      "name": "Winds of Abandon",
      "qty": 1,
-     "type": "Sorcery",
-     "role": "wipe"
+     "role": "wipe",
+     "type": "Sorcery"
     },
     {
      "name": "Teferi's Ageless Insight",
      "qty": 1,
-     "type": "Enchantment",
-     "role": "draw"
+     "role": "draw",
+     "type": "Enchantment"
     },
     {
      "name": "Tocasia's Welcome",
      "qty": 1,
-     "type": "Enchantment",
-     "role": "draw"
+     "role": "draw",
+     "type": "Enchantment"
     },
     {
      "name": "Beast Within",
      "qty": 1,
-     "type": "Instant",
-     "role": "rem"
+     "role": "rem",
+     "type": "Instant"
     }
+   ],
+   "label": "Upgrade",
+   "name": "Lawyer Deck (Upgrade)",
+   "notes": [
+    "Upgrade (about $12): Counterspell ($1.34) for Negate; Winds of Abandon ($4.81, house pick: one-sided exile wipe) for Dovin's Dismissal; Teferi's Ageless Insight ($3.86; Kynaios and Tiro's end-step draw is a second draw, so it doubles every turn) for Fall of the Gavel; Tocasia's Welcome ($1.67, draws off her cheap creatures) for Ivory Tower; Beast Within ($0.42, her answer to a land like Maze's End) for Dovin, Architect of Law. Card draw was the main gap.",
+    "Picked by judgment: the Lawyer sim only models win cards and mana, so it can't rate control cards. Marvel lawyer package and birds untouched.",
+    "GAME CHANGER SWAPS (same 3 on every version; to go down to Bracket 2): Grand Arbiter Augustin IV -> Lavinia, Azorius Renegade ($0.30), Cyclonic Rift -> Aetherize ($0.33), Narset, Parter of Veils -> Teferi, Time Raveler ($4.99)."
    ],
    "out": [
     {
@@ -473,124 +477,124 @@
      "qty": 1
     }
    ],
-   "adds": [],
-   "notes": [
-    "Upgrade (about $12): Counterspell ($1.34) for Negate; Winds of Abandon ($4.81, house pick: one-sided exile wipe) for Dovin's Dismissal; Teferi's Ageless Insight ($3.86; Kynaios and Tiro's end-step draw is a second draw, so it doubles every turn) for Fall of the Gavel; Tocasia's Welcome ($1.67, draws off her cheap creatures) for Ivory Tower; Beast Within ($0.42, her answer to a land like Maze's End) for Dovin, Architect of Law. Card draw was the main gap.",
-    "Picked by judgment: the Lawyer sim only models win cards and mana, so it can't rate control cards. Marvel lawyer package and birds untouched.",
-    "GAME CHANGER SWAPS (same 3 on every version; to go down to Bracket 2): Grand Arbiter Augustin IV -> Lavinia, Azorius Renegade ($0.30), Cyclonic Rift -> Aetherize ($0.33), Narset, Parter of Veils -> Teferi, Time Raveler ($4.99)."
-   ]
+   "source": "Nov 28 2026 version reset",
+   "updated": "Nov 28, 2026"
   },
   {
-   "id": "ideal",
-   "label": "Ideal",
-   "name": "Lawyer Deck (Ideal)",
+   "adds": [],
    "bracket": "High Bracket 3",
    "bracketGoal": "Exactly 3 Game Changers (Rhystic Study, Cyclonic Rift, Grand Arbiter Augustin IV)",
-   "source": "Nov 28 2026 version reset",
-   "updated": "Nov 28, 2026",
+   "id": "ideal",
    "in": [
     {
      "name": "Counterspell",
      "qty": 1,
-     "type": "Instant",
-     "role": "rem"
+     "role": "rem",
+     "type": "Instant"
     },
     {
      "name": "Winds of Abandon",
      "qty": 1,
-     "type": "Sorcery",
-     "role": "wipe"
+     "role": "wipe",
+     "type": "Sorcery"
     },
     {
      "name": "Teferi's Ageless Insight",
      "qty": 1,
-     "type": "Enchantment",
-     "role": "draw"
+     "role": "draw",
+     "type": "Enchantment"
     },
     {
      "name": "Tocasia's Welcome",
      "qty": 1,
-     "type": "Enchantment",
-     "role": "draw"
+     "role": "draw",
+     "type": "Enchantment"
     },
     {
      "name": "Beast Within",
      "qty": 1,
-     "type": "Instant",
-     "role": "rem"
+     "role": "rem",
+     "type": "Instant"
     },
     {
      "name": "Rhystic Study",
      "qty": 1,
-     "type": "Enchantment",
-     "role": "draw"
+     "role": "draw",
+     "type": "Enchantment"
     },
     {
      "name": "Esper Sentinel",
      "qty": 1,
-     "type": "Creature",
-     "role": "draw"
+     "role": "draw",
+     "type": "Creature"
     },
     {
      "name": "Sylvan Library",
      "qty": 1,
-     "type": "Enchantment",
-     "role": "draw"
+     "role": "draw",
+     "type": "Enchantment"
     },
     {
      "name": "Swan Song",
      "qty": 1,
-     "type": "Instant",
-     "role": "rem"
+     "role": "rem",
+     "type": "Instant"
     },
     {
      "name": "Mystic Remora",
      "qty": 1,
-     "type": "Enchantment",
-     "role": "draw"
+     "role": "draw",
+     "type": "Enchantment"
     },
     {
      "name": "Raugrin Triome",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     },
     {
      "name": "Flooded Strand",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     },
     {
      "name": "Spara's Headquarters",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     },
     {
      "name": "Windswept Heath",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     },
     {
      "name": "Hallowed Fountain",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     },
     {
      "name": "Breeding Pool",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     },
     {
      "name": "Temple Garden",
      "qty": 1,
-     "type": "Land",
-     "role": "land"
+     "role": "land",
+     "type": "Land"
     }
+   ],
+   "label": "Ideal",
+   "name": "Lawyer Deck (Ideal)",
+   "notes": [
+    "Ideal: the Upgrade plus Rhystic Study (Game Changer, $62.52) for Narset, Esper Sentinel ($52.98) for Disorder in the Court, Sylvan Library ($25.30) for Lassoed by the Law, Swan Song ($11.79) for Overrule, Mystic Remora ($10.27) for Dovin's Acuity. Lands: Raugrin Triome and Flooded Strand for 2 Islands, Spara's Headquarters for a Plains, Windswept Heath for a Forest, Hallowed Fountain for Prairie Stream, Breeding Pool for Vineglimmer Snarl, Temple Garden for Canopy Vista. Paying life isn't damage, so shocks and fetches don't remove Azor's Elocutors counters.",
+    "Trade-off: Narset is what shuts down Doom's Big Wheels (Oct sim: one of the deck's best cards vs Doom). Keeping Narset instead of Rhystic Study is a fair family-table choice.",
+    "GAME CHANGER SWAPS (same 3 on every version; to go down to Bracket 2): Grand Arbiter Augustin IV -> Lavinia, Azorius Renegade ($0.30), Cyclonic Rift -> Aetherize ($0.33), Rhystic Study -> Teferi, Time Raveler ($4.99)."
    ],
    "out": [
     {
@@ -658,12 +662,8 @@
      "qty": 1
     }
    ],
-   "adds": [],
-   "notes": [
-    "Ideal: the Upgrade plus Rhystic Study (Game Changer, $62.52) for Narset, Esper Sentinel ($52.98) for Disorder in the Court, Sylvan Library ($25.30) for Lassoed by the Law, Swan Song ($11.79) for Overrule, Mystic Remora ($10.27) for Dovin's Acuity. Lands: Raugrin Triome and Flooded Strand for 2 Islands, Spara's Headquarters for a Plains, Windswept Heath for a Forest, Hallowed Fountain for Prairie Stream, Breeding Pool for Vineglimmer Snarl, Temple Garden for Canopy Vista. Paying life isn't damage, so shocks and fetches don't remove Azor's Elocutors counters.",
-    "Trade-off: Narset is what shuts down Doom's Big Wheels (Oct sim: one of the deck's best cards vs Doom). Keeping Narset instead of Rhystic Study is a fair family-table choice.",
-    "GAME CHANGER SWAPS (same 3 on every version; to go down to Bracket 2): Grand Arbiter Augustin IV -> Lavinia, Azorius Renegade ($0.30), Cyclonic Rift -> Aetherize ($0.33), Rhystic Study -> Teferi, Time Raveler ($4.99)."
-   ]
+   "source": "Nov 28 2026 version reset",
+   "updated": "Nov 28, 2026"
   }
  ]
 }
