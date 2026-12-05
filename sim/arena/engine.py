@@ -40,6 +40,7 @@ this turn (Incredible Hulk's enrage). Game.instant_answer(perm): opponents use h
 Game.discard(p, cards) is the one way cards get discarded; Game.join_attack(token, target) adds an
 attacker during attack triggers (Living Laser copies). Each attacker's target is in perm.tags["atk_target"].
 Game.extra_turns: list of players who take another turn after this one.
+perm.tags["stun"] = True on a tapped permanent: it skips its next untap.
 """
 import random
 from dataclasses import dataclass, field
@@ -1201,7 +1202,7 @@ class Game:
         if p.flags.get("phased"):
             p.flags.pop("phased")
         for y in p.bf:
-            y.tapped = False
+            y.tapped = bool(y.tags.pop("stun", False)) and y.tapped  # a stun counter replaces one untap
             y.sick = False
             y.tags.pop("used", None)
             y.tags.pop("fresh", None)
