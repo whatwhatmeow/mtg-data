@@ -255,6 +255,7 @@ def heroic_respond(g, o, event, info, c):
     for y in o.bf:
         y.indestructible_eot = True
     g.log(f"{o} responds with {c.name}")
+    g.spellcast(o, c)
     return True
 
 

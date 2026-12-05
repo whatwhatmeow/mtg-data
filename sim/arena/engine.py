@@ -711,12 +711,34 @@ class Game:
                         o.hand.remove(c)
                         o.gy.append(c)
                         self.log(f"{o} responds with {c.name}")
+                        self.spellcast(o, c)
                         for e in c.effects:
                             if e.kind == "protect":
                                 self.effect(o, e)
                         return
 
     # ---------- casting ----------
+    def spellcast(self, p, c):
+        """'Whenever you cast' triggers for p casting c: normal casts, counterspells and responses."""
+        if "Creature" in c.types:
+            return
+        if p is self.active:
+            p.flags["ncs_round"] = self.round  # 'if you've cast a noncreature spell this turn'
+        for y in list(p.bf):
+            if y not in p.bf:
+                continue
+            for e in y.card.effects:
+                if e.trigger == "spellcast":
+                    if e.kind == "tokens":
+                        self.token(p, "Shark", c.cmc, c.cmc, {"flying"}) if y.name == "Shark Typhoon" else self.effect(p, e, y)
+                    else:
+                        self.effect(p, e, y)
+            f = self.hook(y.name, "spellcast")
+            if f:
+                f(self, p, y, c)
+            if p.lost or self.winner:
+                return
+
     def counter_check(self, p, c):
         """Opponents may counter a spell that matters."""
         if "can't be countered" in c.text:
@@ -739,6 +761,7 @@ class Game:
                             o.hand.remove(k)
                             o.gy.append(k)
                             self.log(f"{o} counters {c.name} with {k.name}")
+                            self.spellcast(o, k)
                             return True
         return False
 
@@ -754,18 +777,7 @@ class Game:
             p.tax[c.name] += 0
         p.spells_this_turn += 1
         self.log(f"{p} casts {c.name}" + (f" X={x}" if x else ""))
-        # cast triggers
-        if "Creature" not in c.types:
-            for y in list(p.bf):
-                for e in y.card.effects:
-                    if e.trigger == "spellcast":
-                        if e.kind == "tokens":
-                            self.token(p, "Shark", c.cmc, c.cmc, {"flying"}) if y.name == "Shark Typhoon" else self.effect(p, e, y)
-                        else:
-                            self.effect(p, e, y)
-                f = self.hook(y.name, "spellcast")
-                if f:
-                    f(self, p, y, c)
+        self.spellcast(p, c)
         if self.counter_check(p, c):
             if from_zone == "cmd":
                 p.cmd_zone.append(c)
@@ -1006,7 +1018,8 @@ class Game:
                 continue
             if y in keep:
                 continue
-            targets = [o for o in opps if not (y.goaded_by is not None and o is y.goaded_by and len(opps) > 1)]
+            targets = [o for o in opps if not (y.goaded_by is not None and o is y.goaded_by and len(opps) > 1)
+                       and not ("flying" in y.kw and o.flags.get("no_fly_block"))]
             if not targets:
                 continue
             best, bs = None, -1e9
@@ -1159,6 +1172,8 @@ class Game:
         if "flying" in y.kw and not ({"flying", "reach"} & b.kw):
             return False
         if y.tags.get("unblockable") or "unblockable" in y.kw or y.ctrl.flags.get("pro_creatures"):
+            return False
+        if "flying" in b.kw and y.ctrl.flags.get("no_fly_block"):  # Storm, Windrider
             return False
         if "Wall" in b.card.subtypes and False:
             return True
