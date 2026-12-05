@@ -196,6 +196,7 @@ class Game:
         self.monarch = None
         self.delayed = []  # (when, player, fn) when in ('end',) for the current turn
         self.winner = None
+        self.cast_mode = None
         for p in self.players:
             for _ in range(7):
                 self.draw(p)
@@ -355,6 +356,7 @@ class Game:
         for _ in range(n):
             c = _token_card(name, pw, tg, kw, types)
             x = self.enter(p, c, token=True, tapped=tapped)
+            x.tags["fresh"] = True
             made.append(x)
         for y in list(p.bf):
             f = self.hook(y.name, "token")
@@ -379,11 +381,12 @@ class Game:
         o = x.owner
         if x.is_commander and to in ("gy", "exile", "hand", "library"):
             o.cmd_zone.append(x.card)
-            o.tax[x.card.name] += 2
             self.log(f"{x} -> command zone")
         elif to == "gy":
             o.gy.append(x.card)
             if x.creature:
+                for fn in list(p.flags.get("on_dies", {}).values()):
+                    fn(self, p, x)
                 for y in list(p.bf):
                     f = self.hook(y.name, "dies")
                     if f:
@@ -593,10 +596,11 @@ class Game:
                             return True
         return False
 
-    def cast(self, p, c, x=0, free=False, from_zone="hand"):
+    def cast(self, p, c, x=0, free=False, from_zone="hand", cost=None, mode=None):
         if not free:
-            if not p.pay(p.total_cost(c), x):
+            if not p.pay(cost or p.total_cost(c), x):
                 return False
+        self.cast_mode = mode
         if from_zone == "hand":
             p.hand.remove(c)
         elif from_zone == "cmd":
@@ -624,6 +628,7 @@ class Game:
                 p.gy.append(c)
             return True
         self.resolve(p, c, x)
+        self.cast_mode = None
         return True
 
     def resolve(self, p, c, x=0):
@@ -712,9 +717,18 @@ class Game:
                     continue
                 x = p.max_x(c.cost) if c.cost["X"] else 0
                 if c.cost["X"] and x < 1:
+                    alt = self.hook(c.name, "alt")
+                    a = alt and alt(self, p, c)
+                    if a:
+                        opts.append((a[2], c, a[3], ("hand", a[0], a[1])))
                     continue
                 if p.can_pay(p.total_cost(c), x):
                     opts.append((self.want(p, c), c, x, "hand"))
+                else:
+                    alt = self.hook(c.name, "alt")
+                    a = alt and alt(self, p, c)  # -> (cost, mode, priority, x)
+                    if a:
+                        opts.append((a[2], c, a[3], ("hand", a[0], a[1])))
             for c in p.cmd_zone:
                 if p.can_pay(p.total_cost(c)):
                     f = self.hook(c.name, "want")
@@ -725,7 +739,11 @@ class Game:
                 break
             opts.sort(key=lambda o: o[0], reverse=True)
             v, c, x, z = opts[0]
-            if not self.cast(p, c, x, from_zone=z):
+            if isinstance(z, tuple):
+                ok = self.cast(p, c, x, from_zone=z[0], cost=z[1], mode=z[2])
+            else:
+                ok = self.cast(p, c, x, from_zone=z)
+            if not ok:
                 break
         # planeswalkers and activated abilities
         for y in list(p.bf):
@@ -1005,6 +1023,13 @@ class Game:
             f = self.hook(y.name, "upkeep")
             if f:
                 f(self, p, y)
+        for q in self.alive():
+            for y in list(q.bf):
+                f = self.hook(y.name, "each_upkeep")
+                if f and y in q.bf:
+                    f(self, q, y)
+        for fn in list(p.flags.get("turn_hooks", {}).values()):
+            fn(self, p)
         self.check()
         if p.lost or self.winner:
             return

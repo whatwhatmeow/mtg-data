@@ -15,8 +15,26 @@
     "run.py": "CLI and multiprocessing"
   },
   "models": "Parsed generically: lands (colors, enters tapped), rocks/dorks/signets/treasure, land ramp, draw, tokens, targeted removal (destroy/exile/damage/bounce/tuck), wipes (incl. X>=5 Martial Coup style), counterspells, drain, lifegain, tutors, reanimation, anthems, team pumps, protection instants, monarch, generic planeswalker +/- abilities.",
-  "modules_done": ["jace (Jace, Multiverse Architect polymorph deck)"],
-  "modules_todo": ["gandalf", "crystal/fantastic-four", "avatar-aang", "nick-fury", "teval", "scarab-god", "bruce-banner-hulk (Caltrops)", "tom-bombadil (sagas)", "doom decks", "lawyer (Approach/Insurrection, pillow fort)", "+ whatever a first full run shows is misplayed"],
+  "modules_done": [
+    "jace.py: Jace, Multiverse Architect (+1 draw 2/bottom 1, -3 polymorph on the cheapest body, opponents' {2} attack tax), Mass Polymorph, Synthetic Destiny (also cast in response to an opponent's wipe), Proteus Staff, Nissa landfall reveal, Dack Fayden (goaded gifts), Plan for All Outcomes / Fatehold Charm empower + Jace token, Archon of Cruelty, Archfiend of Despair, Avacyn, Overlord impending, Serra's Emissary (protection from creatures), Venser, Jhoira, Ur-Sphinx, Omnath, Ob Nixilis, Niv-Mizzet, Ginger, Memnarch, Akroma morph, Dreadhorde Invasion, Windcrag Siege, Skrelv's Hive, Staff of the Storyteller, Currency Converter, Shark Typhoon cycling, Lingering Souls flashback, Brainstorm/Brainsurge/Fact or Fiction/Occult Epiphany; upgrade cards Divergent Transformations, Oath of Teferi, Agent of Treachery, Chaos Warp, Inferno Titan, Sun Titan, Sphinx of the Second Sun, Tempt with Vengeance. Not modelled: Teferi's Reproach (never cast), Oath's blink."
+  ],
+  "modules_todo": [
+    "gandalf",
+    "crystal/fantastic-four",
+    "avatar-aang",
+    "nick-fury",
+    "teval",
+    "scarab-god",
+    "bruce-banner-hulk (Caltrops)",
+    "tom-bombadil (sagas)",
+    "doom decks",
+    "lawyer (Approach/Insurrection, pillow fort)",
+    "+ whatever a first full run shows is misplayed"
+  ],
   "limits": "Solitaire-grade AI: no politics beyond ganging up on the leader, no full stack (counters and listed responses only), opponents' hands are not tracked. Text the parser doesn't read does nothing, so engine decks without a module are under-rated and vanilla-stat precons over-rated. About 1 in 6 pods hits the 20-round cap (reported as timeouts).",
-  "history": "Rebuilt Dec 5 2026; the Dec 4 arena (results in the Vault Arena dashboard) was never pushed and was lost with its session."
+  "history": "Rebuilt Dec 5 2026; the Dec 4 arena (results in the Vault Arena dashboard) was never pushed and was lost with its session.",
+  "results_2026-12-05": {
+    "jace-multiverse-reforged": "4-player pods vs random vault decks, 3000 each: main 65.8% (avg win round 12.4); Top 14 swaps 75.9% (12.8). Inflated: the rest of the field has no modules yet; trust the +10 difference more than the level."
+  },
+  "parser": "'enters or attacks' triggers now fire on attack too"
 }

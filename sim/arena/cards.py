@@ -248,6 +248,8 @@ def card(name, ident="WUBRG"):
             continue
         trig = _trigger(line, types)
         effs = _effects(line, trig, ident)
+        if trig == "etb" and re.match(r"^whenever[^,]*enters or attacks", line.lower()):
+            effs += _effects(line, "attack", ident)
         if trig == "pw":
             m = re.match(r"^([+−-])(\d+|X):", line)
             d = (1 if m.group(1) == "+" else -1) * (int(m.group(2)) if m.group(2).isdigit() else 0) if m else 0
