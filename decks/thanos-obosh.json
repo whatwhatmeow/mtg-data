@@ -261,15 +261,9 @@
    "why": "Takes Opposition Agent's slot in the B2 version (Nov 24)."
   }
  ],
- "bracket": "Bracket 3",
- "bracketGoal": "3 Game Changers: Opposition Agent, Mystical Tutor, Aura Shards · all-odd deck, Obosh companion · Today version has 1 (Opposition Agent)",
+ "bracket": "Bracket 2",
+ "bracketGoal": "Main: 0 Game Changers (Opposition Agent out) · Ideal: 3 Game Changers (Opposition Agent, Mystical Tutor, Aura Shards) · all-odd deck, Obosh companion",
  "cards": [
-  {
-   "name": "Absorbing Man and Titania",
-   "qty": 1,
-   "role": "win",
-   "type": "Creature"
-  },
   {
    "name": "Adarkar Wastes",
    "qty": 1,
@@ -286,12 +280,6 @@
    "name": "Archnemesis",
    "qty": 1,
    "role": "draw",
-   "type": "Enchantment"
-  },
-  {
-   "name": "Aura Shards",
-   "qty": 1,
-   "role": "rem",
    "type": "Enchantment"
   },
   {
@@ -319,9 +307,15 @@
    "type": "Instant"
   },
   {
-   "name": "Birds of Paradise",
+   "name": "Behold the Sinister Six!",
    "qty": 1,
-   "role": "ramp",
+   "role": "recur",
+   "type": "Sorcery"
+  },
+  {
+   "name": "Black Cat, Cunning Thief",
+   "qty": 1,
+   "role": "eng",
    "type": "Creature"
   },
   {
@@ -329,12 +323,6 @@
    "qty": 1,
    "role": "wipe",
    "type": "Sorcery"
-  },
-  {
-   "name": "Braids, Arisen Nightmare",
-   "qty": 1,
-   "role": "draw",
-   "type": "Creature"
   },
   {
    "name": "Brushland",
@@ -379,12 +367,6 @@
    "type": "Land"
   },
   {
-   "name": "Coalition Relic",
-   "qty": 1,
-   "role": "ramp",
-   "type": "Artifact"
-  },
-  {
    "name": "Command Tower",
    "qty": 1,
    "role": "land",
@@ -409,9 +391,9 @@
    "type": "Sorcery"
   },
   {
-   "name": "Delighted Halfling",
+   "name": "Doc Ock, Sinister Scientist",
    "qty": 1,
-   "role": "ramp",
+   "role": "eng",
    "type": "Creature"
   },
   {
@@ -457,22 +439,16 @@
    "type": "Land"
   },
   {
-   "name": "Flawless Maneuver",
-   "qty": 1,
-   "role": "prot",
-   "type": "Instant"
-  },
-  {
    "name": "Forest",
    "qty": 1,
    "role": "land",
    "type": "Land"
   },
   {
-   "name": "Glissa Sunslayer",
+   "name": "Frantic Search",
    "qty": 1,
-   "role": "rem",
-   "type": "Creature"
+   "role": "draw",
+   "type": "Instant"
   },
   {
    "name": "Grand Coliseum",
@@ -487,10 +463,16 @@
    "type": "Creature"
   },
   {
-   "name": "Grim Tutor",
+   "name": "Guy in the Chair",
    "qty": 1,
-   "role": "tutor",
-   "type": "Sorcery"
+   "role": "ramp",
+   "type": "Creature"
+  },
+  {
+   "name": "Helmut Zemo, Mastermind",
+   "qty": 1,
+   "role": "eng",
+   "type": "Creature"
   },
   {
    "name": "Ignoble Hierarch",
@@ -505,12 +487,6 @@
    "type": "Creature"
   },
   {
-   "name": "Iron Monger, Sadistic Tycoon",
-   "qty": 1,
-   "role": "eng",
-   "type": "Creature"
-  },
-  {
    "name": "Island",
    "qty": 1,
    "role": "land",
@@ -521,12 +497,6 @@
    "qty": 1,
    "role": "land",
    "type": "Land"
-  },
-  {
-   "name": "Jeska, Thrice Reborn",
-   "qty": 1,
-   "role": "win",
-   "type": "Planeswalker"
   },
   {
    "name": "Kang Prime",
@@ -580,7 +550,6 @@
    "name": "Maximum Carnage",
    "qty": 1,
    "role": "win",
-   "sub": "Saga",
    "type": "Enchantment"
   },
   {
@@ -596,12 +565,6 @@
    "type": "Creature"
   },
   {
-   "name": "Morphic Pool",
-   "qty": 1,
-   "role": "land",
-   "type": "Land"
-  },
-  {
    "name": "Mountain",
    "qty": 1,
    "role": "land",
@@ -614,22 +577,10 @@
    "type": "Enchantment"
   },
   {
-   "name": "Mystical Tutor",
+   "name": "Mystical Dispute",
    "qty": 1,
-   "role": "tutor",
+   "role": "prot",
    "type": "Instant"
-  },
-  {
-   "name": "Opposition Agent",
-   "qty": 1,
-   "role": "rem",
-   "type": "Creature"
-  },
-  {
-   "name": "Overgrown Tomb",
-   "qty": 1,
-   "role": "land",
-   "type": "Land"
   },
   {
    "name": "Patchwork Banner",
@@ -638,16 +589,22 @@
    "type": "Artifact"
   },
   {
+   "name": "Path of Ancestry",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
    "name": "Path to Exile",
    "qty": 1,
    "role": "rem",
    "type": "Instant"
   },
   {
-   "name": "Phyrexian Arena",
+   "name": "Perplex",
    "qty": 1,
-   "role": "draw",
-   "type": "Enchantment"
+   "role": "prot",
+   "type": "Instant"
   },
   {
    "name": "Plains",
@@ -656,16 +613,28 @@
    "type": "Land"
   },
   {
-   "name": "Plaza of Heroes",
+   "name": "Pristine Talisman",
    "qty": 1,
-   "role": "land",
-   "type": "Land"
+   "role": "ramp",
+   "type": "Artifact"
+  },
+  {
+   "name": "Progenitor's Icon",
+   "qty": 1,
+   "role": "ramp",
+   "type": "Artifact"
   },
   {
    "name": "Prowler, Clawed Thief",
    "qty": 1,
    "role": "eng",
    "type": "Creature"
+  },
+  {
+   "name": "Read the Bones",
+   "qty": 1,
+   "role": "draw",
+   "type": "Sorcery"
   },
   {
    "name": "Reanimate",
@@ -678,6 +647,12 @@
    "qty": 1,
    "role": "land",
    "type": "Land"
+  },
+  {
+   "name": "Sandman, Shifting Scoundrel",
+   "qty": 1,
+   "role": "eng",
+   "type": "Creature"
   },
   {
    "name": "Secluded Courtyard",
@@ -722,13 +697,19 @@
    "type": "Land"
   },
   {
-   "name": "Stilt-Man, Towering Terror",
+   "name": "Stock Up",
    "qty": 1,
-   "role": "eng",
-   "type": "Creature"
+   "role": "draw",
+   "type": "Sorcery"
   },
   {
    "name": "Sulfurous Springs",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
+   "name": "Sunken Hollow",
    "qty": 1,
    "role": "land",
    "type": "Land"
@@ -747,6 +728,12 @@
   },
   {
    "name": "Swords to Plowshares",
+   "qty": 1,
+   "role": "rem",
+   "type": "Instant"
+  },
+  {
+   "name": "The Spot's Portal",
    "qty": 1,
    "role": "rem",
    "type": "Instant"
@@ -830,6 +817,12 @@
    "type": "Planeswalker"
   },
   {
+   "name": "Vernal Fen",
+   "qty": 1,
+   "role": "land",
+   "type": "Land"
+  },
+  {
    "name": "Villainous Hideout",
    "qty": 1,
    "role": "land",
@@ -840,6 +833,12 @@
    "qty": 1,
    "role": "draw",
    "type": "Instant"
+  },
+  {
+   "name": "Whispersilk Cloak",
+   "qty": 1,
+   "role": "prot",
+   "type": "Artifact"
   },
   {
    "name": "Yavimaya Coast",
@@ -861,68 +860,94 @@
  "format": "Commander",
  "name": "Thanos & Obosh",
  "notes": [
-  "Companion: Obosh, the Preypiercer (outside the 100). Every nonland card must have an odd mana value or Obosh is illegal. No even-cost cards, ever (Coalition Victory was ruled out for this; he chose Obosh).",
-  "Plan: cast Thanos ({R}{W}{B}), then power-up for {C}{W}{U}{B}{R}{G} (only {C}{U}{G} the turn he enters). Always choose EVEN: his creatures are all odd, so the wipe is one-sided. Obosh doubles damage from odd sources: Thanos, Jeska, Mayhem Devil, Maximum Carnage (chapter III = 10 to each opponent); Absorbing Man and Titania doubles it again.",
-  "The {C} is true colorless, and it's the bottleneck. Colorless sources: all 10 pain lands, Fetid Heath, Twilight Mire, Sol Ring, Castle Doom, Rogue's Passage, Grand Coliseum, Unclaimed Territory, Plaza of Heroes, Villainous Hideout, Secluded Courtyard (name Villain).",
-  "Plaza of Heroes and Villainous Hideout can pay any symbol of the power-up once Thanos is out.",
+  "Companion: Obosh, the Preypiercer (outside the 100). Every nonland card must have an odd mana value or Obosh is illegal. No even-cost cards, ever.",
+  "Plan: cast Thanos ({R}{W}{B}), then power-up for {C}{W}{U}{B}{R}{G} (only {C}{U}{G} the turn he enters). Always choose EVEN: his creatures are all odd, so the wipe is one-sided. Obosh doubles damage from odd sources: Thanos, Jeska, Mayhem Devil, Maximum Carnage; Absorbing Man and Titania doubles it again.",
   "Repeat wipes: Ephemerate, Conjurer's Closet or Venser's +2 blinks Thanos, so he 'entered this turn' and the power-up costs just {C}{U}{G} again.",
-  "Tokens are mana value 0 (even), so his own tokens die to the wipe too. Skullclamp a token before the wipe for cards. Kindred Dominance naming Villain keeps Thanos and nearly all his creatures.",
-  "Game Changers (3): Opposition Agent, Mystical Tutor, Aura Shards. Mystic Remora: draw off it 2–3 turns, then let it go.",
-  "Changes since Oct 17 rebuild: Champion's Helm → Ephemerate; Forest, Island → Secluded Courtyard, Unknown Shores; Rhystic Study → Mystic Remora; Teferi's Protection → Mystical Tutor; Painful Truths → Narset → Aura Shards.",
-  "Odd-cost upgrade ideas if a villain is a dud: Esper Sentinel, Skullclamp, Vindicate, Generous Gift, Swan Song, Gilded Lotus, Palladium Myr. Avoid Ancient Tomb/Mana Vault (Game Changers) and Mind Stone/Thran Dynamo (even).",
-  "Not all Marvel card mana values were confirmed. Moxfield will flag an illegal Obosh on import if one is even.",
-  "Nov 24, 2026: 'Today' version = what can be sleeved now from his pile plus cards already in the house (see 'Owned — pull' in Adds). Each 'Buy' in Adds is a one-for-one swap from Today; finishing them gives this main list.",
-  "Nov 24, 2026: merged rebuild from his pile + the old vault list (old list kept as the 'Old B3' version). Added from his pile: Maximum Carnage, Kindred Dominance, Skullclamp, Reanimate, Iron Monger, Archnemesis, Typhoid Mary, Swift Demise, Visions of Villainy. Splinter's Technique is mana value 4 and can't be played with Obosh.",
-  "Nov 24, 2026 (later): land base rebuilt from cards in the house — 10 pain lands (each also taps for {C}, which fixes the power-up's colorless bottleneck), shock lands, five multiplayer duals (Luxury Suite, Spectator Seating, Spire Garden, Undergrowth Stadium, Morphic Pool), Isolated Chapel, villain/colorless utility lands, 7 basics for Cultivate/Fabled Passage. Multiversal Passage went to Doom Unrivaled.",
-  "Nov 24, 2026 (later): new upgrades — Absorbing Man and Titania (doubles damage; with Obosh, odd sources deal 4x), Stilt-Man (steals noncreature permanents on Villain combat damage), The Spot, Living Portal (exile on a Villain body). Out: Deflecting Swat (not buying it), Worn Powerstone (pain lands make {C}), Mister Sinister (bench), Superior Foes. Venomized Cat stays (his call).",
-  "Buy list is 17 cards, about $125 (Flawless Maneuver, Overgrown Tomb and Morphic Pool added; Terra keeps her Path, Swords and Flawless). Absorbing Man and Titania is the top want. Optional extras: Cloudshift, The Coming of Galactus, Cosmic Cube.",
-  "Nov 24, 2026 (later): Urborg cut (too expensive); Godless Shrine back in its slot. Fetid Heath replaced the first Godless Shrine slot. Overgrown Tomb and Morphic Pool aren't in the house: buys, with Vernal Fen and Sunken Hollow holding their slots in Today.",
-  "Nov 24, 2026 (later): Twilight Mire in for Godless Shrine — green was the thinnest color (~13 sources) and the turn-1-2 dorks need it.",
-  "Nov 24, 2026 (later): Bedevil in for Chaos Warp. Terminate is mana value 2, so it can't go in with Obosh.",
-  "Nov 24, 2026 (later): Irma and Shredder in for Mole Man and Typhoid Mary (Visions of Villainy stays, his call). Irma copying Obosh (once Obosh is cast from the companion zone) makes a second Obosh: odd sources deal 4x damage, 8x with Absorbing Man and Titania. Shredder attacks every opponent at once and each one he hits loses half their life. Neither is a Villain, so Kindred Dominance naming Villain kills them.",
-  "Nov 24, 2026 (later): added a B2 version (no Game Changers): Opposition Agent → Sandman, Mystical Tutor → Read the Bones, Aura Shards → Withering Torment."
+  "Tokens are mana value 0 (even), so his own tokens die to the wipe too. Kindred Dominance naming Villain keeps Thanos and nearly all his creatures.",
+  "Venomized Cat stays in every version (his call).",
+  "Dec 1, 2026: main list rebuilt from a photo of his physical deck. Opposition Agent taken out (it was the 101st card) so the main list is Bracket 2 with 0 Game Changers. Vs the old Nov 24 'Today' list: in Sandman, Mystical Dispute, An Offer You Can't Refuse; out Opposition Agent, Superior Foes of Spider-Man, Iron Monger. Two land names were unreadable in the photo; assumed Llanowar Wastes and Fabled Passage (from the Nov 24 list).",
+  "Dec 1, 2026: versions reset to Main / Upgrade (bang for the buck, stays B2) / Ideal (B3, 3 Game Changers). Old Today, B2 and Old B3 versions removed (out of date).",
+  "Dec 1, 2026: ODD CHECK DONE. Every nonland card in the main list (62), plus Thanos and Obosh, and all 15 nonland upgrade cards in the Upgrade and Ideal versions were looked up in the Scryfall card data (mtg-data repo): all have odd mana values, all Commander-legal. Obosh is legal with every version."
  ],
  "order": 40,
  "owner": "Middle",
- "source": "Merged Nov 24, 2026: his pile + the previous vault list + cards in the house",
+ "source": "Photo of his physical deck, Dec 1, 2026 (Opposition Agent removed to hit 99)",
  "target": 100,
  "themeLabel": "Odd-cost villains",
- "updated": "Nov 24, 2026",
+ "updated": "Dec 1, 2026",
  "variants": [
   {
    "adds": [],
-   "bracket": "Bracket 3",
-   "bracketGoal": "1 Game Changer (Opposition Agent) · his pile + cards already in the house",
-   "id": "today",
+   "bracket": "Bracket 2",
+   "bracketGoal": "0 Game Changers · cheap swaps plus Absorbing Man and Titania",
+   "id": "upgrade",
    "in": [
     {
-     "name": "Behold the Sinister Six!",
+     "name": "Phyrexian Arena",
      "qty": 1,
-     "role": "recur",
-     "type": "Sorcery"
+     "role": "draw",
+     "type": "Enchantment"
     },
     {
-     "name": "Black Cat, Cunning Thief",
+     "name": "Braids, Arisen Nightmare",
+     "qty": 1,
+     "role": "draw",
+     "type": "Creature"
+    },
+    {
+     "name": "Jeska, Thrice Reborn",
+     "qty": 1,
+     "role": "win",
+     "type": "Planeswalker"
+    },
+    {
+     "name": "Coalition Relic",
+     "qty": 1,
+     "role": "ramp",
+     "type": "Artifact"
+    },
+    {
+     "name": "Stilt-Man, Towering Terror",
      "qty": 1,
      "role": "eng",
      "type": "Creature"
+    },
+    {
+     "name": "Withering Torment",
+     "qty": 1,
+     "role": "rem",
+     "type": "Instant"
+    },
+    {
+     "name": "Overgrown Tomb",
+     "qty": 1,
+     "role": "land",
+     "type": "Land"
+    },
+    {
+     "name": "Absorbing Man and Titania",
+     "qty": 1,
+     "role": "win",
+     "type": "Creature"
+    }
+   ],
+   "label": "Upgrade",
+   "name": "Bang for the buck (Dec 1)",
+   "notes": [
+    "Withering Torment is already owned (free swap). Overgrown Tomb is about $5.50. Absorbing Man and Titania is the top want.",
+    "Bracket 3 swap: Sandman → Opposition Agent (owned), Stock Up → Mystical Tutor, Mystical Dispute → Aura Shards."
+   ],
+   "out": [
+    {
+     "name": "Read the Bones",
+     "qty": 1,
+     "role": "draw",
+     "type": "Sorcery"
     },
     {
      "name": "Doc Ock, Sinister Scientist",
      "qty": 1,
      "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Frantic Search",
-     "qty": 1,
-     "role": "draw",
-     "type": "Instant"
-    },
-    {
-     "name": "Guy in the Chair",
-     "qty": 1,
-     "role": "ramp",
      "type": "Creature"
     },
     {
@@ -932,52 +957,16 @@
      "type": "Creature"
     },
     {
-     "name": "Path of Ancestry",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Perplex",
-     "qty": 1,
-     "role": "prot",
-     "type": "Instant"
-    },
-    {
      "name": "Pristine Talisman",
      "qty": 1,
      "role": "ramp",
      "type": "Artifact"
     },
     {
-     "name": "Progenitor's Icon",
+     "name": "Perplex",
      "qty": 1,
-     "role": "ramp",
-     "type": "Artifact"
-    },
-    {
-     "name": "Read the Bones",
-     "qty": 1,
-     "role": "draw",
-     "type": "Sorcery"
-    },
-    {
-     "name": "Stock Up",
-     "qty": 1,
-     "role": "draw",
-     "type": "Sorcery"
-    },
-    {
-     "name": "Sunken Hollow",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Superior Foes of Spider-Man",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
+     "role": "prot",
+     "type": "Instant"
     },
     {
      "name": "The Spot's Portal",
@@ -998,38 +987,20 @@
      "type": "Artifact"
     }
    ],
-   "label": "Today",
-   "name": "Sleeve now from the house (Nov 24)",
-   "notes": [
-    "Every card here is in the house: his pile plus the 'Owned' cards in Adds (Luxury Suite from the ripped Doom Prevails precon, Spectator Seating from the ripped Avengers Assemble precon). Path to Exile and Swords to Plowshares need spare copies (Terra keeps hers); until then, The Spot's Portal and Swift Demise cover removal.",
-    "Venomized Cat stays in every version (his call).",
-    "Multiversal Passage leaves for Doom Unrivaled.",
-    "Left in his pile: Mole Man, Typhoid Mary, Aerial Doombot, Aether Vial, Endrek Sahr, Expedition Map, Kid Loki, Killmonger, Kraven, Propaganda, Restorative Technique, Sandman (in the B2 version), Splinter's Technique (even, illegal), Tasha's Hideous Laughter, Venom, Wiccan, and lands Ash Barrens, Cinder Glade, Escape Tunnel, Evolving Wilds, Hidden Hideout, Hinterland Harbor, Rain-Slicked Copse, Rootbound Crag, Smoldering Marsh, Sodden Verdure, Vibrant Cityscape, 1 Forest, 1 Island, 1 Mountain."
-   ],
-   "out": [
+   "source": "Main list + 8 one-for-one swaps",
+   "updated": "Dec 1, 2026"
+  },
+  {
+   "adds": [],
+   "bracket": "Bracket 3",
+   "bracketGoal": "3 Game Changers: Opposition Agent, Mystical Tutor, Aura Shards",
+   "id": "ideal",
+   "in": [
     {
-     "name": "Absorbing Man and Titania",
+     "name": "Phyrexian Arena",
      "qty": 1,
-     "role": "win",
-     "type": "Creature"
-    },
-    {
-     "name": "An Offer You Can't Refuse",
-     "qty": 1,
-     "role": "prot",
-     "type": "Instant"
-    },
-    {
-     "name": "Aura Shards",
-     "qty": 1,
-     "role": "rem",
+     "role": "draw",
      "type": "Enchantment"
-    },
-    {
-     "name": "Birds of Paradise",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Creature"
     },
     {
      "name": "Braids, Arisen Nightmare",
@@ -1038,51 +1009,27 @@
      "type": "Creature"
     },
     {
-     "name": "Coalition Relic",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Artifact"
-    },
-    {
-     "name": "Delighted Halfling",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Creature"
-    },
-    {
-     "name": "Flawless Maneuver",
-     "qty": 1,
-     "role": "prot",
-     "type": "Instant"
-    },
-    {
-     "name": "Glissa Sunslayer",
-     "qty": 1,
-     "role": "rem",
-     "type": "Creature"
-    },
-    {
-     "name": "Grim Tutor",
-     "qty": 1,
-     "role": "tutor",
-     "type": "Sorcery"
-    },
-    {
      "name": "Jeska, Thrice Reborn",
      "qty": 1,
      "role": "win",
      "type": "Planeswalker"
     },
     {
-     "name": "Morphic Pool",
+     "name": "Coalition Relic",
      "qty": 1,
-     "role": "land",
-     "type": "Land"
+     "role": "ramp",
+     "type": "Artifact"
     },
     {
-     "name": "Mystical Tutor",
+     "name": "Stilt-Man, Towering Terror",
      "qty": 1,
-     "role": "tutor",
+     "role": "eng",
+     "type": "Creature"
+    },
+    {
+     "name": "Withering Torment",
+     "qty": 1,
+     "role": "rem",
      "type": "Instant"
     },
     {
@@ -1092,61 +1039,11 @@
      "type": "Land"
     },
     {
-     "name": "Phyrexian Arena",
+     "name": "Absorbing Man and Titania",
      "qty": 1,
-     "role": "draw",
-     "type": "Enchantment"
-    },
-    {
-     "name": "Plaza of Heroes",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Stilt-Man, Towering Terror",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    }
-   ],
-   "source": "His pile + rip earmarks, Nov 24 pickups, spare pain lands, binder lands; Path and Swords once he finds spare copies",
-   "updated": "Nov 24, 2026"
-  },
-  {
-   "adds": [],
-   "bracket": "Bracket 2",
-   "bracketGoal": "0 Game Changers · same plan for Bracket 2 tables",
-   "id": "b2",
-   "in": [
-    {
-     "name": "Sandman, Shifting Scoundrel",
-     "qty": 1,
-     "role": "eng",
+     "role": "win",
      "type": "Creature"
     },
-    {
-     "name": "Read the Bones",
-     "qty": 1,
-     "role": "draw",
-     "type": "Sorcery"
-    },
-    {
-     "name": "Withering Torment",
-     "qty": 1,
-     "role": "rem",
-     "type": "Instant"
-    }
-   ],
-   "label": "B2",
-   "name": "Bracket 2 (no Game Changers)",
-   "notes": [
-    "Opposition Agent → Sandman (his card): power and toughness equal to your lands, small creatures can't block him, and he comes back from the graveyard with a land. A Villain, so Kindred Dominance and Squadron Sinister help him. (Aven Mindcensor, about $0.41, is the swap if you'd rather keep a search-stopper.)",
-    "Mystical Tutor → Read the Bones (owned). Aura Shards → Withering Torment (owned; creature or enchantment).",
-    "To play the Today version at a Bracket 2 table: swap Opposition Agent for Withering Torment (no other Game Changers in Today).",
-    "Everything else is Bracket 2-friendly: no mass land denial, no extra turns, no two-card infinite combos."
-   ],
-   "out": [
     {
      "name": "Opposition Agent",
      "qty": 1,
@@ -1164,509 +1061,167 @@
      "qty": 1,
      "role": "rem",
      "type": "Enchantment"
-    }
-   ],
-   "source": "Main list with the 3 Game Changers swapped out (Nov 24, 2026)",
-   "updated": "Nov 24, 2026"
-  },
-  {
-   "adds": [],
-   "bracket": "Bracket 3",
-   "bracketGoal": "3 Game Changers; fetch/triome land base",
-   "id": "prev-b3",
-   "in": [
-    {
-     "name": "Anguished Unmaking",
-     "qty": 1,
-     "role": "rem",
-     "type": "Instant"
     },
     {
-     "name": "Arid Mesa",
+     "name": "Grim Tutor",
      "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Basalt Monolith",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Artifact"
-    },
-    {
-     "name": "Bastion of Remembrance",
-     "qty": 1,
-     "role": "win",
-     "type": "Enchantment"
-    },
-    {
-     "name": "Bloodstained Mire",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Chaos Warp",
-     "qty": 1,
-     "role": "rem",
-     "type": "Instant"
-    },
-    {
-     "name": "Dauntless Escort",
-     "qty": 1,
-     "role": "prot",
-     "type": "Creature"
-    },
-    {
-     "name": "Deflecting Swat",
-     "qty": 1,
-     "role": "prot",
-     "type": "Instant"
-    },
-    {
-     "name": "Flooded Strand",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Indatha Triome",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Jetmir's Garden",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Ketria Triome",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Kid Loki",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Mana Confluence",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Marsh Flats",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Mister Sinister, Hubris Unbound",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Misty Rainforest",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Mole Man, Moloid Master",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Mysterio's Mirage",
-     "qty": 1,
-     "role": "eng",
-     "type": "Enchantment"
-    },
-    {
-     "name": "Origin of Black Widow",
-     "qty": 1,
-     "role": "eng",
-     "sub": "Saga",
-     "type": "Enchantment"
-    },
-    {
-     "name": "Oscorp Industries",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Polluted Delta",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Professional Face-Breaker",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Creature"
-    },
-    {
-     "name": "Raffine's Tower",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Raugrin Triome",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Savai Triome",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Scalding Tarn",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Spara's Headquarters",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Stomping Ground",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Superior Foes of Spider-Man",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "The Watcher's Warning",
-     "qty": 1,
-     "role": "eng",
-     "type": "Instant"
-    },
-    {
-     "name": "Ultimate Green Goblin",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Unknown Shores",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Verdant Catacombs",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Windswept Heath",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Wooded Foothills",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Worn Powerstone",
-     "qty": 1,
-     "role": "ramp",
-     "type": "Artifact"
-    },
-    {
-     "name": "Xander's Lounge",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Zagoth Triome",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Ziatora's Proving Ground",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    }
-   ],
-   "label": "Old B3",
-   "name": "Previous vault list (Nov 4)",
-   "notes": [
-    "Kept for reference: fetch/triome land base (~$450) and the old flex cards."
-   ],
-   "out": [
-    {
-     "name": "Absorbing Man and Titania",
-     "qty": 1,
-     "role": "win",
-     "type": "Creature"
-    },
-    {
-     "name": "Adarkar Wastes",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Archnemesis",
-     "qty": 1,
-     "role": "draw",
-     "type": "Enchantment"
-    },
-    {
-     "name": "Battlefield Forge",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Bedevil",
-     "qty": 1,
-     "role": "rem",
-     "type": "Instant"
-    },
-    {
-     "name": "Brushland",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Castle Doom",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Caves of Koilos",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Fabled Passage",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Fetid Heath",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Forest",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Grand Coliseum",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Irma, Part-Time Mutant",
-     "qty": 1,
-     "role": "win",
-     "type": "Creature"
-    },
-    {
-     "name": "Iron Monger, Sadistic Tycoon",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Island",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Isolated Chapel",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Karplusan Forest",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Kindred Dominance",
-     "qty": 1,
-     "role": "wipe",
+     "role": "tutor",
      "type": "Sorcery"
     },
     {
-     "name": "Llanowar Wastes",
+     "name": "Flawless Maneuver",
+     "qty": 1,
+     "role": "prot",
+     "type": "Instant"
+    },
+    {
+     "name": "Glissa Sunslayer",
+     "qty": 1,
+     "role": "rem",
+     "type": "Creature"
+    },
+    {
+     "name": "Birds of Paradise",
+     "qty": 1,
+     "role": "ramp",
+     "type": "Creature"
+    },
+    {
+     "name": "Delighted Halfling",
+     "qty": 1,
+     "role": "ramp",
+     "type": "Creature"
+    },
+    {
+     "name": "Plaza of Heroes",
      "qty": 1,
      "role": "land",
      "type": "Land"
-    },
-    {
-     "name": "Maximum Carnage",
-     "qty": 1,
-     "role": "win",
-     "sub": "Saga",
-     "type": "Enchantment"
     },
     {
      "name": "Morphic Pool",
      "qty": 1,
      "role": "land",
      "type": "Land"
+    }
+   ],
+   "label": "Ideal",
+   "name": "Ideal Bracket 3 (Dec 1)",
+   "notes": [
+    "For a Bracket 2 table: Opposition Agent → Sandman, Mystical Tutor → Stock Up, Aura Shards → Mystical Dispute."
+   ],
+   "out": [
+    {
+     "name": "Read the Bones",
+     "qty": 1,
+     "role": "draw",
+     "type": "Sorcery"
     },
     {
-     "name": "Plains",
+     "name": "Doc Ock, Sinister Scientist",
+     "qty": 1,
+     "role": "eng",
+     "type": "Creature"
+    },
+    {
+     "name": "Helmut Zemo, Mastermind",
+     "qty": 1,
+     "role": "eng",
+     "type": "Creature"
+    },
+    {
+     "name": "Pristine Talisman",
+     "qty": 1,
+     "role": "ramp",
+     "type": "Artifact"
+    },
+    {
+     "name": "Perplex",
+     "qty": 1,
+     "role": "prot",
+     "type": "Instant"
+    },
+    {
+     "name": "The Spot's Portal",
+     "qty": 1,
+     "role": "rem",
+     "type": "Instant"
+    },
+    {
+     "name": "Vernal Fen",
      "qty": 1,
      "role": "land",
      "type": "Land"
     },
     {
-     "name": "Reanimate",
+     "name": "Whispersilk Cloak",
+     "qty": 1,
+     "role": "prot",
+     "type": "Artifact"
+    },
+    {
+     "name": "Sandman, Shifting Scoundrel",
+     "qty": 1,
+     "role": "eng",
+     "type": "Creature"
+    },
+    {
+     "name": "Stock Up",
+     "qty": 1,
+     "role": "draw",
+     "type": "Sorcery"
+    },
+    {
+     "name": "Mystical Dispute",
+     "qty": 1,
+     "role": "prot",
+     "type": "Instant"
+    },
+    {
+     "name": "Behold the Sinister Six!",
      "qty": 1,
      "role": "recur",
      "type": "Sorcery"
     },
     {
-     "name": "Shivan Reef",
+     "name": "Frantic Search",
      "qty": 1,
-     "role": "land",
-     "type": "Land"
+     "role": "draw",
+     "type": "Instant"
     },
     {
-     "name": "Shredder, Shadow Master",
+     "name": "Black Cat, Cunning Thief",
      "qty": 1,
-     "role": "win",
+     "role": "eng",
      "type": "Creature"
     },
     {
-     "name": "Skullclamp",
+     "name": "Guy in the Chair",
      "qty": 1,
-     "role": "draw",
+     "role": "ramp",
+     "type": "Creature"
+    },
+    {
+     "name": "Progenitor's Icon",
+     "qty": 1,
+     "role": "ramp",
      "type": "Artifact"
     },
     {
-     "name": "Spire Garden",
+     "name": "Path of Ancestry",
      "qty": 1,
      "role": "land",
      "type": "Land"
     },
     {
-     "name": "Stilt-Man, Towering Terror",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Sulfurous Springs",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Swamp",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Swift Demise",
-     "qty": 1,
-     "role": "rem",
-     "type": "Instant"
-    },
-    {
-     "name": "The Spot, Living Portal",
-     "qty": 1,
-     "role": "rem",
-     "type": "Creature"
-    },
-    {
-     "name": "Tinybones, the Pickpocket",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Twilight Mire",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Unclaimed Territory",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Underground River",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Undergrowth Stadium",
-     "qty": 1,
-     "role": "land",
-     "type": "Land"
-    },
-    {
-     "name": "Venomized Cat",
-     "qty": 1,
-     "role": "eng",
-     "type": "Creature"
-    },
-    {
-     "name": "Visions of Villainy",
-     "qty": 1,
-     "role": "draw",
-     "type": "Instant"
-    },
-    {
-     "name": "Yavimaya Coast",
+     "name": "Sunken Hollow",
      "qty": 1,
      "role": "land",
      "type": "Land"
     }
    ],
-   "source": "Vault main list Oct 17 – Nov 24 2026",
-   "updated": "Nov 24, 2026"
+   "source": "Upgrade + 10 bigger swaps",
+   "updated": "Dec 1, 2026"
   }
  ]
 }

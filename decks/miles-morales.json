@@ -174,7 +174,7 @@
    "type": "Creature"
   },
   {
-   "name": "Marvel Boy, Noh-Varr",
+   "name": "Man-Thing, Marsh Protector",
    "qty": 1,
    "role": "eng",
    "type": "Creature"
@@ -207,12 +207,6 @@
    "name": "Rishkar, Peema Renegade",
    "qty": 1,
    "role": "ramp",
-   "type": "Creature"
-  },
-  {
-   "name": "Scarlet Spider, Ben Reilly",
-   "qty": 1,
-   "role": "eng",
    "type": "Creature"
   },
   {
@@ -282,15 +276,15 @@
    "type": "Creature"
   },
   {
-   "name": "Tigra, Feline Fury",
+   "name": "Valkyrior Skyrider",
    "qty": 1,
    "role": "eng",
    "type": "Creature"
   },
   {
-   "name": "Valkyrior Skyrider",
+   "name": "Vigor",
    "qty": 1,
-   "role": "eng",
+   "role": "prot",
    "type": "Creature"
   },
   {
@@ -348,7 +342,7 @@
    "type": "Instant"
   },
   {
-   "name": "Colossal Collision",
+   "name": "Collective Effort",
    "qty": 1,
    "role": "rem",
    "type": "Sorcery"
@@ -360,13 +354,19 @@
    "type": "Sorcery"
   },
   {
-   "name": "Murdock's Crusade",
+   "name": "Overrun",
+   "qty": 1,
+   "role": "win",
+   "type": "Sorcery"
+  },
+  {
+   "name": "Primal Might",
    "qty": 1,
    "role": "rem",
    "type": "Sorcery"
   },
   {
-   "name": "Overrun",
+   "name": "Titanic Ultimatum",
    "qty": 1,
    "role": "win",
    "type": "Sorcery"
@@ -575,12 +575,13 @@
   "Nov 25, 2026: KEEP — never suggest cutting: Michelangelo, the Heart; The Sentry, Golden Guardian; The Thing, Ben Grimm; Iron Fist, Hero for Hire; Strength of Will; Together Forever; Spider-Man India.",
   "Nov 25, 2026: In today: Bast, Heroic Intervention, High Score, Level Up, Valkyrior Skyrider, Sif's Spearmaster, Loki Laufeyson, Beta Ray Bill, Skyshroud Elf, Fire-Lit Thicket, Rishkar, Champion of Lambholt, Overrun, Harmonize, Dictate of Heliod, Ajani, Thor Asgard's Avenger, Hit-Monkey, Elvish Mystic, Avacyn's Pilgrim, Canopy Vista, Fortified Village.",
   "Nov 25, 2026: Out today: Black Panther Wakandan King, Take Up the Shield, Cheering Crowd, Fight to the Death, Restorative Technique, Infinity Formula, Costume Closet, Savage Land Dinosaur, Spider-Rex, Doctor Jane Foster, Stunning Shot, Scout the City, Doctor Strange, Mockingbird, Sudden Strike, White Tiger, Silver Sable, Radioactive Spider, Vibrant Cityscape, 1 Forest, 2 Mountain, 2 Plains.",
-  "Nov 25, 2026: Land upgrade — Battlefield Forge, Clifftop Retreat, Cinder Glade, Game Trail, Karplusan Forest, Sunpetal Grove, Brushland in for Asgardian Citadel, Thriving Heath, Savage Mansion, Los Diablos Missile Base, Thriving Bluff, Birnin Zana Plaza, Thriving Grove. Family has extra copies, so Thanos keeps its Forge/Brushland/Karplusan too. 35 lands (7 Forest, 7 Mountain, 6 Plains + 15 nonbasic); 9 ramp pieces."
+  "Nov 25, 2026: Land upgrade — Battlefield Forge, Clifftop Retreat, Cinder Glade, Game Trail, Karplusan Forest, Sunpetal Grove, Brushland in for Asgardian Citadel, Thriving Heath, Savage Mansion, Los Diablos Missile Base, Thriving Bluff, Birnin Zana Plaza, Thriving Grove. Family has extra copies, so Thanos keeps its Forge/Brushland/Karplusan too. 35 lands (7 Forest, 7 Mountain, 6 Plains + 15 nonbasic); 9 ramp pieces.",
+  "Dec 1, 2026: Re-checked from a photo of the whole deck. In: Vigor, Man-Thing Marsh Protector, Primal Might, Collective Effort. Out (unsleeved): Marvel Boy Noh-Varr, Scarlet Spider Ben Reilly, Tigra Feline Fury, Colossal Collision, Murdock's Crusade. Photo shows 98 + Miles, so one slot is open (or one card was hidden in the photo). Adds that list Colossal Collision or Murdock's Crusade as the cut can take the open slot or a new cut."
  ],
  "order": 45,
  "owner": "Middle",
- "source": "From a photo of his sleeved deck, Nov 25, 2026; trimmed to a legal 99",
+ "source": "From a photo of his physical deck, Dec 1, 2026 (99 + Miles, count confirmed by Dad)",
  "target": 100,
  "themeLabel": "Heroes, Gods & +1/+1 counters",
- "updated": "Nov 25, 2026"
+ "updated": "Dec 1, 2026"
 }

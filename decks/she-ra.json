@@ -618,7 +618,7 @@
  "source": "Built by Claude Oct 28, 2026 from the She-Ra Secret Lair + Marvel Super Heroes / Spider-Man commons & uncommons; not yet checked against your binder",
  "target": 100,
  "themeLabel": "Legend parade",
- "updated": "Nov 28, 2026 (version reset: Main / Upgrade / Ideal)",
+ "updated": "Dec 1, 2026 (ramp + draw package in Upgrade and Ideal)",
  "variants": [
   {
    "adds": [],
@@ -691,16 +691,41 @@
      "qty": 1,
      "role": "ramp",
      "type": "Artifact"
+    },
+    {
+     "name": "Nature's Lore",
+     "qty": 1,
+     "role": "ramp",
+     "type": "Sorcery"
+    },
+    {
+     "name": "Three Visits",
+     "qty": 1,
+     "role": "ramp",
+     "type": "Sorcery"
+    },
+    {
+     "name": "Kodama's Reach",
+     "qty": 1,
+     "role": "ramp",
+     "type": "Sorcery"
+    },
+    {
+     "name": "Tocasia's Welcome",
+     "qty": 1,
+     "role": "draw",
+     "type": "Enchantment"
     }
    ],
    "label": "Upgrade",
    "name": "She-Ra (Upgrade)",
    "notes": [
     "Upgrade (about $26): all five Transformers (Optimus Prime $5.35 for Okoye, Megatron $1.94 for Ka-Zar, Goldbug $1.34 for Spider-Woman, Secret Agent, Arcee $1.23 for Black Panther, Vanguard, Ultra Magnus $0.54 for Morbius) — all legendary Robots, so they feed She-Ra's colors and trigger He-Man. Leonardo, the Balance ($1.51, five-color TMNT legend) for Spider-Gwen, Free Spirit. Guardian Project ($3.51, the card-draw gap) for Harmonize. Plaza of Heroes ($3.92, untapped, hexproof for She-Ra) for Suburban Sanctuary. Winds of Abandon ($4.81, house pick) for Crackle with Power. Swiftfoot Boots ($1.67) for Kang, Temporal Tyrant. Relic of Legends ($0.64) for Talisman of Dominance.",
+    "Dec 1 ramp + draw package (about $10; the deck had ~5 ramp pieces and 2–3 draw sources for five colors): Nature's Lore ($1.91) for Silence, Three Visits ($5.08) for Web Up, Kodama's Reach ($1.63) for Fracture, Tocasia's Welcome ($1.64; most of her creatures cost 3 or less) for Behold the Sinister Six!. Nature's Lore and Three Visits fetch Sodden Verdure or Cinder Glade. Silence is a She-Ra pack card: swap it back in over Kodama's Reach if she wants all six pack cards. Optional if she wants more: Garruk's Uprising ($0.48), Skullclamp ($4.61), Talisman of Conviction (owned, on the Lawyer bench).",
     "Transformers sleeve in her rainbow foil unicorn-Pegasus sleeves.",
     "Owned option not used here: Power Pack (from the ripped Fantastic Four precon; four colors, recasts a spell from her graveyard on each hit). Aurelia, the Warleader is allowed in the Marvel printing (Monica, the Marvel, $3.24) since Monica Rambeau keeps the cartoon feel. Either can take a slot if she wants.",
     "Not simulated (no She-Ra sim): judgment picks.",
-    "GAME CHANGER SWAPS (same 3 on every version; to go up to Bracket 3): Teferi's Protection, Smothering Tithe, Rhystic Study. Cuts here: Talisman of Creativity, Fracture, Arcane Denial."
+    "GAME CHANGER SWAPS (same 3 on every version; to go up to Bracket 3): Teferi's Protection, Smothering Tithe, Rhystic Study. Cuts here: Talisman of Creativity, Arcane Denial, Continue?."
    ],
    "out": [
     {
@@ -746,10 +771,26 @@
     {
      "name": "Talisman of Dominance",
      "qty": 1
+    },
+    {
+     "name": "Silence",
+     "qty": 1
+    },
+    {
+     "name": "Web Up",
+     "qty": 1
+    },
+    {
+     "name": "Fracture",
+     "qty": 1
+    },
+    {
+     "name": "Behold the Sinister Six!",
+     "qty": 1
     }
    ],
-   "source": "Nov 28 2026 version reset (folds in the Nov 25 Transformers and Power-up versions)",
-   "updated": "Nov 28, 2026"
+   "source": "Nov 28 2026 version reset (folds in the Nov 25 Transformers and Power-up versions); Dec 1 ramp + draw package",
+   "updated": "Dec 1, 2026"
   },
   {
    "adds": [],
@@ -824,6 +865,30 @@
      "type": "Artifact"
     },
     {
+     "name": "Nature's Lore",
+     "qty": 1,
+     "role": "ramp",
+     "type": "Sorcery"
+    },
+    {
+     "name": "Three Visits",
+     "qty": 1,
+     "role": "ramp",
+     "type": "Sorcery"
+    },
+    {
+     "name": "Kodama's Reach",
+     "qty": 1,
+     "role": "ramp",
+     "type": "Sorcery"
+    },
+    {
+     "name": "Tocasia's Welcome",
+     "qty": 1,
+     "role": "draw",
+     "type": "Enchantment"
+    },
+    {
      "name": "Mana Confluence",
      "qty": 1,
      "role": "land",
@@ -881,10 +946,10 @@
    "label": "Ideal",
    "name": "She-Ra (Ideal)",
    "notes": [
-    "Ideal: the Upgrade plus Mana Confluence ($35.15) for a Swamp, Sword of Fire and Ice ($17.40) for Echo, Mjölnir ($16.11) for Cloak and Dagger, Akroma's Will ($15.66) for Fracture, City of Brass ($9.33) for an Island, Flawless Maneuver ($7.66) for Arcane Denial, Heroic Intervention ($6.45) for Talisman of Creativity, Sokka and Suki ($3.09) for Spider-Man India, Toph, the First Metalbender ($1.62) for Wraith.",
+    "Ideal: the Upgrade (including the Dec 1 ramp + draw package) plus Mana Confluence ($35.15) for a Swamp, Sword of Fire and Ice ($17.40) for Echo, Mjölnir ($16.11) for Cloak and Dagger, Akroma's Will ($15.66) for Continue? (Fracture now leaves in the Upgrade; Akroma's Will, Flawless Maneuver and Heroic Intervention cover wipes better), City of Brass ($9.33) for an Island, Flawless Maneuver ($7.66) for Arcane Denial, Heroic Intervention ($6.45) for Talisman of Creativity, Sokka and Suki ($3.09) for Spider-Man India, Toph, the First Metalbender ($1.62) for Wraith.",
     "Wipe insurance for the family table: Flawless Maneuver, Heroic Intervention, Akroma's Will. No fetch or shock lands (house Bracket 2 rule); pain lands are fine.",
     "Fewer than 10 big-money cards on purpose: the cartoon rule rules out most pricey creatures.",
-    "GAME CHANGER SWAPS (same 3 on every version; to go up to Bracket 3): Teferi's Protection, Smothering Tithe, Rhystic Study. Cuts here: Web Up, Continue?, Spider-Man, Brooklyn Visionary."
+    "GAME CHANGER SWAPS (same 3 on every version; to go up to Bracket 3): Teferi's Protection, Smothering Tithe, Rhystic Study. Cuts here: Spider-Man, Brooklyn Visionary, Heroes' Podium, Charge of Eternia (Full Throttle)."
    ],
    "out": [
     {
@@ -932,6 +997,22 @@
      "qty": 1
     },
     {
+     "name": "Silence",
+     "qty": 1
+    },
+    {
+     "name": "Web Up",
+     "qty": 1
+    },
+    {
+     "name": "Fracture",
+     "qty": 1
+    },
+    {
+     "name": "Behold the Sinister Six!",
+     "qty": 1
+    },
+    {
      "name": "Swamp",
      "qty": 1
     },
@@ -944,7 +1025,7 @@
      "qty": 1
     },
     {
-     "name": "Fracture",
+     "name": "Continue?",
      "qty": 1
     },
     {
@@ -968,8 +1049,8 @@
      "qty": 1
     }
    ],
-   "source": "Nov 28 2026 version reset",
-   "updated": "Nov 28, 2026"
+   "source": "Nov 28 2026 version reset; Dec 1 ramp + draw package",
+   "updated": "Dec 1, 2026"
   }
  ]
 }
