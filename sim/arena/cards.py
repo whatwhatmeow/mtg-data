@@ -46,6 +46,7 @@ class Card:
     tapped_land: int = 0   # 0 untapped, 1 tapped, 2 "tapped unless" (tapped early, untapped later)
     effects: list = field(default_factory=list)
     legendary: bool = False
+    gear: dict = None      # Equipment / "Enchant creature" Aura data (gear.py), None otherwise
 
     def is_(self, t):
         return t in self.types
@@ -171,6 +172,8 @@ def _effects(line, trig, ident):
         E("ramp", n=num(m.group(2)), tapped="tapped" in l)
     elif re.search(r"search your library for (a|an) (card|creature card|instant|sorcery|artifact|enchantment)", l):
         E("tutor")
+    elif re.search(r"search your library for (an|a) (aura or )?equipment card", l) and "onto the battlefield" not in l:
+        E("tutor", what="equipment")
     if re.search(r"return target creature card from (a|your) graveyard to the battlefield", l):
         E("reanimate")
     m = re.search(r"creatures you control get \+(\d+)/\+(\d+)", l)
@@ -274,6 +277,9 @@ def card(name, ident="WUBRG"):
                 e.p["tap"] = "{T}" in head
                 e.p["sac"] = "sacrifice" in head.lower()
         c.effects += effs
+    if {"Equipment", "Aura"} & c.subtypes:
+        from gear import parse as gear_parse
+        gear_parse(c, KW, parse_cost)
     if c.land:
         cols = set()
         for st in c.subtypes:

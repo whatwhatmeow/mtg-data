@@ -531,8 +531,7 @@ def doomun_activate(g, p, y):
 
 def doomun_static(g, p, y):
     p.flags["tutor_pick"] = doomun_tutor
-    if y.is_commander:
-        y.kw |= {k for z in p.bf if z.name in EQUIP for k in EQUIP[z.name]}
+    y.tags["gear_pref"] = 2  # Boots/Greaves/Helm/Cloak belong on Doom (equipped by gear.py)
 
 
 def doomun_tutor(g, p):
@@ -660,27 +659,5 @@ for n in ("Reanimate", "Animate Dead", "Persist", "Zombify", "Victimize", "Dread
     H[n] = reanimator(life_cost=(n == "Reanimate"))
 
 
-EQUIP = {"Swiftfoot Boots": ("haste", "hexproof"), "Lightning Greaves": ("haste", "shroud"),
-         "Champion's Helm": ("hexproof",), "Whispersilk Cloak": ("shroud",)}
-
-
-def suit_up(g, p, y=None):
-    """Equipment goes on the commander: keywords on it, and haste for the turn it lands."""
-    kws = {k for z in p.bf if z.name in EQUIP for k in EQUIP[z.name]}
-    p.flags["haste_cmdr"] = "haste" in kws
-    for z in p.creatures():
-        if z.is_commander:
-            z.kw |= kws
-
-
-def unsuit(g, p, y, to):
-    for z in p.creatures():
-        if z.is_commander:
-            z.kw -= set(EQUIP[y.name]) - set(z.card.kw)
-    others = [z for z in p.bf if z.name in EQUIP and z is not y]
-    p.flags["haste_cmdr"] = any("haste" in EQUIP[z.name] for z in others)
-    suit_up(g, p)
-
-
-for n in EQUIP:
-    H[n] = dict(static=lambda g, p, y: suit_up(g, p), leaves=unsuit, upkeep=lambda g, p, y: suit_up(g, p))
+# Swiftfoot Boots, Lightning Greaves, Champion's Helm and Whispersilk Cloak used to be faked here (free,
+# always on the commander, in every deck that ran them). Dec 5 2026: real equip costs and attaching in gear.py.

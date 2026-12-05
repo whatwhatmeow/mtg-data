@@ -46,6 +46,7 @@ import random
 from dataclasses import dataclass, field
 
 from cards import card, COLORS
+import gear as GEAR
 
 HOOKS = {}
 MAX_ROUNDS = 20
@@ -72,6 +73,8 @@ class Perm:
     is_commander: bool = False
     tags: dict = field(default_factory=dict)
     name: str = ""
+    gear: list = field(default_factory=list)   # Equipment/Auras attached to this creature
+    on: object = None                          # for Equipment/Auras: the creature it's attached to
 
     @property
     def creature(self):
@@ -79,10 +82,17 @@ class Perm:
 
     @property
     def P(self):
+        if self.gear or self.ctrl.flags.get("gear_bonus"):
+            dp, _, base = GEAR.mods(self)
+            v = max(0, (base[0] if base else self.power) + dp + self.counters + self.eot_pump[0] + self.ctrl.anthem[0])
+            return v * 2 if any("double" in (GEAR.gear_of(e) or {}).get("flags", ()) for e in self.gear) else v
         return max(0, self.power + self.counters + self.eot_pump[0] + self.ctrl.anthem[0])
 
     @property
     def T(self):
+        if self.gear or self.ctrl.flags.get("gear_bonus"):
+            _, dt, base = GEAR.mods(self)
+            return (base[1] if base else self.tough) + dt + self.counters + self.eot_pump[1] + self.ctrl.anthem[1]
         return self.tough + self.counters + self.eot_pump[1] + self.ctrl.anthem[1]
 
     @property
@@ -241,6 +251,7 @@ class Game:
         self.extra_turns = []
         self.in_draw_step = False
         self.joining = []
+        self.attackers = []
         self.phase = None
         self.extra_combats = 0
         for p in self.players:
@@ -269,18 +280,18 @@ class Game:
             p.library.append(lands[-1])  # free first mulligan in multiplayer is common; bottom 1 anyway
             p.hand.remove(lands[-1])
 
-    def draw(self, p, n=1):
+    def draw(self, p, n=1, stolen=False):
         for _ in range(n):
             if p.lost or self.winner:
                 return
             first = self.in_draw_step and p is self.active and not p.flags.get("_step_drawn")
             if first:
                 p.flags["_step_drawn"] = True
-            else:
+            elif not stolen:  # a draw Notion Thief already stole can't be stolen back (two Thieves looped forever)
                 thief = next((q for q in p.opponents() if q.flags.get("notion_thief")), None)
                 if thief is not None:
                     self.log(f"{thief} steals a draw from {p}")
-                    self.draw(thief)
+                    self.draw(thief, stolen=True)
                     continue
             k = 2 if (not first and p.flags.get("ageless")) else 1
             for _ in range(k):
@@ -463,6 +474,8 @@ class Game:
             f = self.hook(c.name, "etb")
             if f:
                 f(self, p, x)
+        if x in p.bf:
+            GEAR.on_enter(self, p, x)
         self.check()
         return x
 
@@ -484,6 +497,8 @@ class Game:
         if x not in p.bf:
             return
         p.bf.remove(x)
+        if x.gear or x.on is not None:
+            GEAR.on_leave(self, x, to)
         for e in x.card.effects:
             if e.trigger == "static" and e.kind == "anthem":
                 p.anthem[0] -= e.p["p"]
@@ -549,6 +564,14 @@ class Game:
                     y = self.enter(p, land)
                     y.tapped = q.get("tapped", True)
             self.rng.shuffle(p.library)
+        elif k == "tutor" and q.get("what") == "equipment":
+            eqs = [c for c in p.library if "Equipment" in c.subtypes or (c.gear and c.gear["kind"] == "aura")]
+            if eqs:
+                got = max(eqs, key=lambda c: GEAR.card_value(c))
+                p.library.remove(got)
+                p.hand.append(got)
+                self.rng.shuffle(p.library)
+                self.log(f"{p} tutors {got.name}")
         elif k == "tutor":
             pick = p.flags.get("tutor_pick")
             got = pick(self, p) if pick else None
@@ -782,6 +805,9 @@ class Game:
             v = f(self, p, c)
             if v is not None:
                 return v
+        v = GEAR.want(self, p, c)
+        if v is not None:
+            return v
         t = self.turn_of(p)
         kinds = {e.kind for e in c.effects if e.trigger in ("cast", "etb", "static", "act", "upkeep", "end", "spellcast", "attack", "landfall", "pw")}
         if c.produces and not c.land:
@@ -912,6 +938,9 @@ class Game:
                         break
             if not used:
                 break
+        GEAR.jitte_main(self, p)
+        if self.phase == "main1":
+            GEAR.equip_phase(self, p)
 
     def reserve(self, p):
         """Mana to keep up for held instants."""
@@ -952,6 +981,7 @@ class Game:
                 f(self, p, y)
             if p.lost or self.winner:
                 return
+        GEAR.combat_start(self, p)
         self.check()
         opps = [o for o in p.opponents() if not o.flags.get("phased")]
         if not opps:
@@ -1031,6 +1061,7 @@ class Game:
                 y.tapped = True
             y.tags["atk_target"] = assign[y]
             self.log(f"{p}: {y} ({y.P}/{y.T}) -> {assign[y]}")
+        self.attackers = list(assign)  # this combat's attackers (War Machine, Reyav)
         self.joining = []
         for q in self.alive():
             for z in list(q.bf):
@@ -1049,6 +1080,11 @@ class Game:
             f = self.hook(y.name, "attack")
             if f and y in p.bf:
                 f(self, p, y)
+            if y.gear and y in p.bf:
+                GEAR.on_attack(self, p, y)
+            for fn in list(p.flags.get("on_attack", {}).values()):
+                if y in p.bf:
+                    fn(self, p, y)
             if p.lost or self.winner:
                 return
         for tok, t in self.joining:
@@ -1122,7 +1158,7 @@ class Game:
             return False
         if "flying" in y.kw and not ({"flying", "reach"} & b.kw):
             return False
-        if y.tags.get("unblockable") or y.ctrl.flags.get("pro_creatures"):
+        if y.tags.get("unblockable") or "unblockable" in y.kw or y.ctrl.flags.get("pro_creatures"):
             return False
         if "Wall" in b.card.subtypes and False:
             return True
@@ -1131,6 +1167,8 @@ class Game:
     def deal(self, src, dst, n):
         if n <= 0:
             return
+        if src.gear:
+            GEAR.on_deal(self, src, dst, n)
         self.damage(dst, n)
         if "deathtouch" in src.kw and not dst.indestructible:
             dst.dmg = max(dst.dmg, dst.T)
@@ -1144,6 +1182,10 @@ class Game:
         if "Planeswalker" in y.card.types and not y.creature:
             y.loyalty -= n
             return
+        if y.gear:
+            n = GEAR.prevent(self, y, n)
+            if n <= 0:
+                return
         y.dmg += n
         f = self.hook(y.name, "damaged")
         if f:
@@ -1186,6 +1228,10 @@ class Game:
         f = self.hook(y.name, "hit")
         if f:
             f(self, p, y, o)
+        if y.gear and not self.winner:
+            GEAR.on_hit(self, p, y, o, n)
+        for fn in list(p.flags.get("on_hit", {}).values()):
+            fn(self, p, y, o, n)
 
     # ---------- turn ----------
     def take_turn(self, p):

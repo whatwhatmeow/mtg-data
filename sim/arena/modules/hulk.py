@@ -173,7 +173,9 @@ def super_strength(g, p, c, x):
     return False
 
 
-H["Super Strength"] = dict(cast=super_strength, want=lambda g, p, c: 6 if p.creatures() else -1)
+# Dec 5 2026: Super Strength is a real Aura now (gear.py attaches it and it dies with the creature);
+# super_strength() above is the old counters stand-in, kept for reference.
+H["Super Strength"] = dict(want=lambda g, p, c: 6 if p.creatures() else -1)
 
 
 def natural_order(g, p, c, x):
