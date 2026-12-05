@@ -17,6 +17,28 @@ Hook names (all optional, all take (g, p, ...)):
     respond(g, p, event, info)     -> instant-speed response to a game event ('wipe' for now)
     leaves(g, p, perm)             -> when it leaves the battlefield
     static(g, p, perm)             -> called once on entering to set player flags
+    cast hook returning "nogy"     -> an instant/sorcery that put itself somewhere else (Approach)
+
+Player flags modules can set (dicts are keyed by card name or perm id so several copies stack):
+    atk_tax {key: fn(g, defender) -> int}   mana each creature pays to attack this player (Ghostly Prison)
+    opp_tax {key: fn(g, caster, card) -> int}  extra generic cost for opponents' spells (Grand Arbiter)
+    discount {key: fn(g, p, card) -> int}  cheaper spells for this player
+    spell_cap_all  int                      Rule of Law: every player may cast this many spells per turn
+    draw_cap_opp   int                      Narset: opponents draw at most this many cards per turn
+    focus          Player                   send this turn's attackers at that player (Insurrection)
+    labman         bool                     drawing from an empty library wins (Jace, Wielder of Mysteries)
+    notion_thief   int                      opponents' extra draws come to this player instead
+    ageless        int                      draws after the first in the draw step become two
+    tutor_pick     fn(g, p) -> card         what this player's tutors fetch (None = default)
+    no_max_hand    bool                     skip cleanup discard (Library of Leng)
+More hooks: draw(g, p, perm, n) after p draws; discard(g, q, perm, who, cards) for every permanent on the
+battlefield when `who` discards a batch; combat_start(g, p, perm) at the start of p's combat.
+damaged(g, p, perm, n) when perm is dealt damage (Game.damage); any_attack(g, q, perm, attacker) for every
+permanent on the battlefield when any creature attacks (Caltrops). Game.extra_combats: more combat phases
+this turn (Incredible Hulk's enrage). Game.instant_answer(perm): opponents use held instant removal on it.
+Game.discard(p, cards) is the one way cards get discarded; Game.join_attack(token, target) adds an
+attacker during attack triggers (Living Laser copies). Each attacker's target is in perm.tags["atk_target"].
+Game.extra_turns: list of players who take another turn after this one.
 """
 import random
 from dataclasses import dataclass, field
@@ -86,6 +108,8 @@ class Player:
         self.life_lost_turn = 0
         self.gained_turn = 0
         self.spells_this_turn = 0
+        self.drawn_turn = 0
+        self.discarded_turn = 0
         self.mana_bonus = 0
 
     def __repr__(self):
@@ -177,9 +201,23 @@ class Player:
         return x
 
     def total_cost(self, c):
-        if c in self.cmdrs:
-            return dict(c.cost, gen=c.cost["gen"] + self.tax[c.name])
-        return c.cost
+        extra = self.tax[c.name] if c in self.cmdrs else 0
+        if not c.land:
+            for o in self.opponents():
+                for fn in o.flags.get("opp_tax", {}).values():
+                    extra += fn(self.g, self, c)
+            for fn in self.flags.get("discount", {}).values():
+                extra -= fn(self.g, self, c)
+        if not extra:
+            return c.cost
+        return dict(c.cost, gen=max(0, c.cost["gen"] + extra))
+
+    def attack_tax(self):
+        return sum(fn(self.g, self) for fn in self.flags.get("atk_tax", {}).values())
+
+    def spell_cap(self):
+        caps = [q.flags["spell_cap_all"] for q in self.g.alive() if "spell_cap_all" in q.flags]
+        return min(caps) if caps else 99
 
 
 class Game:
@@ -197,6 +235,11 @@ class Game:
         self.delayed = []  # (when, player, fn) when in ('end',) for the current turn
         self.winner = None
         self.cast_mode = None
+        self.extra_turns = []
+        self.in_draw_step = False
+        self.joining = []
+        self.phase = None
+        self.extra_combats = 0
         for p in self.players:
             for _ in range(7):
                 self.draw(p)
@@ -225,11 +268,71 @@ class Game:
 
     def draw(self, p, n=1):
         for _ in range(n):
-            if not p.library:
-                if not p.flags.get("cant_lose"):
-                    self.lose(p, "decked")
+            if p.lost or self.winner:
                 return
-            p.hand.append(p.library.pop())
+            first = self.in_draw_step and p is self.active and not p.flags.get("_step_drawn")
+            if first:
+                p.flags["_step_drawn"] = True
+            else:
+                thief = next((q for q in p.opponents() if q.flags.get("notion_thief")), None)
+                if thief is not None:
+                    self.log(f"{thief} steals a draw from {p}")
+                    self.draw(thief)
+                    continue
+            k = 2 if (not first and p.flags.get("ageless")) else 1
+            for _ in range(k):
+                self._draw_one(p)
+
+    def _draw_one(self, p):
+        cap = min((o.flags["draw_cap_opp"] for o in p.opponents() if "draw_cap_opp" in o.flags), default=None)
+        if cap is not None and p.drawn_turn >= cap:
+            return
+        if not p.library:
+            if p.flags.get("labman"):
+                self.win(p, "drew from an empty library")
+            elif not p.flags.get("cant_lose"):
+                self.lose(p, "decked")
+            return
+        p.drawn_turn += 1
+        p.hand.append(p.library.pop())
+        for y in list(p.bf):
+            f = self.hook(y.name, "draw")
+            if f:
+                f(self, p, y, 1)
+
+    def discard(self, p, cards):
+        """p discards cards (a list, one batch). Fires discard hooks on every battlefield."""
+        cards = [c for c in cards if c in p.hand]
+        if not cards:
+            return
+        leng = any(y.name == "Library of Leng" for y in p.bf)
+        for c in cards:
+            p.hand.remove(c)
+            if leng and c.land:
+                p.library.append(c)  # back on top to draw again
+            else:
+                p.gy.append(c)
+        p.discarded_turn += len(cards)
+        for q in self.alive():
+            for y in list(q.bf):
+                f = self.hook(y.name, "discard")
+                if f and y in q.bf:
+                    f(self, q, y, p, cards)
+                if p.lost or self.winner:
+                    return
+
+    def choose_discard(self, p, n=1, avoid=()):
+        """The n cards p would rather throw away: extra lands first once there are enough, else the clunkiest."""
+        enough = len(p.lands()) >= 5 or p.flags.get("likes_land_discard")
+        def keep(c):
+            if c.land:
+                return 0 if enough else 5
+            return 10 - min(c.cmc, 9) if p.can_pay(p.total_cost(c)) else 6 - min(c.cmc, 6) * 0.5
+        hand = sorted((c for c in p.hand if c not in avoid), key=keep)
+        return hand[:n]
+
+    def join_attack(self, tok, target):
+        self.joining.append((tok, target))
 
     def alive(self):
         return [p for p in self.players if not p.lost]
@@ -250,6 +353,15 @@ class Game:
         a = self.alive()
         if len(a) == 1:
             self.winner = a[0]
+
+    def win(self, p, why):
+        """p wins outright (Approach, Felidar, Laboratory Maniac...)."""
+        self.log(f"{p} WINS ({why})")
+        for o in p.opponents():
+            o.flags.pop("cant_lose", None)
+            self.lose(o, why)
+        if not self.winner:
+            self.winner = p
 
     def check(self):
         for p in self.alive():
@@ -435,6 +547,14 @@ class Game:
                     y.tapped = q.get("tapped", True)
             self.rng.shuffle(p.library)
         elif k == "tutor":
+            pick = p.flags.get("tutor_pick")
+            got = pick(self, p) if pick else None
+            if got is not None and got in p.library:
+                p.library.remove(got)
+                p.hand.append(got)
+                self.rng.shuffle(p.library)
+                self.log(f"{p} tutors {got.name}")
+                return
             best = max(p.library, key=lambda c: (not c.land, c.cmc if c.cmc <= p.mana_available() + 2 else 0), default=None)
             if best:
                 p.library.remove(best)
@@ -639,13 +759,15 @@ class Game:
             elif not f:
                 self.enter(p, c)
         else:
+            r = None
             if f:
-                f(self, p, c, x)
+                r = f(self, p, c, x)
             else:
                 for e in c.effects:
                     if e.trigger == "cast":
                         self.effect(p, e, None, x)
-            p.gy.append(c)
+            if r != "nogy":
+                p.gy.append(c)
         if c in p.cmdrs:
             p.tax[c.name] += 2
         self.check()
@@ -711,6 +833,8 @@ class Game:
         for _ in range(30):
             if p.lost or self.winner:
                 return
+            if p.spells_this_turn >= p.spell_cap():
+                break
             opts = []
             for c in p.hand:
                 if c.land:
@@ -819,6 +943,13 @@ class Game:
 
     # ---------- combat ----------
     def combat(self, p):
+        for y in list(p.bf):
+            f = self.hook(y.name, "combat_start")
+            if f and y in p.bf:
+                f(self, p, y)
+            if p.lost or self.winner:
+                return
+        self.check()
         opps = [o for o in p.opponents() if not o.flags.get("phased")]
         if not opps:
             return
@@ -858,6 +989,8 @@ class Game:
                 s += 6 if o.life <= total else 0
                 s += 2 if self.monarch is o else 0
                 s += y.tags.get("attack_value", 0)
+                s -= 1.5 * o.attack_tax()
+                s += 25 if p.flags.get("focus") is o else 0
                 if s > bs:
                     best, bs = o, s
             if best is not None and (bs > 0.5 or y.goaded_by is not None):
@@ -878,13 +1011,35 @@ class Game:
                         sent += y.P
                     if sent and tax:
                         p.pay({"gen": tax, "X": False})
+        # attack taxes (Ghostly Prison, Propaganda, Sphere of Safety): pay for the biggest attackers first
+        for o in set(t if isinstance(t, Player) else t.ctrl for t in assign.values()):
+            tax = o.attack_tax()
+            if not tax:
+                continue
+            for y in sorted([y for y, t in assign.items() if t is o or (not isinstance(t, Player) and t.ctrl is o)], key=lambda z: -z.P):
+                if y.P >= 2 and p.can_pay({"gen": tax, "X": False}):
+                    p.pay({"gen": tax, "X": False})
+                else:
+                    del assign[y]
         if not assign:
             return
         for y in assign:
             if "vigilance" not in y.kw:
                 y.tapped = True
+            y.tags["atk_target"] = assign[y]
             self.log(f"{p}: {y} ({y.P}/{y.T}) -> {assign[y]}")
+        self.joining = []
+        for q in self.alive():
+            for z in list(q.bf):
+                f = self.hook(z.name, "any_attack")
+                if f:
+                    for y in list(assign):
+                        if y in p.bf and z in q.bf:
+                            f(self, q, z, y)
+        self.check()
         for y in list(assign):
+            if y not in p.bf:
+                continue
             for e in y.card.effects:
                 if e.trigger == "attack":
                     self.effect(p, e, y)
@@ -893,6 +1048,9 @@ class Game:
                 f(self, p, y)
             if p.lost or self.winner:
                 return
+        for tok, t in self.joining:
+            assign[tok] = t
+        self.joining = []
         assign = {y: t for y, t in assign.items() if y in p.bf and (not isinstance(t, Player) or not t.lost)
                   and (isinstance(t, Player) or t in t.ctrl.bf)}
         # blocks
@@ -970,11 +1128,40 @@ class Game:
     def deal(self, src, dst, n):
         if n <= 0:
             return
-        dst.dmg += n
+        self.damage(dst, n)
         if "deathtouch" in src.kw and not dst.indestructible:
             dst.dmg = max(dst.dmg, dst.T)
         if "lifelink" in src.kw:
             self.gain(src.ctrl, n)
+
+    def damage(self, y, n):
+        """Noncombat or combat damage to a permanent; fires its 'damaged' hook."""
+        if n <= 0 or y not in y.ctrl.bf:
+            return
+        if "Planeswalker" in y.card.types and not y.creature:
+            y.loyalty -= n
+            return
+        y.dmg += n
+        f = self.hook(y.name, "damaged")
+        if f:
+            f(self, y.ctrl, y, n)
+
+    def instant_answer(self, y):
+        """Opponents of y's controller who hold instant removal that can hit y use it now. True if y is gone."""
+        p = y.ctrl
+        for o in p.opponents():
+            for k in list(o.hand):
+                if "Instant" not in k.types or self.hook(k.name, "cast"):
+                    continue
+                e = next((e for e in k.effects if e.kind == "removal" and e.trigger == "cast"), None)
+                if e and y in self.removal_targets(o, e.p) and o.pay(o.total_cost(k)):
+                    o.hand.remove(k)
+                    o.gy.append(k)
+                    self.log(f"{o} answers {y} with {k.name}")
+                    mode = e.p.get("mode")
+                    self.leave(y, "exile" if mode == "exile" else "hand" if mode == "bounce" else "library" if mode == "tuck" else "gy")
+                    return True
+        return False
 
     def hit_player(self, p, y, o, n):
         if n <= 0 or o.lost:
@@ -1006,6 +1193,9 @@ class Game:
         for q in self.players:
             q.life_lost_turn = 0
             q.gained_turn = 0
+            q.drawn_turn = 0
+            q.discarded_turn = 0
+            q.flags.pop("_step_drawn", None)
         if p.flags.get("phased"):
             p.flags.pop("phased")
         for y in p.bf:
@@ -1034,15 +1224,28 @@ class Game:
         if p.lost or self.winner:
             return
         if not (self.round == 1 and p is self.players[0] and len(self.players) == 2):
+            self.in_draw_step = True
             self.draw(p)
+            self.in_draw_step = False
         if p.lost or self.winner:
             return
+        self.phase = "main1"
         self.main_phase(p)
         if p.lost or self.winner:
             return
+        self.phase = "combat"
+        self.extra_combats = 0
         self.combat(p)
+        n = 0
+        while self.extra_combats > 0 and n < 15 and not p.lost and not self.winner:
+            self.extra_combats -= 1
+            n += 1
+            self.log(f"{p}: additional combat {n}")
+            self.combat(p)
+        self.extra_combats = 0
         if p.lost or self.winner:
             return
+        self.phase = "main2"
         self.main_phase(p)  # second main: cast what combat freed up
         if p.lost or self.winner:
             return
@@ -1081,14 +1284,8 @@ class Game:
                         break
         self.check()
         # cleanup
-        while len(p.hand) > 7:
-            c = max(p.hand, key=lambda c: (c.land and len(p.lands()) >= 7, c.cmc))
-            p.hand.remove(c)
-            p.gy.append(c)
-            for y in p.bf:
-                f = self.hook(y.name, "discard")
-                if f:
-                    f(self, p, y, c)
+        if len(p.hand) > 7 and not p.flags.get("no_max_hand"):
+            self.discard(p, self.choose_discard(p, len(p.hand) - 7))
         for q in self.players:
             for y in q.bf:
                 y.dmg = 0
@@ -1102,6 +1299,10 @@ class Game:
                 if p.lost:
                     continue
                 self.take_turn(p)
+                while p in self.extra_turns and not self.winner and not p.lost:
+                    self.extra_turns.remove(p)
+                    self.log(f"{p} takes an extra turn")
+                    self.take_turn(p)
                 if self.winner:
                     break
         return self.winner, self.round

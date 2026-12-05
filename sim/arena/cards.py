@@ -78,6 +78,11 @@ def parse_cost(s):
     return c
 
 
+def _front(x):
+    """'1 // 8' (a double-faced card's front // back) -> '1'"""
+    return x.split(" // ")[0] if isinstance(x, str) else x
+
+
 def _int(x):
     try:
         return int(x)
@@ -236,9 +241,10 @@ def card(name, ident="WUBRG"):
     text = r["oracle_text"].split("\n//\n")[0] if r["oracle_text"] else ""
     cost = parse_cost(r["mana_cost"].split(" // ")[0])
     c = Card(name=r["name"].split(" // ")[0], cost=cost, cmc=int(float(r["cmc"] or 0)), types=types,
-             subtypes=set(sub.split()), power=_int(r["power"]), toughness=_int(r["toughness"]),
-             loyalty=_int(r["loyalty"]), text=text, legendary="Legendary" in main)
-    c.kw = {k.lower() for k in r["keywords"].split(",") if k} if r.get("keywords") else set()
+             subtypes=set(sub.split()), power=_int(_front(r["power"])), toughness=_int(_front(r["toughness"])),
+             loyalty=_int(_front(r["loyalty"])), text=text, legendary="Legendary" in main)
+    two_faced = " // " in r["type_line"]  # keyword column mixes both faces: read the front face's text only
+    c.kw = {k.lower() for k in r["keywords"].split(",") if k} if r.get("keywords") and not two_faced else set()
     for k in KW:
         if re.search(r"(^|\n|, )" + k + r"($|\n|,| \()", text.lower()):
             c.kw.add(k)

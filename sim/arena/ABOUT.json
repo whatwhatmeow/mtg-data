@@ -10,25 +10,26 @@
   ],
   "files": {
     "cards.py": "Oracle text -> Card (cost, types, stats, keywords, mana production, parsed effects)",
-    "engine.py": "Game: turns, mana with colors, casting, counters, removal, wipes, combat with blocks/first strike/trample/deathtouch/lifelink/toxic, commander tax and damage, monarch, planeswalkers and attacks on them; AI for all players; HOOKS for hand-written cards",
+    "engine.py": "Game: turns, mana with colors, casting, counters, removal, wipes, combat with blocks/first strike/trample/deathtouch/lifelink/toxic, extra combats, commander tax and damage, monarch, planeswalkers and attacks on them, attack taxes, spell caps (Rule of Law), cost taxes, draw caps (Narset), draw replacements (Notion Thief, Teferi's Ageless Insight, empty-library wins), one discard path with hooks, extra turns; AI for all players; HOOKS for hand-written cards (list in its docstring)",
     "modules/": "one file per deck engine; each registers hooks by card name, so a card's logic works in every deck that runs it",
     "run.py": "CLI and multiprocessing"
   },
   "models": "Parsed generically: lands (colors, enters tapped), rocks/dorks/signets/treasure, land ramp, draw, tokens, targeted removal (destroy/exile/damage/bounce/tuck), wipes (incl. X>=5 Martial Coup style), counterspells, drain, lifegain, tutors, reanimation, anthems, team pumps, protection instants, monarch, generic planeswalker +/- abilities.",
   "modules_done": [
-    "jace.py: Jace, Multiverse Architect (+1 draw 2/bottom 1, -3 polymorph on the cheapest body, opponents' {2} attack tax), Mass Polymorph, Synthetic Destiny (also cast in response to an opponent's wipe), Proteus Staff, Nissa landfall reveal, Dack Fayden (goaded gifts), Plan for All Outcomes / Fatehold Charm empower + Jace token, Archon of Cruelty, Archfiend of Despair, Avacyn, Overlord impending, Serra's Emissary (protection from creatures), Venser, Jhoira, Ur-Sphinx, Omnath, Ob Nixilis, Niv-Mizzet, Ginger, Memnarch, Akroma morph, Dreadhorde Invasion, Windcrag Siege, Skrelv's Hive, Staff of the Storyteller, Currency Converter, Shark Typhoon cycling, Lingering Souls flashback, Brainstorm/Brainsurge/Fact or Fiction/Occult Epiphany; upgrade cards Divergent Transformations, Oath of Teferi, Agent of Treachery, Chaos Warp, Inferno Titan, Sun Titan, Sphinx of the Second Sun, Tempt with Vengeance. Not modelled: Teferi's Reproach (never cast), Oath's blink."
+    "jace.py: Jace, Multiverse Architect (+1 draw 2/bottom 1, -3 polymorph on the cheapest body, opponents' {2} attack tax), Mass Polymorph, Synthetic Destiny (also cast in response to an opponent's wipe), Proteus Staff, Nissa landfall reveal, Dack Fayden (goaded gifts), Plan for All Outcomes / Fatehold Charm empower + Jace token, Archon of Cruelty, Archfiend of Despair, Avacyn, Overlord impending, Serra's Emissary (protection from creatures), Venser, Jhoira, Ur-Sphinx, Omnath, Ob Nixilis, Niv-Mizzet, Ginger, Memnarch, Akroma morph, Dreadhorde Invasion, Windcrag Siege, Skrelv's Hive, Staff of the Storyteller, Currency Converter, Shark Typhoon cycling, Lingering Souls flashback, Brainstorm/Brainsurge/Fact or Fiction/Occult Epiphany; upgrade cards Divergent Transformations, Oath of Teferi, Agent of Treachery, Chaos Warp, Inferno Titan, Sun Titan, Sphinx of the Second Sun, Tempt with Vengeance. Not modelled: Teferi's Reproach (never cast), Oath's blink.",
+    "lawyer.py (lawyer-kynaios-tiro): attack taxes for Ghostly Prison, Propaganda, Windborn Muse, Baird, Sphere of Safety (attackers prefer untaxed players, then pay for their biggest creatures); Rule of Law; Grand Arbiter Augustin IV; Narset (draw cap and -2); Approach of the Second Sun (7th from top, second cast wins; worth a counterspell); Felidar Sovereign; Azor's Elocutors (stays home, loses a counter when she takes damage); Insurrection (steals every creature and swings at the weakest player); Expropriate (extra turn + one permanent per opponent); Kynaios and Tiro's end step; Cyclonic Rift overload; Austere Command picks its best two modes; Ivory Tower; Stock Up; Gwafa Hazid; Luke Cage; Mangara's misread draws removed. Not modelled: Aven Mindcensor/Interrupter, Disorder in the Court, Dovin's Dismissal, Derevi, Tomik, Falco Spara, Jessica Jones, Matt Murdock, Foggy Nelson, Mangara's real draws.",
+    "doom.py, Doom's Big Wheels (doctor-doom): Doom's land-discard drain and combat connive, Irma and Taskmaster as extra Dooms, Tinybones, Glint-Horn, Cool but Rude (levels), Monument to Endurance, Waste Not, Bone Miser, Archfiend of Ifnir, Green Goblin, Psychosis Crawler, Living Laser copies attacking, Seismic Assault, Library of Leng (lands back on top, no hand size), Tectonic Reformation, Notion Thief, Teferi's Ageless Insight, Howling Mine, Jace, Wielder of Mysteries (self-mill +1, -8, empty-library win), every wheel (Wheel of Fortune, Reforge, Windfall, Whispering Madness, Dark Deal, Jace's Archivist, Burning Inquiry), looting; the AI wheels when payoffs make it worth it and never into a too-small library. Rituals and Mana Geyser (cast only when they enable something in hand). Not modelled: Loki, Psychic Frog, Orcish Bowmasters' draw punish, Trade Routes, Shred Memory, Muddle, Crucible.",
+    "doom.py, Latveria Does Not Negotiate (doom-unrivaled): Doom taps to draw only in main 2 and holds up for the win; Tainted Pact and Demonic Consultation empty the library, Leveler cast or reanimated (Reanimate, Animate Dead, Persist, Zombify, Victimize), Inverter of Truth on an empty graveyard, Doomsday with a draw spell, Demonic Bargain, Buried Alive; tutors fetch the emptier once Doom is ready, else haste equipment; Boots/Greaves/Helm/Cloak give the commander haste/hexproof/shroud; opponents fire held instant removal at Doom in response to the combo; emptiers are worth a counterspell.",
+    "hulk.py (bruce-banner-hulk): Bruce draws X, flips for {2}{R}{R}{G}{G} into an 8/8 reach trampler; enrage untaps him for another combat; Caltrops makes it endless (the table gets one instant-speed answer first), Pyrohemia/Cunning Sparkmage/Sandstorm add combats; Red Hulk enrage, Hulk Strongest There Is, Unnatural Growth, Super Strength, Natural Order, fight spells (Ram Through, Thing Swing, HULK SMASH!, Epic Fight), Heroic Intervention vs wipes; tutors take Caltrops first. Not modelled: World War Hulk, Gamma Grotesque power-up, Gifts Ungiven, Moonmist, Last March, Leader, Doc Samson, Giant-Man."
   ],
   "modules_todo": [
     "gandalf",
     "crystal/fantastic-four",
-    "avatar-aang",
+    "avatar-aang (now over-rated: see results)",
     "nick-fury",
     "teval",
     "scarab-god",
-    "bruce-banner-hulk (Caltrops)",
     "tom-bombadil (sagas)",
-    "doom decks",
-    "lawyer (Approach/Insurrection, pillow fort)",
     "+ whatever a first full run shows is misplayed"
   ],
   "limits": "Solitaire-grade AI: no politics beyond ganging up on the leader, no full stack (counters and listed responses only), opponents' hands are not tracked. Text the parser doesn't read does nothing, so engine decks without a module are under-rated and vanilla-stat precons over-rated. About 1 in 6 pods hits the 20-round cap (reported as timeouts).",
@@ -36,5 +37,15 @@
   "results_2026-12-05": {
     "jace-multiverse-reforged": "4-player pods vs random vault decks, 3000 each: main 65.8% (avg win round 12.4); Top 14 swaps 75.9% (12.8). Inflated: the rest of the field has no modules yet; trust the +10 difference more than the level."
   },
-  "parser": "'enters or attacks' triggers now fire on attack too"
+  "parser": "'enters or attacks' triggers now fire on attack too. Dec 5: double-faced cards use the front face's power/toughness/loyalty and keywords (before, '1 // 8' read as 0 and the commander died on entering: Bruce Banner, Avatar Aang and every other transform/MDFC creature).",
+  "results_2026-12-05b": {
+    "note": "4-player pods vs random vault decks, 1500 each, after the lawyer/doom/hulk modules. Before -> after (before = same field, no module).",
+    "lawyer-kynaios-tiro": "19.1% -> 44.7% (avg win round 13.9)",
+    "doctor-doom": "5.0% -> 54.5% (10.9)",
+    "doom-unrivaled": "11.9% -> 71.0% (7.0); wins mostly by tutor into Consultation/Pact with Doom untapped",
+    "bruce-banner-hulk": "18.0% -> 30.6% (13.2); Sleeve Tonight 29.0%. Bruce flips in ~28% of games; every 3+ combat Caltrops loop won",
+    "jace-multiverse-reforged": "main 65.8% -> 57.6% now that the field has more modules",
+    "avatar-aang": "12.2% -> 73.0% from the double-faced fix alone (Aang used to die on entering); no module yet, so treat as over-rated",
+    "whole vault pods (2000)": "top: avatar-aang 78, doom-unrivaled 71, doctor-doom 58, quintorius 52, jace 49, fdc-angels 43, lawyer 42; 0 crashes, 121 timeouts. Not a ranking to publish until the remaining modules are in."
+  }
 }
