@@ -23,6 +23,7 @@ Player flags modules can set (dicts are keyed by card name or perm id so several
     atk_tax {key: fn(g, defender) -> int}   mana each creature pays to attack this player (Ghostly Prison)
     opp_tax {key: fn(g, caster, card) -> int}  extra generic cost for opponents' spells (Grand Arbiter)
     discount {key: fn(g, p, card) -> int}  cheaper spells for this player
+    cost_fn  {key: fn(g, p, card, cost) -> cost}  rewrite this player's costs (colored reductions)
     spell_cap_all  int                      Rule of Law: every player may cast this many spells per turn
     draw_cap_opp   int                      Narset: opponents draw at most this many cards per turn
     focus          Player                   send this turn's attackers at that player (Insurrection)
@@ -208,9 +209,10 @@ class Player:
                     extra += fn(self.g, self, c)
             for fn in self.flags.get("discount", {}).values():
                 extra -= fn(self.g, self, c)
-        if not extra:
-            return c.cost
-        return dict(c.cost, gen=max(0, c.cost["gen"] + extra))
+        cost = c.cost if not extra else dict(c.cost, gen=max(0, c.cost["gen"] + extra))
+        for fn in self.flags.get("cost_fn", {}).values():  # may also remove colored pips (Aang, Master of Elements)
+            cost = fn(self.g, self, c, cost)
+        return cost
 
     def attack_tax(self):
         return sum(fn(self.g, self) for fn in self.flags.get("atk_tax", {}).values())

@@ -238,7 +238,9 @@ def card(name, ident="WUBRG"):
     face = r["type_line"].split(" // ")[0]
     main, _, sub = face.partition(" — ")
     types = set(main.split()) - {"Legendary", "Basic", "Snow", "World", "Tribal", "Kindred"}
-    text = r["oracle_text"].split("\n//\n")[0] if r["oracle_text"] else ""
+    text = r["oracle_text"] or ""
+    if " // " in r["type_line"]:  # front face only: the back face's text joins with " // " (Dec 5 fix)
+        text = text.split(" // ")[0].split("\n//\n")[0]
     cost = parse_cost(r["mana_cost"].split(" // ")[0])
     c = Card(name=r["name"].split(" // ")[0], cost=cost, cmc=int(float(r["cmc"] or 0)), types=types,
              subtypes=set(sub.split()), power=_int(_front(r["power"])), toughness=_int(_front(r["toughness"])),
