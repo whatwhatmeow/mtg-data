@@ -9,6 +9,10 @@
 
 A deck's own simulator only needs a `Game` class and `play(deck, profile, rng)` that returns the turn it won.
 
+## Arena (deck vs deck)
+
+`sim/arena/` plays whole Commander games between vault decks (1v1 or 4-player pods), with every player's deck parsed from Oracle text and decks with unusual engines getting a hand-written module in `sim/arena/modules/`. See `sim/arena/ABOUT.json` for commands, what's modelled and the module to-do list.
+
 ## Deck-specific engines
 
 The engines written so far live in `sim/vault/<id>/`, unpacked from the vault's `tools` collection by `tools/import_vault_export.py` (last import: Nov 16, 2026). Each folder has an `ABOUT.json` with how to run it, what it models and what it doesn't.

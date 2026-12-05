@@ -1,0 +1,22 @@
+{
+  "name": "Arena: vault deck vs vault deck",
+  "updated": "2026-12-05",
+  "run": [
+    "python sim/arena/run.py one <deckA> <deckB> [<deckC> <deckD>] [seed]   # one logged game",
+    "python sim/arena/run.py field <deck>[@version] [n] [--1v1]             # one deck vs random pods from the rest of the vault",
+    "python sim/arena/run.py compare <deck> main '<version label>' ... [n]  # versions of a deck vs the same field and seeds",
+    "python sim/arena/run.py pods [n]                                       # random 4-player pods, whole vault",
+    "python sim/arena/run.py 1v1 [n]                                        # every pairing"
+  ],
+  "files": {
+    "cards.py": "Oracle text -> Card (cost, types, stats, keywords, mana production, parsed effects)",
+    "engine.py": "Game: turns, mana with colors, casting, counters, removal, wipes, combat with blocks/first strike/trample/deathtouch/lifelink/toxic, commander tax and damage, monarch, planeswalkers and attacks on them; AI for all players; HOOKS for hand-written cards",
+    "modules/": "one file per deck engine; each registers hooks by card name, so a card's logic works in every deck that runs it",
+    "run.py": "CLI and multiprocessing"
+  },
+  "models": "Parsed generically: lands (colors, enters tapped), rocks/dorks/signets/treasure, land ramp, draw, tokens, targeted removal (destroy/exile/damage/bounce/tuck), wipes (incl. X>=5 Martial Coup style), counterspells, drain, lifegain, tutors, reanimation, anthems, team pumps, protection instants, monarch, generic planeswalker +/- abilities.",
+  "modules_done": ["jace (Jace, Multiverse Architect polymorph deck)"],
+  "modules_todo": ["gandalf", "crystal/fantastic-four", "avatar-aang", "nick-fury", "teval", "scarab-god", "bruce-banner-hulk (Caltrops)", "tom-bombadil (sagas)", "doom decks", "lawyer (Approach/Insurrection, pillow fort)", "+ whatever a first full run shows is misplayed"],
+  "limits": "Solitaire-grade AI: no politics beyond ganging up on the leader, no full stack (counters and listed responses only), opponents' hands are not tracked. Text the parser doesn't read does nothing, so engine decks without a module are under-rated and vanilla-stat precons over-rated. About 1 in 6 pods hits the 20-round cap (reported as timeouts).",
+  "history": "Rebuilt Dec 5 2026; the Dec 4 arena (results in the Vault Arena dashboard) was never pushed and was lost with its session."
+}

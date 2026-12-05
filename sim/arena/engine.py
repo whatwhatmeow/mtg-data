@@ -1,0 +1,1105 @@
+"""Arena game engine: 1v1 or multiplayer Commander games between vault decks.
+
+Everything runs through Game. Card-specific behaviour the parser can't read lives in deck modules
+(sim/arena/modules/*.py) that register hooks in HOOKS by card name:
+
+    HOOKS["Mass Polymorph"] = dict(cast=fn, value=fn, ...)
+
+Hook names (all optional, all take (g, p, ...)):
+    cast(g, p, card, x)            -> replaces the card's parsed spell/ETB effects when it resolves
+    etb(g, p, perm)                -> extra ETB behaviour for a permanent (after parsed effects)
+    attack(g, p, perm)             -> extra attack trigger
+    upkeep(g, p, perm) / end(g, p, perm)
+    landfall(g, p, perm)
+    pw(g, p, perm)                 -> planeswalker turn: choose and use an ability (replaces generic)
+    activate(g, p, perm)           -> use an activated ability in main phase (return True if used)
+    want(g, p, card)               -> AI priority score to cast this card now (None = use default)
+    respond(g, p, event, info)     -> instant-speed response to a game event ('wipe' for now)
+    leaves(g, p, perm)             -> when it leaves the battlefield
+    static(g, p, perm)             -> called once on entering to set player flags
+"""
+import random
+from dataclasses import dataclass, field
+
+from cards import card, COLORS
+
+HOOKS = {}
+MAX_ROUNDS = 20
+COMMANDER_DMG = 21
+
+
+@dataclass(eq=False)
+class Perm:
+    card: object
+    owner: object
+    ctrl: object
+    token: bool = False
+    tapped: bool = False
+    sick: bool = True
+    power: int = 0
+    tough: int = 0
+    counters: int = 0
+    loyalty: int = 0
+    dmg: int = 0
+    kw: set = field(default_factory=set)
+    goaded_by: object = None
+    eot_pump: tuple = (0, 0)
+    indestructible_eot: bool = False
+    is_commander: bool = False
+    tags: dict = field(default_factory=dict)
+    name: str = ""
+
+    @property
+    def creature(self):
+        return "Creature" in self.card.types and not self.tags.get("not_creature")
+
+    @property
+    def P(self):
+        return max(0, self.power + self.counters + self.eot_pump[0] + self.ctrl.anthem[0])
+
+    @property
+    def T(self):
+        return self.tough + self.counters + self.eot_pump[1] + self.ctrl.anthem[1]
+
+    @property
+    def indestructible(self):
+        return "indestructible" in self.kw or self.indestructible_eot
+
+    def __repr__(self):
+        return f"{self.name}{'*' if self.token else ''}"
+
+
+class Player:
+    def __init__(self, g, name, cards, commanders, ident):
+        self.g, self.name, self.ident = g, name, ident
+        self.library = [card(n, ident) for n in cards]
+        g.rng.shuffle(self.library)
+        self.cmdrs = [card(n, ident) for n in commanders]
+        self.cmd_zone = list(self.cmdrs)
+        self.tax = {c.name: 0 for c in self.cmdrs}
+        self.hand, self.gy, self.exile, self.bf = [], [], [], []
+        self.life, self.poison, self.cdmg = 40, 0, {}
+        self.lost = False
+        self.land_played = False
+        self.anthem = [0, 0]
+        self.flags = {}
+        self.life_lost_turn = 0
+        self.gained_turn = 0
+        self.spells_this_turn = 0
+        self.mana_bonus = 0
+
+    def __repr__(self):
+        return self.name
+
+    # --- board helpers ---
+    def creatures(self):
+        return [x for x in self.bf if x.creature]
+
+    def lands(self):
+        return [x for x in self.bf if x.card.land]
+
+    def opponents(self):
+        return [q for q in self.g.players if q is not self and not q.lost]
+
+    def board_value(self):
+        return sum(self.g.threat(x) for x in self.bf if not x.card.land)
+
+    # --- mana ---
+    def sources(self):
+        out = []
+        for x in self.bf:
+            if x.tapped:
+                continue
+            c = x.card
+            if c.land:
+                cols = c.produces
+                if self.flags.get("lantern"):
+                    cols = tuple(self.ident) or cols
+                out.append((x, cols, 1))
+            elif c.produces and not (x.creature and x.sick):
+                out.append((x, c.produces, c.mana_amt))
+        return out
+
+    def mana_available(self):
+        return sum(a for _, _, a in self.sources()) + self.mana_bonus
+
+    def _plan(self, cost, x=0):
+        srcs = sorted(self.sources(), key=lambda s: (len(s[1]), s[2]))
+        used, pips = [], []
+        for col in COLORS:
+            pips += [col] * cost.get(col, 0)
+        pips.sort(key=lambda col: sum(col in s[1] for s in srcs))
+        bonus = self.mana_bonus
+        for col in pips:
+            pick = next((s for s in srcs if s not in used and col in s[1]), None)
+            if pick is None:
+                if bonus:
+                    bonus -= 1
+                    continue
+                return None
+            used.append(pick)
+        gen = cost["gen"] + x
+        extra = sum(s[2] - 1 for s in used)  # Sol Ring used for a pip still gives its 2nd mana
+        gen -= extra
+        rest = sorted((s for s in srcs if s not in used), key=lambda s: (-s[2] if s[1] == ("C",) else 0, len(s[1])))
+        for s in rest:
+            if gen <= 0:
+                break
+            used.append(s)
+            gen -= s[2]
+        if gen > 0:
+            if bonus >= gen:
+                bonus -= gen
+                gen = 0
+            else:
+                return None
+        return used, bonus
+
+    def can_pay(self, cost, x=0):
+        return self._plan(cost, x) is not None
+
+    def pay(self, cost, x=0):
+        plan = self._plan(cost, x)
+        if plan is None:
+            return False
+        used, bonus = plan
+        for s in used:
+            s[0].tapped = True
+            if s[0].name == "Treasure" and s[0] in self.bf:
+                self.bf.remove(s[0])
+        self.mana_bonus = bonus
+        return True
+
+    def max_x(self, cost):
+        x = 0
+        while self.can_pay(cost, x + 1):
+            x += 1
+        return x
+
+    def total_cost(self, c):
+        if c in self.cmdrs:
+            return dict(c.cost, gen=c.cost["gen"] + self.tax[c.name])
+        return c.cost
+
+
+class Game:
+    def __init__(self, decks, seed=0, log=False):
+        """decks = list of (label, card names, commander names, color identity)"""
+        self.rng = random.Random(seed)
+        self.log_on = log
+        self.lines = []
+        self.players = [Player(self, *d) for d in decks]
+        self.rng.shuffle(self.players)
+        self.turn = 0
+        self.round = 0
+        self.active = None
+        self.monarch = None
+        self.delayed = []  # (when, player, fn) when in ('end',) for the current turn
+        self.winner = None
+        for p in self.players:
+            for _ in range(7):
+                self.draw(p)
+            self.mulligan(p)
+
+    # ---------- utilities ----------
+    def log(self, *a):
+        if self.log_on:
+            self.lines.append(f"[R{self.round} {self.active}] " + " ".join(str(x) for x in a))
+
+    def hook(self, name, what):
+        h = HOOKS.get(name)
+        return h.get(what) if h else None
+
+    def mulligan(self, p):
+        lands = sum(c.land for c in p.hand)
+        if lands < 2 or lands > 5:
+            p.library += p.hand
+            p.hand = []
+            self.rng.shuffle(p.library)
+            for _ in range(7):
+                self.draw(p)
+            lands = sorted(p.hand, key=lambda c: (c.land, c.cmc), reverse=True)
+            p.library.append(lands[-1])  # free first mulligan in multiplayer is common; bottom 1 anyway
+            p.hand.remove(lands[-1])
+
+    def draw(self, p, n=1):
+        for _ in range(n):
+            if not p.library:
+                if not p.flags.get("cant_lose"):
+                    self.lose(p, "decked")
+                return
+            p.hand.append(p.library.pop())
+
+    def alive(self):
+        return [p for p in self.players if not p.lost]
+
+    def lose(self, p, why):
+        if p.lost or p.flags.get("cant_lose"):
+            return
+        p.lost = True
+        self.log(f"{p} LOSES ({why})")
+        for x in list(p.bf):
+            p.bf.remove(x)
+        for q in self.players:
+            for x in list(q.bf):
+                if x.owner is p:
+                    q.bf.remove(x)
+        if self.monarch is p:
+            self.monarch = self.active if self.active is not p else None
+        a = self.alive()
+        if len(a) == 1:
+            self.winner = a[0]
+
+    def check(self):
+        for p in self.alive():
+            if p.life <= 0 or p.poison >= 10 or any(v >= COMMANDER_DMG for v in p.cdmg.values()):
+                if p.flags.get("cant_lose"):
+                    continue
+                self.lose(p, "life" if p.life <= 0 else "poison" if p.poison >= 10 else "commander damage")
+        for p in self.alive():
+            for x in list(p.bf):
+                if x.creature and x.T <= 0:
+                    self.leave(x, "gy")
+                elif x.creature and x.dmg >= x.T and not x.indestructible:
+                    self.leave(x, "gy")
+                elif "Planeswalker" in x.card.types and x.loyalty <= 0:
+                    self.leave(x, "gy")
+
+    def lose_life(self, p, n, src=None):
+        if n <= 0 or p.lost:
+            return
+        if p.flags.get("phased"):
+            return
+        p.life -= n
+        p.life_lost_turn += n
+
+    def gain(self, p, n):
+        if n <= 0 or any(q.flags.get("no_gain") for q in p.opponents()):
+            return
+        p.life += n
+        p.gained_turn += n
+        for x in p.bf:
+            f = self.hook(x.name, "gain")
+            if f:
+                f(self, p, x, n)
+
+    # ---------- value / threat ----------
+    def threat(self, x):
+        c = x.card
+        v = 0.0
+        if x.creature:
+            v = x.P * 1.0 + x.T * 0.4 + 2 * ("flying" in x.kw) + 1.5 * ("double strike" in x.kw) + 1.0 * ("trample" in x.kw)
+            v += 1.5 * ("indestructible" in x.kw) + (0.5 * c.cmc if not x.token else 0)
+            if c.effects:
+                v += 2
+        elif "Planeswalker" in c.types:
+            v = 3 + c.cmc + x.loyalty * 0.5
+        elif c.land:
+            v = 0.2
+        else:
+            v = 0.8 * c.cmc + (2 if c.effects or HOOKS.get(c.name) else 0)
+            if c.produces:
+                v = 1.0 + 0.5 * c.mana_amt
+        if x.is_commander:
+            v += 4
+        v += x.tags.get("threat", 0)
+        return v
+
+    def leader(self, p):
+        """The opponent p considers most dangerous."""
+        opps = p.opponents()
+        if not opps:
+            return None
+        return max(opps, key=lambda q: q.board_value() + q.life * 0.1 - q.poison + (5 if self.monarch is q else 0))
+
+    # ---------- zones ----------
+    def enter(self, p, c, token=False, tapped=False, owner=None, from_cast=True):
+        x = Perm(card=c, owner=owner or p, ctrl=p, token=token, tapped=tapped, power=c.power, tough=c.toughness,
+                 loyalty=c.loyalty, kw=set(c.kw), name=c.name)
+        x.is_commander = c in (owner or p).cmdrs and not token
+        if "haste" in x.kw:
+            x.sick = False
+        p.bf.append(x)
+        if c.land:
+            if c.tapped_land == 1 or (c.tapped_land == 2 and len(p.lands()) <= 3):
+                x.tapped = True
+            for y in list(p.bf):
+                for e in y.card.effects:
+                    if e.trigger == "landfall":
+                        self.effect(p, e, y)
+                f = self.hook(y.name, "landfall")
+                if f:
+                    f(self, p, y, x)
+            return x
+        if c.name.startswith("Chromatic Lantern"):
+            p.flags["lantern"] = True
+        for e in c.effects:
+            if e.trigger == "static" and e.kind == "anthem":
+                p.anthem[0] += e.p["p"]
+                p.anthem[1] += e.p["t"]
+        f = self.hook(c.name, "static")
+        if f:
+            f(self, p, x)
+        if not token:
+            for e in c.effects:
+                if e.trigger == "etb":
+                    self.effect(p, e, x)
+            f = self.hook(c.name, "etb")
+            if f:
+                f(self, p, x)
+        self.check()
+        return x
+
+    def token(self, p, name, pw, tg, kw=(), n=1, tapped=False, types=("Creature",)):
+        made = []
+        for _ in range(n):
+            c = _token_card(name, pw, tg, kw, types)
+            x = self.enter(p, c, token=True, tapped=tapped)
+            made.append(x)
+        for y in list(p.bf):
+            f = self.hook(y.name, "token")
+            if f:
+                f(self, p, y, len(made))
+        return made
+
+    def leave(self, x, to="gy"):
+        p = x.ctrl
+        if x not in p.bf:
+            return
+        p.bf.remove(x)
+        for e in x.card.effects:
+            if e.trigger == "static" and e.kind == "anthem":
+                p.anthem[0] -= e.p["p"]
+                p.anthem[1] -= e.p["t"]
+        f = self.hook(x.name, "leaves")
+        if f:
+            f(self, p, x, to)
+        if x.token:
+            return
+        o = x.owner
+        if x.is_commander and to in ("gy", "exile", "hand", "library"):
+            o.cmd_zone.append(x.card)
+            o.tax[x.card.name] += 2
+            self.log(f"{x} -> command zone")
+        elif to == "gy":
+            o.gy.append(x.card)
+            if x.creature:
+                for y in list(p.bf):
+                    f = self.hook(y.name, "dies")
+                    if f:
+                        f(self, p, y, x)
+        elif to == "exile":
+            o.exile.append(x.card)
+        elif to == "hand":
+            o.hand.append(x.card)
+        elif to == "library":
+            o.library.insert(0, x.card)
+
+    def destroy(self, x):
+        if x.indestructible:
+            return False
+        self.leave(x, "gy")
+        return True
+
+    # ---------- effects ----------
+    def effect(self, p, e, src=None, x=0):
+        k, q = e.kind, e.p
+        n = q.get("n", 1)
+        if n == "X":
+            n = x
+        if k == "draw":
+            self.draw(p, n)
+        elif k == "tokens":
+            pw = x if q["pw"] in ("x", "X") else int(q["pw"])
+            tg = x if q["tg"] in ("x", "X") else int(q["tg"])
+            if n > 0:
+                self.token(p, "Token", pw, tg, q.get("kw", ()), n, q.get("tapped", False))
+        elif k == "treasure":
+            for _ in range(n):
+                self.enter(p, _treasure(), token=True)
+        elif k == "drain":
+            for o in p.opponents():
+                self.lose_life(o, n)
+        elif k == "gain":
+            self.gain(p, n)
+        elif k == "ramp":
+            for _ in range(n):
+                land = next((c for c in reversed(p.library) if c.land and "Basic" in str(c.types | c.subtypes) or
+                             c.name in ("Plains", "Island", "Swamp", "Mountain", "Forest", "Wastes")), None)
+                if land:
+                    p.library.remove(land)
+                    y = self.enter(p, land)
+                    y.tapped = q.get("tapped", True)
+            self.rng.shuffle(p.library)
+        elif k == "tutor":
+            best = max(p.library, key=lambda c: (not c.land, c.cmc if c.cmc <= p.mana_available() + 2 else 0), default=None)
+            if best:
+                p.library.remove(best)
+                p.hand.append(best)
+                self.rng.shuffle(p.library)
+        elif k == "reanimate":
+            cr = [c for c in p.gy if "Creature" in c.types]
+            if cr:
+                c = max(cr, key=lambda c: c.cmc)
+                p.gy.remove(c)
+                self.enter(p, c)
+        elif k == "monarch":
+            self.monarch = p
+        elif k == "pump":
+            for y in p.creatures():
+                y.eot_pump = (y.eot_pump[0] + q["p"], y.eot_pump[1] + q["t"])
+        elif k == "protect":
+            for y in p.creatures():
+                y.indestructible_eot = True
+        elif k == "removal":
+            self.do_removal(p, q, x)
+        elif k == "wipe":
+            if q.get("x5") and x < 5:
+                return
+            self.do_wipe(p, q, src)
+
+    def removal_targets(self, p, q, x=0):
+        what = q.get("what", "creature")
+        out = []
+        for o in p.opponents():
+            if o.flags.get("phased"):
+                continue
+            for y in o.bf:
+                c = y.card
+                if c.land:
+                    continue
+                if what == "creature" and not y.creature:
+                    continue
+                if what == "creature or planeswalker" and not (y.creature or "Planeswalker" in c.types):
+                    continue
+                if what in ("artifact", "enchantment") and what.capitalize() not in c.types:
+                    continue
+                if what == "artifact or enchantment" and not ({"Artifact", "Enchantment"} & c.types):
+                    continue
+                if what == "planeswalker" and "Planeswalker" not in c.types:
+                    continue
+                if "hexproof" in y.kw or "shroud" in y.kw:
+                    continue
+                mv = q.get("mv")
+                if mv and ((mv[1] == "greater" and c.cmc < mv[0]) or (mv[1] == "less" and c.cmc > mv[0])):
+                    continue
+                if q.get("mode") == "damage":
+                    d = x if q.get("dmg") == "X" else q.get("dmg", 0)
+                    if y.indestructible or y.T - y.dmg > d:
+                        continue
+                if q.get("mode") == "destroy" and y.indestructible:
+                    continue
+                if y.tags.get("pro_removal"):
+                    continue
+                out.append(y)
+        return out
+
+    def best_target(self, p, cands):
+        if not cands:
+            return None
+        lead = self.leader(p)
+        return max(cands, key=lambda y: self.threat(y) * (1.25 if y.ctrl is lead else 1.0) + (3 if y.ctrl is self.active and y.creature and y.ctrl is not p else 0))
+
+    def do_removal(self, p, q, x=0):
+        t = self.best_target(p, self.removal_targets(p, q, x))
+        if not t:
+            return None
+        mode = q.get("mode")
+        self.log(f"{p} removes {t} ({t.ctrl}) [{mode}]")
+        if mode == "exile":
+            self.leave(t, "exile")
+        elif mode == "bounce":
+            self.leave(t, "hand")
+        elif mode == "tuck":
+            self.leave(t, "library")
+        elif mode == "damage":
+            t.dmg += 99
+            self.check()
+        else:
+            self.destroy(t)
+        return t
+
+    def do_wipe(self, p, q, src=None):
+        what = q.get("what", "creatures")
+        # instant-speed responses (protection spells, Synthetic Destiny, ...)
+        for o in self.alive():
+            self.respond(o, "wipe", dict(by=p, q=q))
+        victims = []
+        for o in self.alive():
+            if o.flags.get("phased"):
+                continue
+            for y in list(o.bf):
+                if y.card.land:
+                    continue
+                if what == "creatures" and not y.creature:
+                    continue
+                if q.get("other") and src is not None and y is src:
+                    continue
+                if q.get("other") and y.ctrl is p and y.token and y.tags.get("fresh"):
+                    continue
+                victims.append(y)
+        self.log(f"{p} WIPES {len(victims)} permanents")
+        for y in victims:
+            if q.get("mode") == "exile":
+                self.leave(y, "exile")
+            else:
+                self.destroy(y)
+        self.check()
+
+    def respond(self, o, event, info):
+        for c in list(o.hand):
+            f = self.hook(c.name, "respond")
+            if f and f(self, o, event, info, c):
+                return
+        if event == "wipe" and info["by"] is not o:
+            mine = sum(self.threat(y) for y in o.creatures())
+            if mine < 8:
+                return
+            for c in list(o.hand):
+                if "Instant" in c.types and any(e.kind == "protect" for e in c.effects) and not self.hook(c.name, "cast"):
+                    free = "without paying its mana cost" in c.text and any(y.is_commander for y in o.bf)
+                    if free or o.pay(o.total_cost(c)):
+                        o.hand.remove(c)
+                        o.gy.append(c)
+                        self.log(f"{o} responds with {c.name}")
+                        for e in c.effects:
+                            if e.kind == "protect":
+                                self.effect(o, e)
+                        return
+
+    # ---------- casting ----------
+    def counter_check(self, p, c):
+        """Opponents may counter a spell that matters."""
+        if "can't be countered" in c.text:
+            return False
+        imp = c.cmc + (5 if any(e.kind == "wipe" for e in c.effects) else 0) + (4 if c in p.cmdrs else 0) + c.__dict__.get("imp", 0)
+        if imp < 5:
+            return False
+        for o in p.opponents():
+            for k in o.hand:
+                for e in k.effects:
+                    if e.kind == "counter" and e.trigger == "cast":
+                        only = e.p.get("only")
+                        if only == "noncreature" and "Creature" in c.types:
+                            continue
+                        if only == "creature" and "Creature" not in c.types:
+                            continue
+                        if only in ("instant", "sorcery") and only.capitalize() not in c.types:
+                            continue
+                        if o.pay(o.total_cost(k)):
+                            o.hand.remove(k)
+                            o.gy.append(k)
+                            self.log(f"{o} counters {c.name} with {k.name}")
+                            return True
+        return False
+
+    def cast(self, p, c, x=0, free=False, from_zone="hand"):
+        if not free:
+            if not p.pay(p.total_cost(c), x):
+                return False
+        if from_zone == "hand":
+            p.hand.remove(c)
+        elif from_zone == "cmd":
+            p.cmd_zone.remove(c)
+            p.tax[c.name] += 0
+        p.spells_this_turn += 1
+        self.log(f"{p} casts {c.name}" + (f" X={x}" if x else ""))
+        # cast triggers
+        if "Creature" not in c.types:
+            for y in list(p.bf):
+                for e in y.card.effects:
+                    if e.trigger == "spellcast":
+                        if e.kind == "tokens":
+                            self.token(p, "Shark", c.cmc, c.cmc, {"flying"}) if y.name == "Shark Typhoon" else self.effect(p, e, y)
+                        else:
+                            self.effect(p, e, y)
+                f = self.hook(y.name, "spellcast")
+                if f:
+                    f(self, p, y, c)
+        if self.counter_check(p, c):
+            if from_zone == "cmd":
+                p.cmd_zone.append(c)
+                p.tax[c.name] += 2
+            else:
+                p.gy.append(c)
+            return True
+        self.resolve(p, c, x)
+        return True
+
+    def resolve(self, p, c, x=0):
+        f = self.hook(c.name, "cast")
+        if c.permanent:
+            if f and f(self, p, c, x) is False:
+                pass
+            elif not f:
+                self.enter(p, c)
+        else:
+            if f:
+                f(self, p, c, x)
+            else:
+                for e in c.effects:
+                    if e.trigger == "cast":
+                        self.effect(p, e, None, x)
+            p.gy.append(c)
+        if c in p.cmdrs:
+            p.tax[c.name] += 2
+        self.check()
+
+    # ---------- AI: what to cast ----------
+    def want(self, p, c):
+        f = self.hook(c.name, "want")
+        if f:
+            v = f(self, p, c)
+            if v is not None:
+                return v
+        t = self.turn_of(p)
+        kinds = {e.kind for e in c.effects if e.trigger in ("cast", "etb", "static", "act", "upkeep", "end", "spellcast", "attack", "landfall", "pw")}
+        if c.produces and not c.land:
+            return 9 if t <= 6 else 2
+        if "ramp" in kinds and "Creature" not in c.types:
+            return 8.5 if t <= 6 else 1.5
+        if "Instant" in c.types and kinds & {"counter", "protect"}:
+            return -1  # held for responses
+        if "wipe" in kinds:
+            opp = max((sum(self.threat(y) for y in o.creatures()) for o in p.opponents()), default=0)
+            mine = sum(self.threat(y) for y in p.creatures())
+            if c.cost["X"] and "tokens" in kinds:
+                return 6 if opp >= mine + 8 else (4 if p.max_x(c.cost) >= 3 else -1)
+            return 7 if opp >= 14 and opp >= mine * 1.7 + 4 else -1
+        if "removal" in kinds and not c.permanent:
+            q = next(e.p for e in c.effects if e.kind == "removal")
+            t_ = self.best_target(p, self.removal_targets(p, q, p.max_x(c.cost)))
+            if not t_:
+                return -1
+            v = self.threat(t_)
+            if "Instant" in c.types and v < 7:
+                return -1  # keep instant removal for something big / end of turn
+            return 3 + v * 0.5
+        if c.cost["X"]:
+            mx = p.max_x(c.cost)
+            return -1 if mx < 3 else 2 + mx * 0.6
+        v = 3 + c.cmc * 0.6
+        if "Creature" in c.types:
+            v += 0.5
+        if "draw" in kinds:
+            v += 1 if len(p.hand) < 4 else 0
+        if "Instant" in c.types and not kinds:
+            return -1
+        return v
+
+    def turn_of(self, p):
+        return self.round
+
+    def main_phase(self, p):
+        # land
+        lands = [c for c in p.hand if c.land]
+        if lands and not p.land_played:
+            need = {col for c in p.hand if not c.land for col in COLORS if c.cost.get(col)}
+            have = {col for x in p.lands() for col in x.card.produces}
+            lands.sort(key=lambda c: (len(set(c.produces) & (need - have)), c.tapped_land == 0, len(c.produces)), reverse=True)
+            c = lands[0]
+            p.hand.remove(c)
+            p.land_played = True
+            self.enter(p, c)
+            if self.winner:
+                return
+        for _ in range(30):
+            if p.lost or self.winner:
+                return
+            opts = []
+            for c in p.hand:
+                if c.land:
+                    continue
+                x = p.max_x(c.cost) if c.cost["X"] else 0
+                if c.cost["X"] and x < 1:
+                    continue
+                if p.can_pay(p.total_cost(c), x):
+                    opts.append((self.want(p, c), c, x, "hand"))
+            for c in p.cmd_zone:
+                if p.can_pay(p.total_cost(c)):
+                    f = self.hook(c.name, "want")
+                    v = f(self, p, c) if f else None
+                    opts.append((v if v is not None else 8 + c.cmc * 0.3, c, 0, "cmd"))
+            opts = [o for o in opts if o[0] > 0]
+            if not opts:
+                break
+            opts.sort(key=lambda o: o[0], reverse=True)
+            v, c, x, z = opts[0]
+            if not self.cast(p, c, x, from_zone=z):
+                break
+        # planeswalkers and activated abilities
+        for y in list(p.bf):
+            if p.lost or self.winner:
+                return
+            if y not in p.bf:
+                continue
+            if "Planeswalker" in y.card.types and not y.tags.get("used"):
+                y.tags["used"] = True
+                f = self.hook(y.name, "pw")
+                if f:
+                    f(self, p, y)
+                else:
+                    self.generic_pw(p, y)
+        for _ in range(3):
+            used = False
+            for y in list(p.bf):
+                if y not in p.bf or y.tapped:
+                    continue
+                f = self.hook(y.name, "activate")
+                if f:
+                    used |= bool(f(self, p, y))
+                    continue
+                for e in y.card.effects:
+                    if e.trigger != "act" or e.kind in ("mana",) or e.p.get("sac"):
+                        continue
+                    if e.kind not in ("draw", "tokens", "drain", "treasure"):
+                        continue
+                    if e.p.get("tap") and (y.tapped or (y.creature and y.sick)):
+                        continue
+                    if y.creature and e.p.get("tap") and y.P >= 3:
+                        continue
+                    if p.can_pay(e.p["cost"]) and p.mana_available() - (e.p["cost"]["gen"] + 1) >= self.reserve(p):
+                        p.pay(e.p["cost"])
+                        if e.p.get("tap"):
+                            y.tapped = True
+                        self.effect(p, e, y)
+                        used = True
+                        break
+            if not used:
+                break
+
+    def reserve(self, p):
+        """Mana to keep up for held instants."""
+        costs = [c.cmc for c in p.hand if "Instant" in c.types and any(e.kind in ("counter", "protect", "removal") for e in c.effects)]
+        return min(costs) if costs else 0
+
+    def generic_pw(self, p, y):
+        abil = [e for e in y.card.effects if e.trigger == "pw"]
+        if not abil:
+            return
+        plus = [e for e in abil if e.p["loy"] >= 0]
+        minus = [e for e in abil if e.p["loy"] < 0 and y.loyalty + e.p["loy"] > 0]
+        pick = None
+        for e in minus:
+            if e.kind == "wipe":
+                opp = sum(self.threat(z) for o in p.opponents() for z in o.creatures() if z.P >= 4)
+                if opp >= 12:
+                    pick = e
+            if e.kind == "removal" and self.removal_targets(p, e.p):
+                if self.threat(self.best_target(p, self.removal_targets(p, e.p))) >= 8:
+                    pick = e
+        if pick is None and plus:
+            pick = plus[0]
+        if pick is None:
+            return
+        y.loyalty += pick.p["loy"]
+        self.log(f"{p} uses {y} {pick.p['loy']:+d} ({pick.kind})")
+        for e in abil:
+            if e.p["loy"] == pick.p["loy"]:
+                self.effect(p, e, y)
+        self.check()
+
+    # ---------- combat ----------
+    def combat(self, p):
+        opps = [o for o in p.opponents() if not o.flags.get("phased")]
+        if not opps:
+            return
+        atk = [y for y in p.creatures() if not y.tapped and not y.sick and "defender" not in y.kw and not y.tags.get("cant_attack")]
+        if not atk:
+            return
+        lead = self.leader(p)
+        # how much to hold back: keep blockers if very low on life
+        threat_in = max((sum(z.P for z in o.creatures()) for o in opps), default=0)
+        # keep back up to two good blockers when the board could kill us, unless someone is in lethal range
+        total = sum(y.P for y in atk)
+        lethal_somewhere = any(o.life <= total - sum(b.T for b in o.creatures() if not b.tapped) // 2 for o in opps)
+        keep = set()
+        if p.life <= threat_in * 1.2 and not lethal_somewhere:
+            for y in sorted(atk, key=lambda z: -(z.T + z.P * 0.5))[:min(2, len(atk) - 1)]:
+                if "vigilance" not in y.kw and y.goaded_by is None:
+                    keep.add(y)
+        assign = {}
+        for y in sorted(atk, key=lambda z: -z.P):
+            if y.P <= 0 and not y.tags.get("attack_value"):
+                continue
+            if y in keep:
+                continue
+            targets = [o for o in opps if not (y.goaded_by is not None and o is y.goaded_by and len(opps) > 1)]
+            if not targets:
+                continue
+            best, bs = None, -1e9
+            for o in targets:
+                blockers = [b for b in o.creatures() if not b.tapped and self.can_block(b, y, o)]
+                good_block = any(b.P >= y.T - y.dmg and not y.indestructible for b in blockers) and not ("trample" in y.kw and y.P > 6)
+                outnumber = len(atk) > len(blockers) + 1
+                late = self.round >= 8
+                s = y.P * (1.0 if not good_block else (0.4 if (outnumber or late) else -0.6))
+                if y.goaded_by is not None:
+                    s += 50
+                s += 3 if o is lead else 0
+                s += 6 if o.life <= total else 0
+                s += 2 if self.monarch is o else 0
+                s += y.tags.get("attack_value", 0)
+                if s > bs:
+                    best, bs = o, s
+            if best is not None and (bs > 0.5 or y.goaded_by is not None):
+                assign[y] = best
+        # planeswalker attacks: send enough power at a scary planeswalker
+        for o in opps:
+            for w in [w for w in o.bf if "Planeswalker" in w.card.types]:
+                tax = o.flags.get("pw_tax", 0)
+                if tax and p.mana_available() < tax:
+                    continue
+                if w.is_commander or w.loyalty >= 5 or self.rng.random() < 0.5:
+                    pool = sorted([y for y in assign if assign[y] is o and y.goaded_by is None], key=lambda z: -z.P)
+                    sent = 0
+                    for y in pool:
+                        if sent >= w.loyalty:
+                            break
+                        assign[y] = w
+                        sent += y.P
+                    if sent and tax:
+                        p.pay({"gen": tax, "X": False})
+        if not assign:
+            return
+        for y in assign:
+            if "vigilance" not in y.kw:
+                y.tapped = True
+            self.log(f"{p}: {y} ({y.P}/{y.T}) -> {assign[y]}")
+        for y in list(assign):
+            for e in y.card.effects:
+                if e.trigger == "attack":
+                    self.effect(p, e, y)
+            f = self.hook(y.name, "attack")
+            if f and y in p.bf:
+                f(self, p, y)
+            if p.lost or self.winner:
+                return
+        assign = {y: t for y, t in assign.items() if y in p.bf and (not isinstance(t, Player) or not t.lost)
+                  and (isinstance(t, Player) or t in t.ctrl.bf)}
+        # blocks
+        blocks = {}
+        for o in set(t if isinstance(t, Player) else t.ctrl for t in assign.values()):
+            if o.lost:
+                continue
+            incoming = sorted([y for y, t in assign.items() if (t is o or (not isinstance(t, Player) and t.ctrl is o))], key=lambda z: -z.P)
+            dmg_in = sum(y.P * (2 if "double strike" in y.kw else 1) for y, t in assign.items() if t is o)
+            avail = [b for b in o.creatures() if not b.tapped]
+            for y in incoming:
+                cands = [b for b in avail if self.can_block(b, y, o)]
+                if not cands:
+                    continue
+                kill_safe = [b for b in cands if (b.P >= y.T - y.dmg or "deathtouch" in b.kw) and (b.T > y.P or b.indestructible) and not y.indestructible]
+                safe = [b for b in cands if (b.T > y.P or b.indestructible) and "deathtouch" not in y.kw]
+                trade = [b for b in cands if (b.P >= y.T - y.dmg or "deathtouch" in b.kw) and not y.indestructible and self.threat(b) <= self.threat(y)]
+                pick = None
+                if kill_safe:
+                    pick = min(kill_safe, key=self.threat)
+                elif trade:
+                    pick = min(trade, key=self.threat)
+                elif safe and y.P >= 3:
+                    pick = min(safe, key=self.threat)
+                elif o.life - dmg_in <= 6 or (y.is_commander and o.cdmg.get(id(y), 0) + y.P >= COMMANDER_DMG - 4):
+                    pick = min(cands, key=self.threat)
+                if pick:
+                    blocks[y] = pick
+                    avail.remove(pick)
+                    dmg_in -= y.P
+        # damage: first strike step then regular
+        for step in ("first", "regular"):
+            for y, t in list(assign.items()):
+                if y not in p.bf:
+                    continue
+                fs = "first strike" in y.kw or "double strike" in y.kw
+                if step == "first" and not fs:
+                    continue
+                if step == "regular" and fs and "double strike" not in y.kw:
+                    continue
+                b = blocks.get(y)
+                if b is not None and b in b.ctrl.bf:
+                    self.deal(y, b, y.P)
+                    if "trample" in y.kw:
+                        over = y.P - max(0, b.T - b.dmg)
+                        if over > 0 and isinstance(t, Player):
+                            self.hit_player(p, y, t, over)
+                elif b is None:
+                    if isinstance(t, Player):
+                        self.hit_player(p, y, t, y.P)
+                    elif t in t.ctrl.bf:
+                        t.loyalty -= y.P
+                        self.log(f"{y} hits planeswalker {t} -> {t.loyalty}")
+            for y, b in blocks.items():
+                if b not in b.ctrl.bf or y not in p.bf:
+                    continue
+                bfs = "first strike" in b.kw or "double strike" in b.kw
+                if (step == "first") == bfs or (step == "regular" and "double strike" in b.kw):
+                    self.deal(b, y, b.P)
+            self.check()
+            if self.winner:
+                return
+
+    def can_block(self, b, y, o):
+        if b.tags.get("cant_block"):
+            return False
+        if "flying" in y.kw and not ({"flying", "reach"} & b.kw):
+            return False
+        if y.tags.get("unblockable") or y.ctrl.flags.get("pro_creatures"):
+            return False
+        if "Wall" in b.card.subtypes and False:
+            return True
+        return True
+
+    def deal(self, src, dst, n):
+        if n <= 0:
+            return
+        dst.dmg += n
+        if "deathtouch" in src.kw and not dst.indestructible:
+            dst.dmg = max(dst.dmg, dst.T)
+        if "lifelink" in src.kw:
+            self.gain(src.ctrl, n)
+
+    def hit_player(self, p, y, o, n):
+        if n <= 0 or o.lost:
+            return
+        if o.flags.get("pro_creatures") or o.flags.get("phased"):
+            return
+        self.lose_life(o, n)
+        if "toxic" in y.kw or y.tags.get("toxic"):
+            o.poison += y.tags.get("toxic", 1)
+        if y.is_commander:
+            o.cdmg[id(y.card)] = o.cdmg.get(id(y.card), 0) + n
+        if "lifelink" in y.kw:
+            self.gain(p, n)
+        if self.monarch is o:
+            self.monarch = p
+        for e in y.card.effects:
+            if e.trigger == "hit":
+                self.effect(p, e, y)
+        f = self.hook(y.name, "hit")
+        if f:
+            f(self, p, y, o)
+
+    # ---------- turn ----------
+    def take_turn(self, p):
+        self.active = p
+        p.land_played = False
+        p.spells_this_turn = 0
+        p.mana_bonus = 0
+        for q in self.players:
+            q.life_lost_turn = 0
+            q.gained_turn = 0
+        if p.flags.get("phased"):
+            p.flags.pop("phased")
+        for y in p.bf:
+            y.tapped = False
+            y.sick = False
+            y.tags.pop("used", None)
+            y.tags.pop("fresh", None)
+        # upkeep
+        for y in list(p.bf):
+            if y not in p.bf:
+                continue
+            for e in y.card.effects:
+                if e.trigger == "upkeep":
+                    self.effect(p, e, y)
+            f = self.hook(y.name, "upkeep")
+            if f:
+                f(self, p, y)
+        self.check()
+        if p.lost or self.winner:
+            return
+        if not (self.round == 1 and p is self.players[0] and len(self.players) == 2):
+            self.draw(p)
+        if p.lost or self.winner:
+            return
+        self.main_phase(p)
+        if p.lost or self.winner:
+            return
+        self.combat(p)
+        if p.lost or self.winner:
+            return
+        self.main_phase(p)  # second main: cast what combat freed up
+        if p.lost or self.winner:
+            return
+        self.end_step(p)
+
+    def end_step(self, p):
+        for y in list(p.bf):
+            if y not in p.bf:
+                continue
+            for e in y.card.effects:
+                if e.trigger == "end":
+                    if e.kind == "tokens" and "gained life this turn" in y.card.text and not p.gained_turn:
+                        continue
+                    self.effect(p, e, y)
+            f = self.hook(y.name, "end")
+            if f:
+                f(self, p, y)
+        for q in self.alive():
+            for y in list(q.bf):
+                f = self.hook(y.name, "each_end")
+                if f:
+                    f(self, q, y)
+        for fn in list(self.delayed):
+            self.delayed.remove(fn)
+            fn()
+        if self.monarch is p:
+            self.draw(p)
+        # opponents use held instant removal at end of turn
+        for o in p.opponents():
+            for c in list(o.hand):
+                if "Instant" in c.types and any(e.kind == "removal" for e in c.effects) and not self.hook(c.name, "cast"):
+                    q = next(e.p for e in c.effects if e.kind == "removal")
+                    t = self.best_target(o, self.removal_targets(o, q))
+                    if t and self.threat(t) >= 5 and o.can_pay(c.cost):
+                        self.cast(o, c)
+                        break
+        self.check()
+        # cleanup
+        while len(p.hand) > 7:
+            c = max(p.hand, key=lambda c: (c.land and len(p.lands()) >= 7, c.cmc))
+            p.hand.remove(c)
+            p.gy.append(c)
+            for y in p.bf:
+                f = self.hook(y.name, "discard")
+                if f:
+                    f(self, p, y, c)
+        for q in self.players:
+            for y in q.bf:
+                y.dmg = 0
+                y.eot_pump = (0, 0)
+                y.indestructible_eot = False
+
+    def play(self):
+        while not self.winner and self.round < MAX_ROUNDS:
+            self.round += 1
+            for p in list(self.players):
+                if p.lost:
+                    continue
+                self.take_turn(p)
+                if self.winner:
+                    break
+        return self.winner, self.round
+
+
+def _token_card(name, p, t, kw, types=("Creature",)):
+    key = ("tok", name, p, t, tuple(sorted(kw)), types)
+    c = _tok_cache.get(key)
+    if c is None:
+        from cards import Card
+        c = Card(name=name, cost={"gen": 0, "X": False}, cmc=0, types=set(types), subtypes=set(), power=p, toughness=t, kw=set(kw))
+        _tok_cache[key] = c
+    return c
+
+
+def _treasure():
+    from cards import Card
+    c = _tok_cache.get("treasure")
+    if c is None:
+        c = Card(name="Treasure", cost={"gen": 0, "X": False}, cmc=0, types={"Artifact"}, subtypes=set(), produces=tuple(COLORS), mana_amt=1)
+        c.tok = True
+        _tok_cache["treasure"] = c
+    return c
+
+
+_tok_cache = {}
