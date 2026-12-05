@@ -8,6 +8,10 @@
 Deck ids are vault ids from decks/. A version is the label or id of a saved vault version; 'main' = the main list.
 """
 import glob, json, os, random, sys
+
+if os.environ.get("PYTHONHASHSEED") != "0":  # repeatable runs: set ordering must not vary between runs
+    os.environ["PYTHONHASHSEED"] = "0"
+    os.execv(sys.executable, [sys.executable] + sys.argv)
 from collections import defaultdict
 from multiprocessing import Pool
 
