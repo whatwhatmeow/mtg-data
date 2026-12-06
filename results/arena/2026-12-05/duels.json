@@ -1,0 +1,3337 @@
+{
+ "n": 100,
+ "crashes": 0,
+ "draws": 294,
+ "pairs": {
+  "avatar-aang|avengers-assemble": {
+   "games": 100,
+   "a_wins": 39,
+   "b_wins": 61
+  },
+  "avatar-aang|beorn-bears": {
+   "games": 100,
+   "a_wins": 50,
+   "b_wins": 50
+  },
+  "avatar-aang|black-panther": {
+   "games": 100,
+   "a_wins": 78,
+   "b_wins": 22
+  },
+  "avatar-aang|bruce-banner-hulk": {
+   "games": 100,
+   "a_wins": 62,
+   "b_wins": 38
+  },
+  "avatar-aang|captain-america-first-avenger": {
+   "games": 100,
+   "a_wins": 26,
+   "b_wins": 74
+  },
+  "avatar-aang|cloud": {
+   "games": 100,
+   "a_wins": 33,
+   "b_wins": 67
+  },
+  "avatar-aang|cosmic-spider-man": {
+   "games": 100,
+   "a_wins": 49,
+   "b_wins": 51
+  },
+  "avatar-aang|doctor-doom": {
+   "games": 100,
+   "a_wins": 65,
+   "b_wins": 35
+  },
+  "avatar-aang|doom-unrivaled": {
+   "games": 100,
+   "a_wins": 50,
+   "b_wins": 50
+  },
+  "avatar-aang|fantastic-four": {
+   "games": 100,
+   "a_wins": 64,
+   "b_wins": 36
+  },
+  "avatar-aang|fdc-angels": {
+   "games": 100,
+   "a_wins": 32,
+   "b_wins": 68
+  },
+  "avatar-aang|fdc-dinos": {
+   "games": 100,
+   "a_wins": 72,
+   "b_wins": 28
+  },
+  "avatar-aang|fdc-dragons": {
+   "games": 100,
+   "a_wins": 50,
+   "b_wins": 50
+  },
+  "avatar-aang|fdc-thopters": {
+   "games": 100,
+   "a_wins": 92,
+   "b_wins": 7
+  },
+  "avatar-aang|fdc-zombies": {
+   "games": 100,
+   "a_wins": 75,
+   "b_wins": 25
+  },
+  "avatar-aang|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 83,
+   "b_wins": 17
+  },
+  "avatar-aang|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 29,
+   "b_wins": 71
+  },
+  "avatar-aang|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 62,
+   "b_wins": 37
+  },
+  "avatar-aang|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 65,
+   "b_wins": 35
+  },
+  "avatar-aang|man-at-arms": {
+   "games": 100,
+   "a_wins": 45,
+   "b_wins": 55
+  },
+  "avatar-aang|miles-morales": {
+   "games": 100,
+   "a_wins": 71,
+   "b_wins": 29
+  },
+  "avatar-aang|namor-merfolk": {
+   "games": 100,
+   "a_wins": 95,
+   "b_wins": 5
+  },
+  "avatar-aang|nick-fury": {
+   "games": 100,
+   "a_wins": 41,
+   "b_wins": 59
+  },
+  "avatar-aang|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 91,
+   "b_wins": 9
+  },
+  "avatar-aang|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 59,
+   "b_wins": 41
+  },
+  "avatar-aang|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 69,
+   "b_wins": 31
+  },
+  "avatar-aang|scarab-god": {
+   "games": 100,
+   "a_wins": 66,
+   "b_wins": 34
+  },
+  "avatar-aang|she-ra": {
+   "games": 100,
+   "a_wins": 77,
+   "b_wins": 23
+  },
+  "avatar-aang|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 85,
+   "b_wins": 15
+  },
+  "avatar-aang|teval": {
+   "games": 100,
+   "a_wins": 47,
+   "b_wins": 53
+  },
+  "avatar-aang|thanos-obosh": {
+   "games": 100,
+   "a_wins": 77,
+   "b_wins": 23
+  },
+  "avatar-aang|tom-bombadil": {
+   "games": 100,
+   "a_wins": 70,
+   "b_wins": 30
+  },
+  "avatar-aang|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 26
+  },
+  "avatar-aang|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 64,
+   "b_wins": 36
+  },
+  "avatar-aang|winter-soldier": {
+   "games": 100,
+   "a_wins": 52,
+   "b_wins": 48
+  },
+  "avatar-aang|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 96,
+   "b_wins": 2
+  },
+  "avengers-assemble|beorn-bears": {
+   "games": 100,
+   "a_wins": 50,
+   "b_wins": 50
+  },
+  "avengers-assemble|black-panther": {
+   "games": 100,
+   "a_wins": 90,
+   "b_wins": 10
+  },
+  "avengers-assemble|bruce-banner-hulk": {
+   "games": 100,
+   "a_wins": 77,
+   "b_wins": 23
+  },
+  "avengers-assemble|captain-america-first-avenger": {
+   "games": 100,
+   "a_wins": 31,
+   "b_wins": 69
+  },
+  "avengers-assemble|cloud": {
+   "games": 100,
+   "a_wins": 54,
+   "b_wins": 46
+  },
+  "avengers-assemble|cosmic-spider-man": {
+   "games": 100,
+   "a_wins": 64,
+   "b_wins": 36
+  },
+  "avengers-assemble|doctor-doom": {
+   "games": 100,
+   "a_wins": 70,
+   "b_wins": 30
+  },
+  "avengers-assemble|doom-unrivaled": {
+   "games": 100,
+   "a_wins": 57,
+   "b_wins": 43
+  },
+  "avengers-assemble|fantastic-four": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 25
+  },
+  "avengers-assemble|fdc-angels": {
+   "games": 100,
+   "a_wins": 47,
+   "b_wins": 53
+  },
+  "avengers-assemble|fdc-dinos": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 26
+  },
+  "avengers-assemble|fdc-dragons": {
+   "games": 100,
+   "a_wins": 66,
+   "b_wins": 34
+  },
+  "avengers-assemble|fdc-thopters": {
+   "games": 100,
+   "a_wins": 99,
+   "b_wins": 1
+  },
+  "avengers-assemble|fdc-zombies": {
+   "games": 100,
+   "a_wins": 88,
+   "b_wins": 12
+  },
+  "avengers-assemble|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 92,
+   "b_wins": 8
+  },
+  "avengers-assemble|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 40,
+   "b_wins": 60
+  },
+  "avengers-assemble|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 25
+  },
+  "avengers-assemble|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 84,
+   "b_wins": 16
+  },
+  "avengers-assemble|man-at-arms": {
+   "games": 100,
+   "a_wins": 54,
+   "b_wins": 46
+  },
+  "avengers-assemble|miles-morales": {
+   "games": 100,
+   "a_wins": 81,
+   "b_wins": 19
+  },
+  "avengers-assemble|namor-merfolk": {
+   "games": 100,
+   "a_wins": 98,
+   "b_wins": 2
+  },
+  "avengers-assemble|nick-fury": {
+   "games": 100,
+   "a_wins": 54,
+   "b_wins": 46
+  },
+  "avengers-assemble|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 96,
+   "b_wins": 4
+  },
+  "avengers-assemble|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 76,
+   "b_wins": 24
+  },
+  "avengers-assemble|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 26
+  },
+  "avengers-assemble|scarab-god": {
+   "games": 100,
+   "a_wins": 76,
+   "b_wins": 24
+  },
+  "avengers-assemble|she-ra": {
+   "games": 100,
+   "a_wins": 87,
+   "b_wins": 13
+  },
+  "avengers-assemble|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 87,
+   "b_wins": 12
+  },
+  "avengers-assemble|teval": {
+   "games": 100,
+   "a_wins": 45,
+   "b_wins": 55
+  },
+  "avengers-assemble|thanos-obosh": {
+   "games": 100,
+   "a_wins": 69,
+   "b_wins": 28
+  },
+  "avengers-assemble|tom-bombadil": {
+   "games": 100,
+   "a_wins": 89,
+   "b_wins": 11
+  },
+  "avengers-assemble|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 84,
+   "b_wins": 16
+  },
+  "avengers-assemble|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 26
+  },
+  "avengers-assemble|winter-soldier": {
+   "games": 100,
+   "a_wins": 55,
+   "b_wins": 45
+  },
+  "avengers-assemble|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 99,
+   "b_wins": 1
+  },
+  "beorn-bears|black-panther": {
+   "games": 100,
+   "a_wins": 81,
+   "b_wins": 19
+  },
+  "beorn-bears|bruce-banner-hulk": {
+   "games": 100,
+   "a_wins": 75,
+   "b_wins": 25
+  },
+  "beorn-bears|captain-america-first-avenger": {
+   "games": 100,
+   "a_wins": 29,
+   "b_wins": 71
+  },
+  "beorn-bears|cloud": {
+   "games": 100,
+   "a_wins": 50,
+   "b_wins": 50
+  },
+  "beorn-bears|cosmic-spider-man": {
+   "games": 100,
+   "a_wins": 59,
+   "b_wins": 41
+  },
+  "beorn-bears|doctor-doom": {
+   "games": 100,
+   "a_wins": 71,
+   "b_wins": 29
+  },
+  "beorn-bears|doom-unrivaled": {
+   "games": 100,
+   "a_wins": 45,
+   "b_wins": 55
+  },
+  "beorn-bears|fantastic-four": {
+   "games": 100,
+   "a_wins": 69,
+   "b_wins": 31
+  },
+  "beorn-bears|fdc-angels": {
+   "games": 100,
+   "a_wins": 36,
+   "b_wins": 64
+  },
+  "beorn-bears|fdc-dinos": {
+   "games": 100,
+   "a_wins": 68,
+   "b_wins": 32
+  },
+  "beorn-bears|fdc-dragons": {
+   "games": 100,
+   "a_wins": 57,
+   "b_wins": 43
+  },
+  "beorn-bears|fdc-thopters": {
+   "games": 100,
+   "a_wins": 92,
+   "b_wins": 8
+  },
+  "beorn-bears|fdc-zombies": {
+   "games": 100,
+   "a_wins": 79,
+   "b_wins": 21
+  },
+  "beorn-bears|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 87,
+   "b_wins": 13
+  },
+  "beorn-bears|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 35,
+   "b_wins": 65
+  },
+  "beorn-bears|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 60,
+   "b_wins": 40
+  },
+  "beorn-bears|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 76,
+   "b_wins": 24
+  },
+  "beorn-bears|man-at-arms": {
+   "games": 100,
+   "a_wins": 41,
+   "b_wins": 59
+  },
+  "beorn-bears|miles-morales": {
+   "games": 100,
+   "a_wins": 75,
+   "b_wins": 25
+  },
+  "beorn-bears|namor-merfolk": {
+   "games": 100,
+   "a_wins": 96,
+   "b_wins": 4
+  },
+  "beorn-bears|nick-fury": {
+   "games": 100,
+   "a_wins": 44,
+   "b_wins": 56
+  },
+  "beorn-bears|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 84,
+   "b_wins": 16
+  },
+  "beorn-bears|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 56,
+   "b_wins": 44
+  },
+  "beorn-bears|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 79,
+   "b_wins": 21
+  },
+  "beorn-bears|scarab-god": {
+   "games": 100,
+   "a_wins": 77,
+   "b_wins": 23
+  },
+  "beorn-bears|she-ra": {
+   "games": 100,
+   "a_wins": 88,
+   "b_wins": 12
+  },
+  "beorn-bears|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 91,
+   "b_wins": 9
+  },
+  "beorn-bears|teval": {
+   "games": 100,
+   "a_wins": 43,
+   "b_wins": 57
+  },
+  "beorn-bears|thanos-obosh": {
+   "games": 100,
+   "a_wins": 54,
+   "b_wins": 44
+  },
+  "beorn-bears|tom-bombadil": {
+   "games": 100,
+   "a_wins": 77,
+   "b_wins": 23
+  },
+  "beorn-bears|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 80,
+   "b_wins": 20
+  },
+  "beorn-bears|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 63,
+   "b_wins": 37
+  },
+  "beorn-bears|winter-soldier": {
+   "games": 100,
+   "a_wins": 45,
+   "b_wins": 55
+  },
+  "beorn-bears|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 93,
+   "b_wins": 7
+  },
+  "black-panther|bruce-banner-hulk": {
+   "games": 100,
+   "a_wins": 48,
+   "b_wins": 52
+  },
+  "black-panther|captain-america-first-avenger": {
+   "games": 100,
+   "a_wins": 13,
+   "b_wins": 87
+  },
+  "black-panther|cloud": {
+   "games": 100,
+   "a_wins": 23,
+   "b_wins": 77
+  },
+  "black-panther|cosmic-spider-man": {
+   "games": 100,
+   "a_wins": 26,
+   "b_wins": 74
+  },
+  "black-panther|doctor-doom": {
+   "games": 100,
+   "a_wins": 33,
+   "b_wins": 67
+  },
+  "black-panther|doom-unrivaled": {
+   "games": 100,
+   "a_wins": 32,
+   "b_wins": 68
+  },
+  "black-panther|fantastic-four": {
+   "games": 100,
+   "a_wins": 25,
+   "b_wins": 75
+  },
+  "black-panther|fdc-angels": {
+   "games": 100,
+   "a_wins": 12,
+   "b_wins": 88
+  },
+  "black-panther|fdc-dinos": {
+   "games": 100,
+   "a_wins": 27,
+   "b_wins": 73
+  },
+  "black-panther|fdc-dragons": {
+   "games": 100,
+   "a_wins": 31,
+   "b_wins": 69
+  },
+  "black-panther|fdc-thopters": {
+   "games": 100,
+   "a_wins": 61,
+   "b_wins": 39
+  },
+  "black-panther|fdc-zombies": {
+   "games": 100,
+   "a_wins": 41,
+   "b_wins": 59
+  },
+  "black-panther|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 48,
+   "b_wins": 52
+  },
+  "black-panther|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 17,
+   "b_wins": 83
+  },
+  "black-panther|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 35,
+   "b_wins": 65
+  },
+  "black-panther|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 35,
+   "b_wins": 65
+  },
+  "black-panther|man-at-arms": {
+   "games": 100,
+   "a_wins": 19,
+   "b_wins": 81
+  },
+  "black-panther|miles-morales": {
+   "games": 100,
+   "a_wins": 51,
+   "b_wins": 49
+  },
+  "black-panther|namor-merfolk": {
+   "games": 100,
+   "a_wins": 72,
+   "b_wins": 28
+  },
+  "black-panther|nick-fury": {
+   "games": 100,
+   "a_wins": 23,
+   "b_wins": 77
+  },
+  "black-panther|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 68,
+   "b_wins": 32
+  },
+  "black-panther|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 13,
+   "b_wins": 87
+  },
+  "black-panther|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 50,
+   "b_wins": 50
+  },
+  "black-panther|scarab-god": {
+   "games": 100,
+   "a_wins": 53,
+   "b_wins": 47
+  },
+  "black-panther|she-ra": {
+   "games": 100,
+   "a_wins": 39,
+   "b_wins": 60
+  },
+  "black-panther|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 46,
+   "b_wins": 53
+  },
+  "black-panther|teval": {
+   "games": 100,
+   "a_wins": 19,
+   "b_wins": 81
+  },
+  "black-panther|thanos-obosh": {
+   "games": 100,
+   "a_wins": 32,
+   "b_wins": 68
+  },
+  "black-panther|tom-bombadil": {
+   "games": 100,
+   "a_wins": 45,
+   "b_wins": 55
+  },
+  "black-panther|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 44,
+   "b_wins": 55
+  },
+  "black-panther|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 23,
+   "b_wins": 77
+  },
+  "black-panther|winter-soldier": {
+   "games": 100,
+   "a_wins": 30,
+   "b_wins": 70
+  },
+  "black-panther|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 89,
+   "b_wins": 11
+  },
+  "bruce-banner-hulk|captain-america-first-avenger": {
+   "games": 100,
+   "a_wins": 17,
+   "b_wins": 83
+  },
+  "bruce-banner-hulk|cloud": {
+   "games": 100,
+   "a_wins": 30,
+   "b_wins": 70
+  },
+  "bruce-banner-hulk|cosmic-spider-man": {
+   "games": 100,
+   "a_wins": 33,
+   "b_wins": 67
+  },
+  "bruce-banner-hulk|doctor-doom": {
+   "games": 100,
+   "a_wins": 45,
+   "b_wins": 55
+  },
+  "bruce-banner-hulk|doom-unrivaled": {
+   "games": 100,
+   "a_wins": 36,
+   "b_wins": 64
+  },
+  "bruce-banner-hulk|fantastic-four": {
+   "games": 100,
+   "a_wins": 35,
+   "b_wins": 65
+  },
+  "bruce-banner-hulk|fdc-angels": {
+   "games": 100,
+   "a_wins": 17,
+   "b_wins": 83
+  },
+  "bruce-banner-hulk|fdc-dinos": {
+   "games": 100,
+   "a_wins": 34,
+   "b_wins": 66
+  },
+  "bruce-banner-hulk|fdc-dragons": {
+   "games": 100,
+   "a_wins": 42,
+   "b_wins": 58
+  },
+  "bruce-banner-hulk|fdc-thopters": {
+   "games": 100,
+   "a_wins": 70,
+   "b_wins": 30
+  },
+  "bruce-banner-hulk|fdc-zombies": {
+   "games": 100,
+   "a_wins": 49,
+   "b_wins": 51
+  },
+  "bruce-banner-hulk|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 58,
+   "b_wins": 42
+  },
+  "bruce-banner-hulk|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 23,
+   "b_wins": 77
+  },
+  "bruce-banner-hulk|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 40,
+   "b_wins": 59
+  },
+  "bruce-banner-hulk|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 38,
+   "b_wins": 62
+  },
+  "bruce-banner-hulk|man-at-arms": {
+   "games": 100,
+   "a_wins": 31,
+   "b_wins": 69
+  },
+  "bruce-banner-hulk|miles-morales": {
+   "games": 100,
+   "a_wins": 38,
+   "b_wins": 62
+  },
+  "bruce-banner-hulk|namor-merfolk": {
+   "games": 100,
+   "a_wins": 82,
+   "b_wins": 17
+  },
+  "bruce-banner-hulk|nick-fury": {
+   "games": 100,
+   "a_wins": 27,
+   "b_wins": 73
+  },
+  "bruce-banner-hulk|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 61,
+   "b_wins": 38
+  },
+  "bruce-banner-hulk|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 38,
+   "b_wins": 62
+  },
+  "bruce-banner-hulk|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 48,
+   "b_wins": 52
+  },
+  "bruce-banner-hulk|scarab-god": {
+   "games": 100,
+   "a_wins": 56,
+   "b_wins": 44
+  },
+  "bruce-banner-hulk|she-ra": {
+   "games": 100,
+   "a_wins": 48,
+   "b_wins": 52
+  },
+  "bruce-banner-hulk|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 63,
+   "b_wins": 37
+  },
+  "bruce-banner-hulk|teval": {
+   "games": 100,
+   "a_wins": 23,
+   "b_wins": 77
+  },
+  "bruce-banner-hulk|thanos-obosh": {
+   "games": 100,
+   "a_wins": 24,
+   "b_wins": 76
+  },
+  "bruce-banner-hulk|tom-bombadil": {
+   "games": 100,
+   "a_wins": 51,
+   "b_wins": 49
+  },
+  "bruce-banner-hulk|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 51,
+   "b_wins": 49
+  },
+  "bruce-banner-hulk|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 28,
+   "b_wins": 72
+  },
+  "bruce-banner-hulk|winter-soldier": {
+   "games": 100,
+   "a_wins": 31,
+   "b_wins": 69
+  },
+  "bruce-banner-hulk|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 84,
+   "b_wins": 14
+  },
+  "captain-america-first-avenger|cloud": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 26
+  },
+  "captain-america-first-avenger|cosmic-spider-man": {
+   "games": 100,
+   "a_wins": 78,
+   "b_wins": 22
+  },
+  "captain-america-first-avenger|doctor-doom": {
+   "games": 100,
+   "a_wins": 89,
+   "b_wins": 11
+  },
+  "captain-america-first-avenger|doom-unrivaled": {
+   "games": 100,
+   "a_wins": 75,
+   "b_wins": 25
+  },
+  "captain-america-first-avenger|fantastic-four": {
+   "games": 100,
+   "a_wins": 82,
+   "b_wins": 18
+  },
+  "captain-america-first-avenger|fdc-angels": {
+   "games": 100,
+   "a_wins": 69,
+   "b_wins": 31
+  },
+  "captain-america-first-avenger|fdc-dinos": {
+   "games": 100,
+   "a_wins": 83,
+   "b_wins": 17
+  },
+  "captain-america-first-avenger|fdc-dragons": {
+   "games": 100,
+   "a_wins": 89,
+   "b_wins": 11
+  },
+  "captain-america-first-avenger|fdc-thopters": {
+   "games": 100,
+   "a_wins": 97,
+   "b_wins": 3
+  },
+  "captain-america-first-avenger|fdc-zombies": {
+   "games": 100,
+   "a_wins": 91,
+   "b_wins": 9
+  },
+  "captain-america-first-avenger|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 96,
+   "b_wins": 4
+  },
+  "captain-america-first-avenger|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 55,
+   "b_wins": 45
+  },
+  "captain-america-first-avenger|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 88,
+   "b_wins": 12
+  },
+  "captain-america-first-avenger|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 87,
+   "b_wins": 13
+  },
+  "captain-america-first-avenger|man-at-arms": {
+   "games": 100,
+   "a_wins": 68,
+   "b_wins": 32
+  },
+  "captain-america-first-avenger|miles-morales": {
+   "games": 100,
+   "a_wins": 90,
+   "b_wins": 10
+  },
+  "captain-america-first-avenger|namor-merfolk": {
+   "games": 100,
+   "a_wins": 96,
+   "b_wins": 4
+  },
+  "captain-america-first-avenger|nick-fury": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 26
+  },
+  "captain-america-first-avenger|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 97,
+   "b_wins": 3
+  },
+  "captain-america-first-avenger|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 72,
+   "b_wins": 28
+  },
+  "captain-america-first-avenger|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 90,
+   "b_wins": 10
+  },
+  "captain-america-first-avenger|scarab-god": {
+   "games": 100,
+   "a_wins": 89,
+   "b_wins": 11
+  },
+  "captain-america-first-avenger|she-ra": {
+   "games": 100,
+   "a_wins": 95,
+   "b_wins": 5
+  },
+  "captain-america-first-avenger|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 93,
+   "b_wins": 7
+  },
+  "captain-america-first-avenger|teval": {
+   "games": 100,
+   "a_wins": 66,
+   "b_wins": 34
+  },
+  "captain-america-first-avenger|thanos-obosh": {
+   "games": 100,
+   "a_wins": 85,
+   "b_wins": 14
+  },
+  "captain-america-first-avenger|tom-bombadil": {
+   "games": 100,
+   "a_wins": 89,
+   "b_wins": 11
+  },
+  "captain-america-first-avenger|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 95,
+   "b_wins": 5
+  },
+  "captain-america-first-avenger|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 86,
+   "b_wins": 14
+  },
+  "captain-america-first-avenger|winter-soldier": {
+   "games": 100,
+   "a_wins": 76,
+   "b_wins": 24
+  },
+  "captain-america-first-avenger|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 100,
+   "b_wins": 0
+  },
+  "cloud|cosmic-spider-man": {
+   "games": 100,
+   "a_wins": 56,
+   "b_wins": 44
+  },
+  "cloud|doctor-doom": {
+   "games": 100,
+   "a_wins": 59,
+   "b_wins": 41
+  },
+  "cloud|doom-unrivaled": {
+   "games": 100,
+   "a_wins": 53,
+   "b_wins": 47
+  },
+  "cloud|fantastic-four": {
+   "games": 100,
+   "a_wins": 68,
+   "b_wins": 32
+  },
+  "cloud|fdc-angels": {
+   "games": 100,
+   "a_wins": 37,
+   "b_wins": 63
+  },
+  "cloud|fdc-dinos": {
+   "games": 100,
+   "a_wins": 61,
+   "b_wins": 39
+  },
+  "cloud|fdc-dragons": {
+   "games": 100,
+   "a_wins": 62,
+   "b_wins": 38
+  },
+  "cloud|fdc-thopters": {
+   "games": 100,
+   "a_wins": 89,
+   "b_wins": 11
+  },
+  "cloud|fdc-zombies": {
+   "games": 100,
+   "a_wins": 61,
+   "b_wins": 39
+  },
+  "cloud|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 77,
+   "b_wins": 23
+  },
+  "cloud|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 44,
+   "b_wins": 56
+  },
+  "cloud|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 60,
+   "b_wins": 40
+  },
+  "cloud|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 75,
+   "b_wins": 25
+  },
+  "cloud|man-at-arms": {
+   "games": 100,
+   "a_wins": 45,
+   "b_wins": 55
+  },
+  "cloud|miles-morales": {
+   "games": 100,
+   "a_wins": 58,
+   "b_wins": 42
+  },
+  "cloud|namor-merfolk": {
+   "games": 100,
+   "a_wins": 90,
+   "b_wins": 10
+  },
+  "cloud|nick-fury": {
+   "games": 100,
+   "a_wins": 42,
+   "b_wins": 58
+  },
+  "cloud|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 85,
+   "b_wins": 15
+  },
+  "cloud|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 56,
+   "b_wins": 44
+  },
+  "cloud|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 71,
+   "b_wins": 29
+  },
+  "cloud|scarab-god": {
+   "games": 100,
+   "a_wins": 75,
+   "b_wins": 25
+  },
+  "cloud|she-ra": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 26
+  },
+  "cloud|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 80,
+   "b_wins": 20
+  },
+  "cloud|teval": {
+   "games": 100,
+   "a_wins": 46,
+   "b_wins": 54
+  },
+  "cloud|thanos-obosh": {
+   "games": 100,
+   "a_wins": 73,
+   "b_wins": 27
+  },
+  "cloud|tom-bombadil": {
+   "games": 100,
+   "a_wins": 82,
+   "b_wins": 18
+  },
+  "cloud|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 72,
+   "b_wins": 28
+  },
+  "cloud|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 57,
+   "b_wins": 43
+  },
+  "cloud|winter-soldier": {
+   "games": 100,
+   "a_wins": 55,
+   "b_wins": 45
+  },
+  "cloud|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 96,
+   "b_wins": 4
+  },
+  "cosmic-spider-man|doctor-doom": {
+   "games": 100,
+   "a_wins": 59,
+   "b_wins": 41
+  },
+  "cosmic-spider-man|doom-unrivaled": {
+   "games": 100,
+   "a_wins": 48,
+   "b_wins": 52
+  },
+  "cosmic-spider-man|fantastic-four": {
+   "games": 100,
+   "a_wins": 66,
+   "b_wins": 34
+  },
+  "cosmic-spider-man|fdc-angels": {
+   "games": 100,
+   "a_wins": 42,
+   "b_wins": 58
+  },
+  "cosmic-spider-man|fdc-dinos": {
+   "games": 100,
+   "a_wins": 66,
+   "b_wins": 34
+  },
+  "cosmic-spider-man|fdc-dragons": {
+   "games": 100,
+   "a_wins": 58,
+   "b_wins": 42
+  },
+  "cosmic-spider-man|fdc-thopters": {
+   "games": 100,
+   "a_wins": 80,
+   "b_wins": 19
+  },
+  "cosmic-spider-man|fdc-zombies": {
+   "games": 100,
+   "a_wins": 71,
+   "b_wins": 29
+  },
+  "cosmic-spider-man|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 88,
+   "b_wins": 12
+  },
+  "cosmic-spider-man|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 34,
+   "b_wins": 66
+  },
+  "cosmic-spider-man|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 64,
+   "b_wins": 32
+  },
+  "cosmic-spider-man|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 65,
+   "b_wins": 35
+  },
+  "cosmic-spider-man|man-at-arms": {
+   "games": 100,
+   "a_wins": 40,
+   "b_wins": 60
+  },
+  "cosmic-spider-man|miles-morales": {
+   "games": 100,
+   "a_wins": 76,
+   "b_wins": 24
+  },
+  "cosmic-spider-man|namor-merfolk": {
+   "games": 100,
+   "a_wins": 99,
+   "b_wins": 1
+  },
+  "cosmic-spider-man|nick-fury": {
+   "games": 100,
+   "a_wins": 42,
+   "b_wins": 58
+  },
+  "cosmic-spider-man|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 90,
+   "b_wins": 10
+  },
+  "cosmic-spider-man|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 48,
+   "b_wins": 52
+  },
+  "cosmic-spider-man|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 63,
+   "b_wins": 37
+  },
+  "cosmic-spider-man|scarab-god": {
+   "games": 100,
+   "a_wins": 77,
+   "b_wins": 23
+  },
+  "cosmic-spider-man|she-ra": {
+   "games": 100,
+   "a_wins": 82,
+   "b_wins": 18
+  },
+  "cosmic-spider-man|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 89,
+   "b_wins": 11
+  },
+  "cosmic-spider-man|teval": {
+   "games": 100,
+   "a_wins": 37,
+   "b_wins": 63
+  },
+  "cosmic-spider-man|thanos-obosh": {
+   "games": 100,
+   "a_wins": 75,
+   "b_wins": 24
+  },
+  "cosmic-spider-man|tom-bombadil": {
+   "games": 100,
+   "a_wins": 70,
+   "b_wins": 30
+  },
+  "cosmic-spider-man|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 72,
+   "b_wins": 28
+  },
+  "cosmic-spider-man|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 55,
+   "b_wins": 45
+  },
+  "cosmic-spider-man|winter-soldier": {
+   "games": 100,
+   "a_wins": 45,
+   "b_wins": 55
+  },
+  "cosmic-spider-man|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 96,
+   "b_wins": 4
+  },
+  "doctor-doom|doom-unrivaled": {
+   "games": 100,
+   "a_wins": 35,
+   "b_wins": 65
+  },
+  "doctor-doom|fantastic-four": {
+   "games": 100,
+   "a_wins": 55,
+   "b_wins": 45
+  },
+  "doctor-doom|fdc-angels": {
+   "games": 100,
+   "a_wins": 30,
+   "b_wins": 70
+  },
+  "doctor-doom|fdc-dinos": {
+   "games": 100,
+   "a_wins": 48,
+   "b_wins": 52
+  },
+  "doctor-doom|fdc-dragons": {
+   "games": 100,
+   "a_wins": 41,
+   "b_wins": 59
+  },
+  "doctor-doom|fdc-thopters": {
+   "games": 100,
+   "a_wins": 89,
+   "b_wins": 11
+  },
+  "doctor-doom|fdc-zombies": {
+   "games": 100,
+   "a_wins": 68,
+   "b_wins": 32
+  },
+  "doctor-doom|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 79,
+   "b_wins": 21
+  },
+  "doctor-doom|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 30,
+   "b_wins": 70
+  },
+  "doctor-doom|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 65,
+   "b_wins": 35
+  },
+  "doctor-doom|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 53,
+   "b_wins": 47
+  },
+  "doctor-doom|man-at-arms": {
+   "games": 100,
+   "a_wins": 33,
+   "b_wins": 67
+  },
+  "doctor-doom|miles-morales": {
+   "games": 100,
+   "a_wins": 53,
+   "b_wins": 47
+  },
+  "doctor-doom|namor-merfolk": {
+   "games": 100,
+   "a_wins": 91,
+   "b_wins": 9
+  },
+  "doctor-doom|nick-fury": {
+   "games": 100,
+   "a_wins": 39,
+   "b_wins": 61
+  },
+  "doctor-doom|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 79,
+   "b_wins": 21
+  },
+  "doctor-doom|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 55,
+   "b_wins": 45
+  },
+  "doctor-doom|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 54,
+   "b_wins": 46
+  },
+  "doctor-doom|scarab-god": {
+   "games": 100,
+   "a_wins": 56,
+   "b_wins": 44
+  },
+  "doctor-doom|she-ra": {
+   "games": 100,
+   "a_wins": 65,
+   "b_wins": 35
+  },
+  "doctor-doom|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 67,
+   "b_wins": 33
+  },
+  "doctor-doom|teval": {
+   "games": 100,
+   "a_wins": 27,
+   "b_wins": 73
+  },
+  "doctor-doom|thanos-obosh": {
+   "games": 100,
+   "a_wins": 42,
+   "b_wins": 58
+  },
+  "doctor-doom|tom-bombadil": {
+   "games": 100,
+   "a_wins": 66,
+   "b_wins": 34
+  },
+  "doctor-doom|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 66,
+   "b_wins": 34
+  },
+  "doctor-doom|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 41,
+   "b_wins": 59
+  },
+  "doctor-doom|winter-soldier": {
+   "games": 100,
+   "a_wins": 33,
+   "b_wins": 67
+  },
+  "doctor-doom|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 90,
+   "b_wins": 9
+  },
+  "doom-unrivaled|fantastic-four": {
+   "games": 100,
+   "a_wins": 69,
+   "b_wins": 31
+  },
+  "doom-unrivaled|fdc-angels": {
+   "games": 100,
+   "a_wins": 55,
+   "b_wins": 45
+  },
+  "doom-unrivaled|fdc-dinos": {
+   "games": 100,
+   "a_wins": 64,
+   "b_wins": 36
+  },
+  "doom-unrivaled|fdc-dragons": {
+   "games": 100,
+   "a_wins": 63,
+   "b_wins": 37
+  },
+  "doom-unrivaled|fdc-thopters": {
+   "games": 100,
+   "a_wins": 83,
+   "b_wins": 17
+  },
+  "doom-unrivaled|fdc-zombies": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 26
+  },
+  "doom-unrivaled|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 79,
+   "b_wins": 21
+  },
+  "doom-unrivaled|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 54,
+   "b_wins": 46
+  },
+  "doom-unrivaled|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 71,
+   "b_wins": 29
+  },
+  "doom-unrivaled|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 58,
+   "b_wins": 42
+  },
+  "doom-unrivaled|man-at-arms": {
+   "games": 100,
+   "a_wins": 44,
+   "b_wins": 56
+  },
+  "doom-unrivaled|miles-morales": {
+   "games": 100,
+   "a_wins": 70,
+   "b_wins": 30
+  },
+  "doom-unrivaled|namor-merfolk": {
+   "games": 100,
+   "a_wins": 77,
+   "b_wins": 23
+  },
+  "doom-unrivaled|nick-fury": {
+   "games": 100,
+   "a_wins": 42,
+   "b_wins": 58
+  },
+  "doom-unrivaled|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 71,
+   "b_wins": 28
+  },
+  "doom-unrivaled|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 61,
+   "b_wins": 39
+  },
+  "doom-unrivaled|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 60,
+   "b_wins": 40
+  },
+  "doom-unrivaled|scarab-god": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 26
+  },
+  "doom-unrivaled|she-ra": {
+   "games": 100,
+   "a_wins": 68,
+   "b_wins": 32
+  },
+  "doom-unrivaled|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 81,
+   "b_wins": 19
+  },
+  "doom-unrivaled|teval": {
+   "games": 100,
+   "a_wins": 55,
+   "b_wins": 45
+  },
+  "doom-unrivaled|thanos-obosh": {
+   "games": 100,
+   "a_wins": 59,
+   "b_wins": 41
+  },
+  "doom-unrivaled|tom-bombadil": {
+   "games": 100,
+   "a_wins": 72,
+   "b_wins": 28
+  },
+  "doom-unrivaled|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 75,
+   "b_wins": 25
+  },
+  "doom-unrivaled|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 71,
+   "b_wins": 29
+  },
+  "doom-unrivaled|winter-soldier": {
+   "games": 100,
+   "a_wins": 45,
+   "b_wins": 55
+  },
+  "doom-unrivaled|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 24
+  },
+  "fantastic-four|fdc-angels": {
+   "games": 100,
+   "a_wins": 39,
+   "b_wins": 61
+  },
+  "fantastic-four|fdc-dinos": {
+   "games": 100,
+   "a_wins": 48,
+   "b_wins": 52
+  },
+  "fantastic-four|fdc-dragons": {
+   "games": 100,
+   "a_wins": 45,
+   "b_wins": 55
+  },
+  "fantastic-four|fdc-thopters": {
+   "games": 100,
+   "a_wins": 79,
+   "b_wins": 21
+  },
+  "fantastic-four|fdc-zombies": {
+   "games": 100,
+   "a_wins": 72,
+   "b_wins": 28
+  },
+  "fantastic-four|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 75,
+   "b_wins": 25
+  },
+  "fantastic-four|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 34,
+   "b_wins": 66
+  },
+  "fantastic-four|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 70,
+   "b_wins": 30
+  },
+  "fantastic-four|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 60,
+   "b_wins": 40
+  },
+  "fantastic-four|man-at-arms": {
+   "games": 100,
+   "a_wins": 31,
+   "b_wins": 69
+  },
+  "fantastic-four|miles-morales": {
+   "games": 100,
+   "a_wins": 60,
+   "b_wins": 40
+  },
+  "fantastic-four|namor-merfolk": {
+   "games": 100,
+   "a_wins": 89,
+   "b_wins": 11
+  },
+  "fantastic-four|nick-fury": {
+   "games": 100,
+   "a_wins": 32,
+   "b_wins": 68
+  },
+  "fantastic-four|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 80,
+   "b_wins": 20
+  },
+  "fantastic-four|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 47,
+   "b_wins": 53
+  },
+  "fantastic-four|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 58,
+   "b_wins": 42
+  },
+  "fantastic-four|scarab-god": {
+   "games": 100,
+   "a_wins": 55,
+   "b_wins": 45
+  },
+  "fantastic-four|she-ra": {
+   "games": 100,
+   "a_wins": 69,
+   "b_wins": 31
+  },
+  "fantastic-four|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 77,
+   "b_wins": 23
+  },
+  "fantastic-four|teval": {
+   "games": 100,
+   "a_wins": 31,
+   "b_wins": 69
+  },
+  "fantastic-four|thanos-obosh": {
+   "games": 100,
+   "a_wins": 48,
+   "b_wins": 51
+  },
+  "fantastic-four|tom-bombadil": {
+   "games": 100,
+   "a_wins": 67,
+   "b_wins": 33
+  },
+  "fantastic-four|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 60,
+   "b_wins": 40
+  },
+  "fantastic-four|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 44,
+   "b_wins": 56
+  },
+  "fantastic-four|winter-soldier": {
+   "games": 100,
+   "a_wins": 44,
+   "b_wins": 56
+  },
+  "fantastic-four|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 95,
+   "b_wins": 5
+  },
+  "fdc-angels|fdc-dinos": {
+   "games": 100,
+   "a_wins": 83,
+   "b_wins": 17
+  },
+  "fdc-angels|fdc-dragons": {
+   "games": 100,
+   "a_wins": 55,
+   "b_wins": 42
+  },
+  "fdc-angels|fdc-thopters": {
+   "games": 100,
+   "a_wins": 95,
+   "b_wins": 4
+  },
+  "fdc-angels|fdc-zombies": {
+   "games": 100,
+   "a_wins": 87,
+   "b_wins": 13
+  },
+  "fdc-angels|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 93,
+   "b_wins": 7
+  },
+  "fdc-angels|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 37,
+   "b_wins": 63
+  },
+  "fdc-angels|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 22
+  },
+  "fdc-angels|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 87,
+   "b_wins": 13
+  },
+  "fdc-angels|man-at-arms": {
+   "games": 100,
+   "a_wins": 59,
+   "b_wins": 41
+  },
+  "fdc-angels|miles-morales": {
+   "games": 100,
+   "a_wins": 85,
+   "b_wins": 15
+  },
+  "fdc-angels|namor-merfolk": {
+   "games": 100,
+   "a_wins": 98,
+   "b_wins": 2
+  },
+  "fdc-angels|nick-fury": {
+   "games": 100,
+   "a_wins": 57,
+   "b_wins": 42
+  },
+  "fdc-angels|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 98,
+   "b_wins": 2
+  },
+  "fdc-angels|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 65,
+   "b_wins": 34
+  },
+  "fdc-angels|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 89,
+   "b_wins": 11
+  },
+  "fdc-angels|scarab-god": {
+   "games": 100,
+   "a_wins": 84,
+   "b_wins": 16
+  },
+  "fdc-angels|she-ra": {
+   "games": 100,
+   "a_wins": 91,
+   "b_wins": 9
+  },
+  "fdc-angels|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 96,
+   "b_wins": 4
+  },
+  "fdc-angels|teval": {
+   "games": 100,
+   "a_wins": 60,
+   "b_wins": 40
+  },
+  "fdc-angels|thanos-obosh": {
+   "games": 100,
+   "a_wins": 79,
+   "b_wins": 20
+  },
+  "fdc-angels|tom-bombadil": {
+   "games": 100,
+   "a_wins": 85,
+   "b_wins": 15
+  },
+  "fdc-angels|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 81,
+   "b_wins": 19
+  },
+  "fdc-angels|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 76,
+   "b_wins": 23
+  },
+  "fdc-angels|winter-soldier": {
+   "games": 100,
+   "a_wins": 60,
+   "b_wins": 40
+  },
+  "fdc-angels|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 99,
+   "b_wins": 1
+  },
+  "fdc-dinos|fdc-dragons": {
+   "games": 100,
+   "a_wins": 47,
+   "b_wins": 53
+  },
+  "fdc-dinos|fdc-thopters": {
+   "games": 100,
+   "a_wins": 86,
+   "b_wins": 14
+  },
+  "fdc-dinos|fdc-zombies": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 26
+  },
+  "fdc-dinos|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 82,
+   "b_wins": 18
+  },
+  "fdc-dinos|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 19,
+   "b_wins": 81
+  },
+  "fdc-dinos|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 48,
+   "b_wins": 51
+  },
+  "fdc-dinos|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 60,
+   "b_wins": 40
+  },
+  "fdc-dinos|man-at-arms": {
+   "games": 100,
+   "a_wins": 31,
+   "b_wins": 69
+  },
+  "fdc-dinos|miles-morales": {
+   "games": 100,
+   "a_wins": 57,
+   "b_wins": 43
+  },
+  "fdc-dinos|namor-merfolk": {
+   "games": 100,
+   "a_wins": 93,
+   "b_wins": 7
+  },
+  "fdc-dinos|nick-fury": {
+   "games": 100,
+   "a_wins": 32,
+   "b_wins": 68
+  },
+  "fdc-dinos|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 83,
+   "b_wins": 17
+  },
+  "fdc-dinos|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 42,
+   "b_wins": 57
+  },
+  "fdc-dinos|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 61,
+   "b_wins": 39
+  },
+  "fdc-dinos|scarab-god": {
+   "games": 100,
+   "a_wins": 60,
+   "b_wins": 40
+  },
+  "fdc-dinos|she-ra": {
+   "games": 100,
+   "a_wins": 71,
+   "b_wins": 29
+  },
+  "fdc-dinos|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 78,
+   "b_wins": 22
+  },
+  "fdc-dinos|teval": {
+   "games": 100,
+   "a_wins": 22,
+   "b_wins": 78
+  },
+  "fdc-dinos|thanos-obosh": {
+   "games": 100,
+   "a_wins": 39,
+   "b_wins": 58
+  },
+  "fdc-dinos|tom-bombadil": {
+   "games": 100,
+   "a_wins": 70,
+   "b_wins": 30
+  },
+  "fdc-dinos|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 62,
+   "b_wins": 38
+  },
+  "fdc-dinos|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 50,
+   "b_wins": 49
+  },
+  "fdc-dinos|winter-soldier": {
+   "games": 100,
+   "a_wins": 43,
+   "b_wins": 57
+  },
+  "fdc-dinos|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 88,
+   "b_wins": 10
+  },
+  "fdc-dragons|fdc-thopters": {
+   "games": 100,
+   "a_wins": 88,
+   "b_wins": 10
+  },
+  "fdc-dragons|fdc-zombies": {
+   "games": 100,
+   "a_wins": 70,
+   "b_wins": 30
+  },
+  "fdc-dragons|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 84,
+   "b_wins": 16
+  },
+  "fdc-dragons|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 15,
+   "b_wins": 85
+  },
+  "fdc-dragons|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 62,
+   "b_wins": 37
+  },
+  "fdc-dragons|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 64,
+   "b_wins": 35
+  },
+  "fdc-dragons|man-at-arms": {
+   "games": 100,
+   "a_wins": 37,
+   "b_wins": 63
+  },
+  "fdc-dragons|miles-morales": {
+   "games": 100,
+   "a_wins": 62,
+   "b_wins": 38
+  },
+  "fdc-dragons|namor-merfolk": {
+   "games": 100,
+   "a_wins": 94,
+   "b_wins": 6
+  },
+  "fdc-dragons|nick-fury": {
+   "games": 100,
+   "a_wins": 39,
+   "b_wins": 61
+  },
+  "fdc-dragons|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 88,
+   "b_wins": 12
+  },
+  "fdc-dragons|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 55,
+   "b_wins": 45
+  },
+  "fdc-dragons|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 62,
+   "b_wins": 38
+  },
+  "fdc-dragons|scarab-god": {
+   "games": 100,
+   "a_wins": 62,
+   "b_wins": 38
+  },
+  "fdc-dragons|she-ra": {
+   "games": 100,
+   "a_wins": 77,
+   "b_wins": 23
+  },
+  "fdc-dragons|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 85,
+   "b_wins": 15
+  },
+  "fdc-dragons|teval": {
+   "games": 100,
+   "a_wins": 42,
+   "b_wins": 58
+  },
+  "fdc-dragons|thanos-obosh": {
+   "games": 100,
+   "a_wins": 53,
+   "b_wins": 45
+  },
+  "fdc-dragons|tom-bombadil": {
+   "games": 100,
+   "a_wins": 73,
+   "b_wins": 27
+  },
+  "fdc-dragons|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 66,
+   "b_wins": 34
+  },
+  "fdc-dragons|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 48,
+   "b_wins": 52
+  },
+  "fdc-dragons|winter-soldier": {
+   "games": 100,
+   "a_wins": 38,
+   "b_wins": 62
+  },
+  "fdc-dragons|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 94,
+   "b_wins": 5
+  },
+  "fdc-thopters|fdc-zombies": {
+   "games": 100,
+   "a_wins": 45,
+   "b_wins": 55
+  },
+  "fdc-thopters|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 48,
+   "b_wins": 51
+  },
+  "fdc-thopters|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 10,
+   "b_wins": 90
+  },
+  "fdc-thopters|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 21,
+   "b_wins": 73
+  },
+  "fdc-thopters|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 24,
+   "b_wins": 75
+  },
+  "fdc-thopters|man-at-arms": {
+   "games": 100,
+   "a_wins": 14,
+   "b_wins": 86
+  },
+  "fdc-thopters|miles-morales": {
+   "games": 100,
+   "a_wins": 27,
+   "b_wins": 73
+  },
+  "fdc-thopters|namor-merfolk": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 26
+  },
+  "fdc-thopters|nick-fury": {
+   "games": 100,
+   "a_wins": 18,
+   "b_wins": 79
+  },
+  "fdc-thopters|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 63,
+   "b_wins": 36
+  },
+  "fdc-thopters|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 23,
+   "b_wins": 76
+  },
+  "fdc-thopters|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 35,
+   "b_wins": 65
+  },
+  "fdc-thopters|scarab-god": {
+   "games": 100,
+   "a_wins": 35,
+   "b_wins": 65
+  },
+  "fdc-thopters|she-ra": {
+   "games": 100,
+   "a_wins": 38,
+   "b_wins": 61
+  },
+  "fdc-thopters|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 49,
+   "b_wins": 50
+  },
+  "fdc-thopters|teval": {
+   "games": 100,
+   "a_wins": 10,
+   "b_wins": 90
+  },
+  "fdc-thopters|thanos-obosh": {
+   "games": 100,
+   "a_wins": 13,
+   "b_wins": 83
+  },
+  "fdc-thopters|tom-bombadil": {
+   "games": 100,
+   "a_wins": 33,
+   "b_wins": 67
+  },
+  "fdc-thopters|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 27,
+   "b_wins": 72
+  },
+  "fdc-thopters|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 18,
+   "b_wins": 82
+  },
+  "fdc-thopters|winter-soldier": {
+   "games": 100,
+   "a_wins": 15,
+   "b_wins": 85
+  },
+  "fdc-thopters|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 83,
+   "b_wins": 12
+  },
+  "fdc-zombies|gandalf-the-grey": {
+   "games": 100,
+   "a_wins": 54,
+   "b_wins": 45
+  },
+  "fdc-zombies|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 21,
+   "b_wins": 79
+  },
+  "fdc-zombies|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 22,
+   "b_wins": 76
+  },
+  "fdc-zombies|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 31,
+   "b_wins": 69
+  },
+  "fdc-zombies|man-at-arms": {
+   "games": 100,
+   "a_wins": 30,
+   "b_wins": 70
+  },
+  "fdc-zombies|miles-morales": {
+   "games": 100,
+   "a_wins": 41,
+   "b_wins": 59
+  },
+  "fdc-zombies|namor-merfolk": {
+   "games": 100,
+   "a_wins": 81,
+   "b_wins": 18
+  },
+  "fdc-zombies|nick-fury": {
+   "games": 100,
+   "a_wins": 23,
+   "b_wins": 77
+  },
+  "fdc-zombies|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 80,
+   "b_wins": 19
+  },
+  "fdc-zombies|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 30,
+   "b_wins": 70
+  },
+  "fdc-zombies|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 46,
+   "b_wins": 54
+  },
+  "fdc-zombies|scarab-god": {
+   "games": 100,
+   "a_wins": 33,
+   "b_wins": 67
+  },
+  "fdc-zombies|she-ra": {
+   "games": 100,
+   "a_wins": 47,
+   "b_wins": 52
+  },
+  "fdc-zombies|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 61,
+   "b_wins": 39
+  },
+  "fdc-zombies|teval": {
+   "games": 100,
+   "a_wins": 18,
+   "b_wins": 82
+  },
+  "fdc-zombies|thanos-obosh": {
+   "games": 100,
+   "a_wins": 20,
+   "b_wins": 79
+  },
+  "fdc-zombies|tom-bombadil": {
+   "games": 100,
+   "a_wins": 47,
+   "b_wins": 53
+  },
+  "fdc-zombies|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 38,
+   "b_wins": 62
+  },
+  "fdc-zombies|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 28,
+   "b_wins": 72
+  },
+  "fdc-zombies|winter-soldier": {
+   "games": 100,
+   "a_wins": 34,
+   "b_wins": 65
+  },
+  "fdc-zombies|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 92,
+   "b_wins": 5
+  },
+  "gandalf-the-grey|jace-multiverse-reforged": {
+   "games": 100,
+   "a_wins": 16,
+   "b_wins": 84
+  },
+  "gandalf-the-grey|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 32,
+   "b_wins": 64
+  },
+  "gandalf-the-grey|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 29,
+   "b_wins": 71
+  },
+  "gandalf-the-grey|man-at-arms": {
+   "games": 100,
+   "a_wins": 20,
+   "b_wins": 80
+  },
+  "gandalf-the-grey|miles-morales": {
+   "games": 100,
+   "a_wins": 34,
+   "b_wins": 66
+  },
+  "gandalf-the-grey|namor-merfolk": {
+   "games": 100,
+   "a_wins": 73,
+   "b_wins": 26
+  },
+  "gandalf-the-grey|nick-fury": {
+   "games": 100,
+   "a_wins": 16,
+   "b_wins": 84
+  },
+  "gandalf-the-grey|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 66,
+   "b_wins": 34
+  },
+  "gandalf-the-grey|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 24,
+   "b_wins": 76
+  },
+  "gandalf-the-grey|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 35,
+   "b_wins": 65
+  },
+  "gandalf-the-grey|scarab-god": {
+   "games": 100,
+   "a_wins": 38,
+   "b_wins": 62
+  },
+  "gandalf-the-grey|she-ra": {
+   "games": 100,
+   "a_wins": 40,
+   "b_wins": 60
+  },
+  "gandalf-the-grey|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 49,
+   "b_wins": 51
+  },
+  "gandalf-the-grey|teval": {
+   "games": 100,
+   "a_wins": 12,
+   "b_wins": 88
+  },
+  "gandalf-the-grey|thanos-obosh": {
+   "games": 100,
+   "a_wins": 13,
+   "b_wins": 85
+  },
+  "gandalf-the-grey|tom-bombadil": {
+   "games": 100,
+   "a_wins": 44,
+   "b_wins": 56
+  },
+  "gandalf-the-grey|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 32,
+   "b_wins": 67
+  },
+  "gandalf-the-grey|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 23,
+   "b_wins": 77
+  },
+  "gandalf-the-grey|winter-soldier": {
+   "games": 100,
+   "a_wins": 31,
+   "b_wins": 69
+  },
+  "gandalf-the-grey|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 83,
+   "b_wins": 15
+  },
+  "jace-multiverse-reforged|lawyer-kynaios-tiro": {
+   "games": 100,
+   "a_wins": 60,
+   "b_wins": 38
+  },
+  "jace-multiverse-reforged|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 86,
+   "b_wins": 14
+  },
+  "jace-multiverse-reforged|man-at-arms": {
+   "games": 100,
+   "a_wins": 53,
+   "b_wins": 47
+  },
+  "jace-multiverse-reforged|miles-morales": {
+   "games": 100,
+   "a_wins": 81,
+   "b_wins": 19
+  },
+  "jace-multiverse-reforged|namor-merfolk": {
+   "games": 100,
+   "a_wins": 92,
+   "b_wins": 8
+  },
+  "jace-multiverse-reforged|nick-fury": {
+   "games": 100,
+   "a_wins": 53,
+   "b_wins": 47
+  },
+  "jace-multiverse-reforged|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 86,
+   "b_wins": 14
+  },
+  "jace-multiverse-reforged|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 75,
+   "b_wins": 25
+  },
+  "jace-multiverse-reforged|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 88,
+   "b_wins": 12
+  },
+  "jace-multiverse-reforged|scarab-god": {
+   "games": 100,
+   "a_wins": 79,
+   "b_wins": 21
+  },
+  "jace-multiverse-reforged|she-ra": {
+   "games": 100,
+   "a_wins": 80,
+   "b_wins": 20
+  },
+  "jace-multiverse-reforged|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 84,
+   "b_wins": 16
+  },
+  "jace-multiverse-reforged|teval": {
+   "games": 100,
+   "a_wins": 57,
+   "b_wins": 43
+  },
+  "jace-multiverse-reforged|thanos-obosh": {
+   "games": 100,
+   "a_wins": 83,
+   "b_wins": 17
+  },
+  "jace-multiverse-reforged|tom-bombadil": {
+   "games": 100,
+   "a_wins": 84,
+   "b_wins": 16
+  },
+  "jace-multiverse-reforged|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 84,
+   "b_wins": 16
+  },
+  "jace-multiverse-reforged|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 69,
+   "b_wins": 31
+  },
+  "jace-multiverse-reforged|winter-soldier": {
+   "games": 100,
+   "a_wins": 63,
+   "b_wins": 37
+  },
+  "jace-multiverse-reforged|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 97,
+   "b_wins": 3
+  },
+  "lawyer-kynaios-tiro|loki-the-deceiver": {
+   "games": 100,
+   "a_wins": 57,
+   "b_wins": 34
+  },
+  "lawyer-kynaios-tiro|man-at-arms": {
+   "games": 100,
+   "a_wins": 35,
+   "b_wins": 64
+  },
+  "lawyer-kynaios-tiro|miles-morales": {
+   "games": 100,
+   "a_wins": 60,
+   "b_wins": 34
+  },
+  "lawyer-kynaios-tiro|namor-merfolk": {
+   "games": 100,
+   "a_wins": 81,
+   "b_wins": 14
+  },
+  "lawyer-kynaios-tiro|nick-fury": {
+   "games": 100,
+   "a_wins": 26,
+   "b_wins": 66
+  },
+  "lawyer-kynaios-tiro|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 70,
+   "b_wins": 26
+  },
+  "lawyer-kynaios-tiro|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 40,
+   "b_wins": 55
+  },
+  "lawyer-kynaios-tiro|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 64,
+   "b_wins": 34
+  },
+  "lawyer-kynaios-tiro|scarab-god": {
+   "games": 100,
+   "a_wins": 38,
+   "b_wins": 60
+  },
+  "lawyer-kynaios-tiro|she-ra": {
+   "games": 100,
+   "a_wins": 64,
+   "b_wins": 28
+  },
+  "lawyer-kynaios-tiro|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 75,
+   "b_wins": 20
+  },
+  "lawyer-kynaios-tiro|teval": {
+   "games": 100,
+   "a_wins": 31,
+   "b_wins": 67
+  },
+  "lawyer-kynaios-tiro|thanos-obosh": {
+   "games": 100,
+   "a_wins": 36,
+   "b_wins": 52
+  },
+  "lawyer-kynaios-tiro|tom-bombadil": {
+   "games": 100,
+   "a_wins": 59,
+   "b_wins": 39
+  },
+  "lawyer-kynaios-tiro|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 54,
+   "b_wins": 39
+  },
+  "lawyer-kynaios-tiro|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 44,
+   "b_wins": 51
+  },
+  "lawyer-kynaios-tiro|winter-soldier": {
+   "games": 100,
+   "a_wins": 30,
+   "b_wins": 69
+  },
+  "lawyer-kynaios-tiro|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 93,
+   "b_wins": 2
+  },
+  "loki-the-deceiver|man-at-arms": {
+   "games": 100,
+   "a_wins": 35,
+   "b_wins": 64
+  },
+  "loki-the-deceiver|miles-morales": {
+   "games": 100,
+   "a_wins": 50,
+   "b_wins": 50
+  },
+  "loki-the-deceiver|namor-merfolk": {
+   "games": 100,
+   "a_wins": 90,
+   "b_wins": 10
+  },
+  "loki-the-deceiver|nick-fury": {
+   "games": 100,
+   "a_wins": 20,
+   "b_wins": 80
+  },
+  "loki-the-deceiver|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 81,
+   "b_wins": 19
+  },
+  "loki-the-deceiver|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 27,
+   "b_wins": 72
+  },
+  "loki-the-deceiver|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 57,
+   "b_wins": 43
+  },
+  "loki-the-deceiver|scarab-god": {
+   "games": 100,
+   "a_wins": 51,
+   "b_wins": 49
+  },
+  "loki-the-deceiver|she-ra": {
+   "games": 100,
+   "a_wins": 71,
+   "b_wins": 29
+  },
+  "loki-the-deceiver|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 76,
+   "b_wins": 24
+  },
+  "loki-the-deceiver|teval": {
+   "games": 100,
+   "a_wins": 32,
+   "b_wins": 68
+  },
+  "loki-the-deceiver|thanos-obosh": {
+   "games": 100,
+   "a_wins": 41,
+   "b_wins": 55
+  },
+  "loki-the-deceiver|tom-bombadil": {
+   "games": 100,
+   "a_wins": 60,
+   "b_wins": 40
+  },
+  "loki-the-deceiver|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 57,
+   "b_wins": 43
+  },
+  "loki-the-deceiver|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 42,
+   "b_wins": 58
+  },
+  "loki-the-deceiver|winter-soldier": {
+   "games": 100,
+   "a_wins": 37,
+   "b_wins": 63
+  },
+  "loki-the-deceiver|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 95,
+   "b_wins": 3
+  },
+  "man-at-arms|miles-morales": {
+   "games": 100,
+   "a_wins": 71,
+   "b_wins": 28
+  },
+  "man-at-arms|namor-merfolk": {
+   "games": 100,
+   "a_wins": 89,
+   "b_wins": 11
+  },
+  "man-at-arms|nick-fury": {
+   "games": 100,
+   "a_wins": 50,
+   "b_wins": 50
+  },
+  "man-at-arms|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 82,
+   "b_wins": 18
+  },
+  "man-at-arms|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 52,
+   "b_wins": 48
+  },
+  "man-at-arms|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 71,
+   "b_wins": 29
+  },
+  "man-at-arms|scarab-god": {
+   "games": 100,
+   "a_wins": 78,
+   "b_wins": 22
+  },
+  "man-at-arms|she-ra": {
+   "games": 100,
+   "a_wins": 73,
+   "b_wins": 27
+  },
+  "man-at-arms|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 89,
+   "b_wins": 11
+  },
+  "man-at-arms|teval": {
+   "games": 100,
+   "a_wins": 35,
+   "b_wins": 65
+  },
+  "man-at-arms|thanos-obosh": {
+   "games": 100,
+   "a_wins": 67,
+   "b_wins": 33
+  },
+  "man-at-arms|tom-bombadil": {
+   "games": 100,
+   "a_wins": 75,
+   "b_wins": 25
+  },
+  "man-at-arms|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 73,
+   "b_wins": 27
+  },
+  "man-at-arms|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 67,
+   "b_wins": 33
+  },
+  "man-at-arms|winter-soldier": {
+   "games": 100,
+   "a_wins": 52,
+   "b_wins": 48
+  },
+  "man-at-arms|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 93,
+   "b_wins": 6
+  },
+  "miles-morales|namor-merfolk": {
+   "games": 100,
+   "a_wins": 92,
+   "b_wins": 8
+  },
+  "miles-morales|nick-fury": {
+   "games": 100,
+   "a_wins": 27,
+   "b_wins": 73
+  },
+  "miles-morales|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 82,
+   "b_wins": 18
+  },
+  "miles-morales|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 37,
+   "b_wins": 63
+  },
+  "miles-morales|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 58,
+   "b_wins": 42
+  },
+  "miles-morales|scarab-god": {
+   "games": 100,
+   "a_wins": 56,
+   "b_wins": 44
+  },
+  "miles-morales|she-ra": {
+   "games": 100,
+   "a_wins": 50,
+   "b_wins": 50
+  },
+  "miles-morales|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 61,
+   "b_wins": 39
+  },
+  "miles-morales|teval": {
+   "games": 100,
+   "a_wins": 26,
+   "b_wins": 74
+  },
+  "miles-morales|thanos-obosh": {
+   "games": 100,
+   "a_wins": 35,
+   "b_wins": 65
+  },
+  "miles-morales|tom-bombadil": {
+   "games": 100,
+   "a_wins": 48,
+   "b_wins": 52
+  },
+  "miles-morales|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 49,
+   "b_wins": 51
+  },
+  "miles-morales|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 24,
+   "b_wins": 76
+  },
+  "miles-morales|winter-soldier": {
+   "games": 100,
+   "a_wins": 29,
+   "b_wins": 71
+  },
+  "miles-morales|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 92,
+   "b_wins": 7
+  },
+  "namor-merfolk|nick-fury": {
+   "games": 100,
+   "a_wins": 8,
+   "b_wins": 92
+  },
+  "namor-merfolk|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 38,
+   "b_wins": 61
+  },
+  "namor-merfolk|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 10,
+   "b_wins": 90
+  },
+  "namor-merfolk|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 21,
+   "b_wins": 79
+  },
+  "namor-merfolk|scarab-god": {
+   "games": 100,
+   "a_wins": 29,
+   "b_wins": 71
+  },
+  "namor-merfolk|she-ra": {
+   "games": 100,
+   "a_wins": 17,
+   "b_wins": 83
+  },
+  "namor-merfolk|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 30,
+   "b_wins": 70
+  },
+  "namor-merfolk|teval": {
+   "games": 100,
+   "a_wins": 6,
+   "b_wins": 94
+  },
+  "namor-merfolk|thanos-obosh": {
+   "games": 100,
+   "a_wins": 7,
+   "b_wins": 92
+  },
+  "namor-merfolk|tom-bombadil": {
+   "games": 100,
+   "a_wins": 26,
+   "b_wins": 74
+  },
+  "namor-merfolk|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 12,
+   "b_wins": 88
+  },
+  "namor-merfolk|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 11,
+   "b_wins": 89
+  },
+  "namor-merfolk|winter-soldier": {
+   "games": 100,
+   "a_wins": 19,
+   "b_wins": 81
+  },
+  "namor-merfolk|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 59,
+   "b_wins": 28
+  },
+  "nick-fury|norman-sinister-six": {
+   "games": 100,
+   "a_wins": 88,
+   "b_wins": 12
+  },
+  "nick-fury|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 65,
+   "b_wins": 35
+  },
+  "nick-fury|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 78,
+   "b_wins": 22
+  },
+  "nick-fury|scarab-god": {
+   "games": 100,
+   "a_wins": 82,
+   "b_wins": 18
+  },
+  "nick-fury|she-ra": {
+   "games": 100,
+   "a_wins": 73,
+   "b_wins": 27
+  },
+  "nick-fury|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 79,
+   "b_wins": 21
+  },
+  "nick-fury|teval": {
+   "games": 100,
+   "a_wins": 47,
+   "b_wins": 53
+  },
+  "nick-fury|thanos-obosh": {
+   "games": 100,
+   "a_wins": 63,
+   "b_wins": 35
+  },
+  "nick-fury|tom-bombadil": {
+   "games": 100,
+   "a_wins": 79,
+   "b_wins": 21
+  },
+  "nick-fury|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 69,
+   "b_wins": 31
+  },
+  "nick-fury|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 57,
+   "b_wins": 43
+  },
+  "nick-fury|winter-soldier": {
+   "games": 100,
+   "a_wins": 54,
+   "b_wins": 46
+  },
+  "nick-fury|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 95,
+   "b_wins": 4
+  },
+  "norman-sinister-six|quintorius-lorehold": {
+   "games": 100,
+   "a_wins": 11,
+   "b_wins": 89
+  },
+  "norman-sinister-six|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 42,
+   "b_wins": 58
+  },
+  "norman-sinister-six|scarab-god": {
+   "games": 100,
+   "a_wins": 38,
+   "b_wins": 62
+  },
+  "norman-sinister-six|she-ra": {
+   "games": 100,
+   "a_wins": 28,
+   "b_wins": 72
+  },
+  "norman-sinister-six|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 34,
+   "b_wins": 66
+  },
+  "norman-sinister-six|teval": {
+   "games": 100,
+   "a_wins": 10,
+   "b_wins": 90
+  },
+  "norman-sinister-six|thanos-obosh": {
+   "games": 100,
+   "a_wins": 9,
+   "b_wins": 90
+  },
+  "norman-sinister-six|tom-bombadil": {
+   "games": 100,
+   "a_wins": 42,
+   "b_wins": 58
+  },
+  "norman-sinister-six|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 27,
+   "b_wins": 73
+  },
+  "norman-sinister-six|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 6,
+   "b_wins": 94
+  },
+  "norman-sinister-six|winter-soldier": {
+   "games": 100,
+   "a_wins": 17,
+   "b_wins": 83
+  },
+  "norman-sinister-six|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 88,
+   "b_wins": 12
+  },
+  "quintorius-lorehold|sauron-dark-lord": {
+   "games": 100,
+   "a_wins": 69,
+   "b_wins": 31
+  },
+  "quintorius-lorehold|scarab-god": {
+   "games": 100,
+   "a_wins": 63,
+   "b_wins": 37
+  },
+  "quintorius-lorehold|she-ra": {
+   "games": 100,
+   "a_wins": 78,
+   "b_wins": 22
+  },
+  "quintorius-lorehold|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 72,
+   "b_wins": 28
+  },
+  "quintorius-lorehold|teval": {
+   "games": 100,
+   "a_wins": 29,
+   "b_wins": 71
+  },
+  "quintorius-lorehold|thanos-obosh": {
+   "games": 100,
+   "a_wins": 52,
+   "b_wins": 44
+  },
+  "quintorius-lorehold|tom-bombadil": {
+   "games": 100,
+   "a_wins": 66,
+   "b_wins": 34
+  },
+  "quintorius-lorehold|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 58,
+   "b_wins": 42
+  },
+  "quintorius-lorehold|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 48,
+   "b_wins": 52
+  },
+  "quintorius-lorehold|winter-soldier": {
+   "games": 100,
+   "a_wins": 46,
+   "b_wins": 53
+  },
+  "quintorius-lorehold|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 97,
+   "b_wins": 3
+  },
+  "sauron-dark-lord|scarab-god": {
+   "games": 100,
+   "a_wins": 57,
+   "b_wins": 42
+  },
+  "sauron-dark-lord|she-ra": {
+   "games": 100,
+   "a_wins": 54,
+   "b_wins": 46
+  },
+  "sauron-dark-lord|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 62,
+   "b_wins": 38
+  },
+  "sauron-dark-lord|teval": {
+   "games": 100,
+   "a_wins": 16,
+   "b_wins": 84
+  },
+  "sauron-dark-lord|thanos-obosh": {
+   "games": 100,
+   "a_wins": 24,
+   "b_wins": 75
+  },
+  "sauron-dark-lord|tom-bombadil": {
+   "games": 100,
+   "a_wins": 57,
+   "b_wins": 43
+  },
+  "sauron-dark-lord|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 55,
+   "b_wins": 45
+  },
+  "sauron-dark-lord|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 29,
+   "b_wins": 71
+  },
+  "sauron-dark-lord|winter-soldier": {
+   "games": 100,
+   "a_wins": 30,
+   "b_wins": 70
+  },
+  "sauron-dark-lord|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 89,
+   "b_wins": 9
+  },
+  "scarab-god|she-ra": {
+   "games": 100,
+   "a_wins": 60,
+   "b_wins": 40
+  },
+  "scarab-god|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 69,
+   "b_wins": 31
+  },
+  "scarab-god|teval": {
+   "games": 100,
+   "a_wins": 18,
+   "b_wins": 82
+  },
+  "scarab-god|thanos-obosh": {
+   "games": 100,
+   "a_wins": 30,
+   "b_wins": 67
+  },
+  "scarab-god|tom-bombadil": {
+   "games": 100,
+   "a_wins": 68,
+   "b_wins": 32
+  },
+  "scarab-god|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 59,
+   "b_wins": 41
+  },
+  "scarab-god|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 41,
+   "b_wins": 59
+  },
+  "scarab-god|winter-soldier": {
+   "games": 100,
+   "a_wins": 20,
+   "b_wins": 80
+  },
+  "scarab-god|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 80,
+   "b_wins": 16
+  },
+  "she-ra|terra-herald-of-hope": {
+   "games": 100,
+   "a_wins": 54,
+   "b_wins": 46
+  },
+  "she-ra|teval": {
+   "games": 100,
+   "a_wins": 11,
+   "b_wins": 89
+  },
+  "she-ra|thanos-obosh": {
+   "games": 100,
+   "a_wins": 15,
+   "b_wins": 83
+  },
+  "she-ra|tom-bombadil": {
+   "games": 100,
+   "a_wins": 35,
+   "b_wins": 65
+  },
+  "she-ra|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 34,
+   "b_wins": 66
+  },
+  "she-ra|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 20,
+   "b_wins": 79
+  },
+  "she-ra|winter-soldier": {
+   "games": 100,
+   "a_wins": 35,
+   "b_wins": 64
+  },
+  "she-ra|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 81,
+   "b_wins": 12
+  },
+  "terra-herald-of-hope|teval": {
+   "games": 100,
+   "a_wins": 10,
+   "b_wins": 90
+  },
+  "terra-herald-of-hope|thanos-obosh": {
+   "games": 100,
+   "a_wins": 16,
+   "b_wins": 81
+  },
+  "terra-herald-of-hope|tom-bombadil": {
+   "games": 100,
+   "a_wins": 38,
+   "b_wins": 62
+  },
+  "terra-herald-of-hope|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 32,
+   "b_wins": 68
+  },
+  "terra-herald-of-hope|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 19,
+   "b_wins": 80
+  },
+  "terra-herald-of-hope|winter-soldier": {
+   "games": 100,
+   "a_wins": 25,
+   "b_wins": 75
+  },
+  "terra-herald-of-hope|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 84,
+   "b_wins": 12
+  },
+  "teval|thanos-obosh": {
+   "games": 100,
+   "a_wins": 74,
+   "b_wins": 26
+  },
+  "teval|tom-bombadil": {
+   "games": 100,
+   "a_wins": 77,
+   "b_wins": 23
+  },
+  "teval|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 76,
+   "b_wins": 24
+  },
+  "teval|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 70,
+   "b_wins": 30
+  },
+  "teval|winter-soldier": {
+   "games": 100,
+   "a_wins": 56,
+   "b_wins": 44
+  },
+  "teval|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 95,
+   "b_wins": 5
+  },
+  "thanos-obosh|tom-bombadil": {
+   "games": 100,
+   "a_wins": 61,
+   "b_wins": 36
+  },
+  "thanos-obosh|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 57,
+   "b_wins": 40
+  },
+  "thanos-obosh|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 50,
+   "b_wins": 46
+  },
+  "thanos-obosh|winter-soldier": {
+   "games": 100,
+   "a_wins": 47,
+   "b_wins": 53
+  },
+  "thanos-obosh|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 90,
+   "b_wins": 1
+  },
+  "tom-bombadil|tom-bombadil-oldest": {
+   "games": 100,
+   "a_wins": 44,
+   "b_wins": 56
+  },
+  "tom-bombadil|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 26,
+   "b_wins": 74
+  },
+  "tom-bombadil|winter-soldier": {
+   "games": 100,
+   "a_wins": 27,
+   "b_wins": 72
+  },
+  "tom-bombadil|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 81,
+   "b_wins": 11
+  },
+  "tom-bombadil-oldest|ultron-the-annihilator": {
+   "games": 100,
+   "a_wins": 54,
+   "b_wins": 46
+  },
+  "tom-bombadil-oldest|winter-soldier": {
+   "games": 100,
+   "a_wins": 33,
+   "b_wins": 67
+  },
+  "tom-bombadil-oldest|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 89,
+   "b_wins": 6
+  },
+  "ultron-the-annihilator|winter-soldier": {
+   "games": 100,
+   "a_wins": 50,
+   "b_wins": 50
+  },
+  "ultron-the-annihilator|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 99,
+   "b_wins": 1
+  },
+  "winter-soldier|zaxara-hail-hydra": {
+   "games": 100,
+   "a_wins": 92,
+   "b_wins": 8
+  }
+ }
+}

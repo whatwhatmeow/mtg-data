@@ -1,0 +1,49 @@
+{
+ "n": 8000,
+ "seed": 43,
+ "crashes": 0,
+ "timeouts": 393,
+ "crash_examples": [],
+ "decks": {
+  "doctor-doom": {
+   "games": 4023,
+   "wins": 1312,
+   "round_sum": 14370
+  },
+  "lawyer-kynaios-tiro": {
+   "games": 4010,
+   "wins": 847,
+   "round_sum": 11291
+  },
+  "thanos-obosh": {
+   "games": 3974,
+   "wins": 524,
+   "round_sum": 7870
+  },
+  "doom-unrivaled": {
+   "games": 3985,
+   "wins": 2658,
+   "round_sum": 18765
+  },
+  "bruce-banner-hulk": {
+   "games": 4047,
+   "wins": 336,
+   "round_sum": 4257
+  },
+  "miles-morales": {
+   "games": 3977,
+   "wins": 479,
+   "round_sum": 6915
+  },
+  "she-ra": {
+   "games": 3983,
+   "wins": 143,
+   "round_sum": 2087
+  },
+  "cloud": {
+   "games": 4001,
+   "wins": 1308,
+   "round_sum": 15656
+  }
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "n": 40000,
+ "seed": 41,
+ "crashes": 0,
+ "timeouts": 1273,
+ "crash_examples": [],
+ "decks": {
+  "norman-sinister-six": {
+   "games": 4280,
+   "wins": 326,
+   "round_sum": 4803
+  },
+  "miles-morales": {
+   "games": 4316,
+   "wins": 1070,
+   "round_sum": 15041
+  },
+  "fdc-thopters": {
+   "games": 4359,
+   "wins": 257,
+   "round_sum": 3735
+  },
+  "fantastic-four": {
+   "games": 4285,
+   "wins": 1161,
+   "round_sum": 14007
+  },
+  "zaxara-hail-hydra": {
+   "games": 4299,
+   "wins": 105,
+   "round_sum": 1550
+  },
+  "lawyer-kynaios-tiro": {
+   "games": 4281,
+   "wins": 1530,
+   "round_sum": 20957
+  },
+  "winter-soldier": {
+   "games": 4290,
+   "wins": 1943,
+   "round_sum": 22816
+  },
+  "jace-multiverse-reforged": {
+   "games": 4300,
+   "wins": 1799,
+   "round_sum": 21957
+  },
+  "avatar-aang": {
+   "games": 4335,
+   "wins": 1189,
+   "round_sum": 15818
+  },
+  "fdc-zombies": {
+   "games": 4314,
+   "wins": 424,
+   "round_sum": 5442
+  },
+  "avengers-assemble": {
+   "games": 4346,
+   "wins": 1329,
+   "round_sum": 16615
+  },
+  "she-ra": {
+   "games": 4245,
+   "wins": 496,
+   "round_sum": 7054
+  },
+  "doom-unrivaled": {
+   "games": 4442,
+   "wins": 2990,
+   "round_sum": 21964
+  },
+  "man-at-arms": {
+   "games": 4413,
+   "wins": 1242,
+   "round_sum": 14876
+  },
+  "gandalf-the-grey": {
+   "games": 4410,
+   "wins": 516,
+   "round_sum": 7395
+  },
+  "black-panther": {
+   "games": 4408,
+   "wins": 536,
+   "round_sum": 7542
+  },
+  "cosmic-spider-man": {
+   "games": 4223,
+   "wins": 1432,
+   "round_sum": 20263
+  },
+  "beorn-bears": {
+   "games": 4390,
+   "wins": 1051,
+   "round_sum": 12877
+  },
+  "scarab-god": {
+   "games": 4219,
+   "wins": 1134,
+   "round_sum": 15135
+  },
+  "fdc-dragons": {
+   "games": 4332,
+   "wins": 907,
+   "round_sum": 11914
+  },
+  "bruce-banner-hulk": {
+   "games": 4156,
+   "wins": 741,
+   "round_sum": 9240
+  },
+  "nick-fury": {
+   "games": 4123,
+   "wins": 1517,
+   "round_sum": 19120
+  },
+  "teval": {
+   "games": 4380,
+   "wins": 1379,
+   "round_sum": 16375
+  },
+  "doctor-doom": {
+   "games": 4271,
+   "wins": 1915,
+   "round_sum": 20390
+  },
+  "cloud": {
+   "games": 4443,
+   "wins": 1823,
+   "round_sum": 21479
+  },
+  "fdc-angels": {
+   "games": 4321,
+   "wins": 1166,
+   "round_sum": 15827
+  },
+  "loki-the-deceiver": {
+   "games": 4321,
+   "wins": 319,
+   "round_sum": 4660
+  },
+  "quintorius-lorehold": {
+   "games": 4309,
+   "wins": 1346,
+   "round_sum": 19242
+  },
+  "captain-america-first-avenger": {
+   "games": 4373,
+   "wins": 1796,
+   "round_sum": 21742
+  },
+  "sauron-dark-lord": {
+   "games": 4243,
+   "wins": 471,
+   "round_sum": 6740
+  },
+  "thanos-obosh": {
+   "games": 4402,
+   "wins": 974,
+   "round_sum": 15113
+  },
+  "terra-herald-of-hope": {
+   "games": 4371,
+   "wins": 310,
+   "round_sum": 4407
+  },
+  "ultron-the-annihilator": {
+   "games": 4419,
+   "wins": 654,
+   "round_sum": 8844
+  },
+  "tom-bombadil-oldest": {
+   "games": 4291,
+   "wins": 826,
+   "round_sum": 11994
+  },
+  "fdc-dinos": {
+   "games": 4346,
+   "wins": 949,
+   "round_sum": 12624
+  },
+  "namor-merfolk": {
+   "games": 4449,
+   "wins": 97,
+   "round_sum": 1357
+  },
+  "tom-bombadil": {
+   "games": 4295,
+   "wins": 1007,
+   "round_sum": 13723
+  }
+ }
+}

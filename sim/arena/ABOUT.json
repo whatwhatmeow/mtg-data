@@ -14,7 +14,8 @@
   "modules/": "one file per deck engine; each registers hooks by card name, so a card's logic works in every deck that runs it",
   "run.py": "CLI and multiprocessing",
   "gear.py": "Equipment and 'Enchant creature' Auras: parse() reads stats (flat, per-thing, base P/T), granted keywords (incl. while legendary), equip costs (conditional, life, Plate Armor), germs and token-carriers, auto-attach, Hammer of Nazahn/Sai/Hero's Blade attaching, hit/attack/dies triggers, Jitte, Genji Glove, Helm of the Host, Panther Habit, Konda's Banner, Vorpal Sword, Angelic Destiny; hostile Auras (loses all abilities, doesn't untap) read as removal. Engine side: attach/detach, equip step at the end of main 1 (best value per mana, keeps reserve), equipment tutors fetch the best gear.",
-  "modules/flip.py": "shared: transforming heroes ('{cost}: Transform X. Activate only as a sorcery' — 11 cards in the data, incl. Jennifer Walters, Tony Stark, Monica Rambeau, Miles, Peter Parker, Gwen, Eddie Brock, King T'Challa, Norman Osborn); cards.back_card() builds the back face; a transformed card returns to its front face when it leaves. Also the ability-only mana pool (Karolina Dean, Shang-Chi)."
+  "modules/flip.py": "shared: transforming heroes ('{cost}: Transform X. Activate only as a sorcery' — 11 cards in the data, incl. Jennifer Walters, Tony Stark, Monica Rambeau, Miles, Peter Parker, Gwen, Eddie Brock, King T'Challa, Norman Osborn); cards.back_card() builds the back face; a transformed card returns to its front face when it leaves. Also the ability-only mana pool (Karolina Dean, Shang-Chi).",
+  "export.py": "Step 3 full vault run (pods, duels, S-tier pods, every saved version) -> results/arena/<date>/ JSON + the dashboard CSVs"
  },
  "models": "Parsed generically: lands (colors, enters tapped), rocks/dorks/signets/treasure, land ramp, draw, tokens, targeted removal (destroy/exile/damage/bounce/tuck), wipes (incl. X>=5 Martial Coup style), counterspells, drain, lifegain, tutors, reanimation, anthems, team pumps, protection instants, monarch, generic planeswalker +/- abilities.",
  "modules_done": [
@@ -95,5 +96,14 @@
   "scarab-god": "6.6% -> 25.1% (13.5); wins include ~1 in 20 by decking",
   "unchanged": "doom-unrivaled 67.9 -> 65.3, doctor-doom 45.1 -> 43.4",
   "whole vault pods (2000), all Step 2 modules in": "doom-unrivaled 72, cloud 47, doctor-doom 44, captain-america 43, winter-soldier 40, jace 38, quintorius 37, teval 36, nick-fury 34, lawyer 34, man-at-arms 31, avengers-assemble 31, cosmic-spider-man 30, fdc-angels 29, fantastic-four 27, tom-bombadil 27, scarab-god 25, beorn-bears 25, bruce-banner-hulk 23, miles-morales 23, thanos-obosh 22, tom-bombadil-oldest 21, avatar-aang 20, fdc-dragons 20, fdc-dinos 18, ultron 16, fdc-zombies 12, she-ra 12, gandalf 12, black-panther 11, sauron 11, terra 10, norman-sinister-six 9, loki 8, fdc-thopters 4, zaxara 2, namor 1; 0 crashes, 58 timeouts (121 before Step 2's last session). This is a smoke test, not the Step 3 run."
+ },
+ "results_2026-12-05_step3": {
+  "where": "results/arena/2026-12-05/ (pods.json, stier.json, duels.json, versions.json, arena_decks.csv, arena_matchups.csv)",
+  "recipe": "40,000 random 4-player pods (seed 41); every pairing 100 1v1 games alternating first seat; 8,000 S-tier-only pods (seed 43); main + every saved version in 1,500 field pods each (seed0 7)",
+  "health": "0 crashes; 1,273 pod timeouts (3.2%); 294 drawn duels",
+  "published": "Vault Arena dashboard datasets and vault meta/power (measured floor/ceiling) updated Dec 5 2026",
+  "stale_versions": "skipped, their out-lists cut cards the main list no longer has: cloud Upgrade/Ideal, gandalf-the-grey Bang for the Buck/Ideal (B2)/Ideal (B3)",
+  "suspect": "zaxara-hail-hydra 2.9% and namor-merfolk 2.1% look like sim blind spots; tom-bombadil 23.7% and bruce-banner-hulk 18.3% far below judged power, worth a game-log look",
+  "caveat": "pods/stier/duels/versions were run before export.py pinned PYTHONHASHSEED in workers, so a rerun can differ by ~0.1-0.5 points"
  }
 }

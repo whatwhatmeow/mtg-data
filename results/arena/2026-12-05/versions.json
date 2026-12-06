@@ -1,0 +1,761 @@
+{
+ "n": 1500,
+ "decks": {
+  "avatar-aang": {
+   "main": {
+    "deck": "avatar-aang",
+    "games": 1500,
+    "win": 0.2813333333333333,
+    "avg_round": 13.345971563981042,
+    "timeouts": 35,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "avengers-assemble": {
+   "main": {
+    "deck": "avengers-assemble",
+    "games": 1500,
+    "win": 0.31133333333333335,
+    "avg_round": 12.524625267665954,
+    "timeouts": 35,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "High B2": {
+    "deck": "avengers-assemble@High B2",
+    "games": 1500,
+    "win": 0.37733333333333335,
+    "avg_round": 12.118374558303888,
+    "timeouts": 24,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "B3": {
+    "deck": "avengers-assemble@B3",
+    "games": 1500,
+    "win": 0.34933333333333333,
+    "avg_round": 12.11259541984733,
+    "timeouts": 29,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "beorn-bears": {
+   "main": {
+    "deck": "beorn-bears",
+    "games": 1500,
+    "win": 0.24,
+    "avg_round": 12.130555555555556,
+    "timeouts": 18,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "black-panther": {
+   "main": {
+    "deck": "black-panther",
+    "games": 1500,
+    "win": 0.11,
+    "avg_round": 13.67878787878788,
+    "timeouts": 34,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "bruce-banner-hulk": {
+   "main": {
+    "deck": "bruce-banner-hulk",
+    "games": 1500,
+    "win": 0.18333333333333332,
+    "avg_round": 12.701818181818181,
+    "timeouts": 32,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Sleeve Tonight": {
+    "deck": "bruce-banner-hulk@Sleeve Tonight",
+    "games": 1500,
+    "win": 0.18666666666666668,
+    "avg_round": 12.525,
+    "timeouts": 25,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "captain-america-first-avenger": {
+   "main": {
+    "deck": "captain-america-first-avenger",
+    "games": 1500,
+    "win": 0.4026666666666667,
+    "avg_round": 11.9817880794702,
+    "timeouts": 26,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Marvel only": {
+    "deck": "captain-america-first-avenger@Marvel only",
+    "games": 1500,
+    "win": 0.396,
+    "avg_round": 12.5,
+    "timeouts": 28,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "cloud": {
+   "main": {
+    "deck": "cloud",
+    "games": 1500,
+    "win": 0.44266666666666665,
+    "avg_round": 11.718373493975903,
+    "timeouts": 11,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Upgrade": {
+    "skipped": "version cuts cards the main list no longer has",
+    "stale_outs": [
+     "Conformer Shuriken",
+     "Explorer's Scope",
+     "Heidegger, Shinra Executive",
+     "Hero's Heirloom",
+     "Inspiring Statuary",
+     "Professor Hojo",
+     "SOLDIER Military Program",
+     "Unfinished Business",
+     "Vanquish the Horde"
+    ]
+   },
+   "Ideal": {
+    "skipped": "version cuts cards the main list no longer has",
+    "stale_outs": [
+     "Conformer Shuriken",
+     "Explorer's Scope",
+     "Heidegger, Shinra Executive",
+     "Hero's Heirloom",
+     "Inspiring Statuary",
+     "Professor Hojo",
+     "SOLDIER Military Program",
+     "Unfinished Business",
+     "Vanquish the Horde"
+    ]
+   }
+  },
+  "cosmic-spider-man": {
+   "main": {
+    "deck": "cosmic-spider-man",
+    "games": 1500,
+    "win": 0.338,
+    "avg_round": 14.019723865877712,
+    "timeouts": 46,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Nov 15 pain lands": {
+    "deck": "cosmic-spider-man@Nov 15 pain lands",
+    "games": 1500,
+    "win": 0.3313333333333333,
+    "avg_round": 13.917505030181086,
+    "timeouts": 39,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "doctor-doom": {
+   "main": {
+    "deck": "doctor-doom",
+    "games": 1500,
+    "win": 0.43266666666666664,
+    "avg_round": 10.681047765793528,
+    "timeouts": 8,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Upgrade": {
+    "deck": "doctor-doom@Upgrade",
+    "games": 1500,
+    "win": 0.43333333333333335,
+    "avg_round": 10.80923076923077,
+    "timeouts": 8,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Ideal": {
+    "deck": "doctor-doom@Ideal",
+    "games": 1500,
+    "win": 0.446,
+    "avg_round": 10.899850523168908,
+    "timeouts": 7,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "doom-unrivaled": {
+   "main": {
+    "deck": "doom-unrivaled",
+    "games": 1500,
+    "win": 0.6526666666666666,
+    "avg_round": 7.14708886618999,
+    "timeouts": 14,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Latverian Black Market": {
+    "deck": "doom-unrivaled@Latverian Black Market",
+    "games": 1500,
+    "win": 0.6886666666666666,
+    "avg_round": 7.18973862536302,
+    "timeouts": 21,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "God Emperor Doom": {
+    "deck": "doom-unrivaled@God Emperor Doom",
+    "games": 1500,
+    "win": 0.7186666666666667,
+    "avg_round": 7.164192949907235,
+    "timeouts": 16,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "fantastic-four": {
+   "main": {
+    "deck": "fantastic-four",
+    "games": 1500,
+    "win": 0.25066666666666665,
+    "avg_round": 12.351063829787234,
+    "timeouts": 19,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "B3": {
+    "deck": "fantastic-four@B3",
+    "games": 1500,
+    "win": 0.252,
+    "avg_round": 12.182539682539682,
+    "timeouts": 24,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Sleeved (Nov 24)": {
+    "deck": "fantastic-four@Sleeved (Nov 24)",
+    "games": 1500,
+    "win": 0.19133333333333333,
+    "avg_round": 12.655052264808363,
+    "timeouts": 35,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "fdc-angels": {
+   "main": {
+    "deck": "fdc-angels",
+    "games": 1500,
+    "win": 0.2773333333333333,
+    "avg_round": 13.60576923076923,
+    "timeouts": 51,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "fdc-dinos": {
+   "main": {
+    "deck": "fdc-dinos",
+    "games": 1500,
+    "win": 0.216,
+    "avg_round": 13.682098765432098,
+    "timeouts": 33,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "fdc-dragons": {
+   "main": {
+    "deck": "fdc-dragons",
+    "games": 1500,
+    "win": 0.206,
+    "avg_round": 12.857605177993527,
+    "timeouts": 34,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "fdc-thopters": {
+   "main": {
+    "deck": "fdc-thopters",
+    "games": 1500,
+    "win": 0.06733333333333333,
+    "avg_round": 13.970297029702971,
+    "timeouts": 53,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "fdc-zombies": {
+   "main": {
+    "deck": "fdc-zombies",
+    "games": 1500,
+    "win": 0.11,
+    "avg_round": 12.672727272727272,
+    "timeouts": 35,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "gandalf-the-grey": {
+   "main": {
+    "deck": "gandalf-the-grey",
+    "games": 1500,
+    "win": 0.13266666666666665,
+    "avg_round": 13.959798994974875,
+    "timeouts": 32,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Bang for the Buck": {
+    "skipped": "version cuts cards the main list no longer has",
+    "stale_outs": [
+     "Feed the Flames",
+     "Scorching Dragonfire",
+     "Tome Blast"
+    ]
+   },
+   "Ideal (B2)": {
+    "skipped": "version cuts cards the main list no longer has",
+    "stale_outs": [
+     "Feed the Flames",
+     "Scorching Dragonfire",
+     "Tome Blast"
+    ]
+   },
+   "Ideal (B3)": {
+    "skipped": "version cuts cards the main list no longer has",
+    "stale_outs": [
+     "Feed the Flames",
+     "Scorching Dragonfire",
+     "Tome Blast"
+    ]
+   }
+  },
+  "jace-multiverse-reforged": {
+   "main": {
+    "deck": "jace-multiverse-reforged",
+    "games": 1500,
+    "win": 0.438,
+    "avg_round": 12.150684931506849,
+    "timeouts": 18,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Top 14 swaps": {
+    "deck": "jace-multiverse-reforged@Top 14 swaps",
+    "games": 1500,
+    "win": 0.5226666666666666,
+    "avg_round": 12.621173469387756,
+    "timeouts": 34,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "lawyer-kynaios-tiro": {
+   "main": {
+    "deck": "lawyer-kynaios-tiro",
+    "games": 1500,
+    "win": 0.3413333333333333,
+    "avg_round": 13.90625,
+    "timeouts": 142,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Upgrade": {
+    "deck": "lawyer-kynaios-tiro@Upgrade",
+    "games": 1500,
+    "win": 0.36866666666666664,
+    "avg_round": 13.448462929475587,
+    "timeouts": 131,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Ideal": {
+    "deck": "lawyer-kynaios-tiro@Ideal",
+    "games": 1500,
+    "win": 0.33066666666666666,
+    "avg_round": 13.608870967741936,
+    "timeouts": 123,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "loki-the-deceiver": {
+   "main": {
+    "deck": "loki-the-deceiver",
+    "games": 1500,
+    "win": 0.082,
+    "avg_round": 14.203252032520325,
+    "timeouts": 40,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Bracket 3": {
+    "deck": "loki-the-deceiver@Bracket 3",
+    "games": 1500,
+    "win": 0.07666666666666666,
+    "avg_round": 14.121739130434783,
+    "timeouts": 64,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "man-at-arms": {
+   "main": {
+    "deck": "man-at-arms",
+    "games": 1500,
+    "win": 0.284,
+    "avg_round": 11.81924882629108,
+    "timeouts": 29,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Upgrade": {
+    "deck": "man-at-arms@Upgrade",
+    "games": 1500,
+    "win": 0.2866666666666667,
+    "avg_round": 11.904651162790698,
+    "timeouts": 23,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Ideal": {
+    "deck": "man-at-arms@Ideal",
+    "games": 1500,
+    "win": 0.284,
+    "avg_round": 12.086854460093896,
+    "timeouts": 31,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "miles-morales": {
+   "main": {
+    "deck": "miles-morales",
+    "games": 1500,
+    "win": 0.25866666666666666,
+    "avg_round": 14.25257731958763,
+    "timeouts": 34,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "namor-merfolk": {
+   "main": {
+    "deck": "namor-merfolk",
+    "games": 1500,
+    "win": 0.020666666666666667,
+    "avg_round": 14.612903225806452,
+    "timeouts": 55,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "nick-fury": {
+   "main": {
+    "deck": "nick-fury",
+    "games": 1500,
+    "win": 0.36933333333333335,
+    "avg_round": 12.45667870036101,
+    "timeouts": 24,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Bracket 3": {
+    "deck": "nick-fury@Bracket 3",
+    "games": 1500,
+    "win": 0.368,
+    "avg_round": 12.731884057971014,
+    "timeouts": 35,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "norman-sinister-six": {
+   "main": {
+    "deck": "norman-sinister-six",
+    "games": 1500,
+    "win": 0.08333333333333333,
+    "avg_round": 14.624,
+    "timeouts": 62,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "B2 power + Agent": {
+    "deck": "norman-sinister-six@B2 power + Agent",
+    "games": 1500,
+    "win": 0.09333333333333334,
+    "avg_round": 14.771428571428572,
+    "timeouts": 59,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Sleeved (Nov 19)": {
+    "deck": "norman-sinister-six@Sleeved (Nov 19)",
+    "games": 1500,
+    "win": 0.096,
+    "avg_round": 14.73611111111111,
+    "timeouts": 63,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "quintorius-lorehold": {
+   "main": {
+    "deck": "quintorius-lorehold",
+    "games": 1500,
+    "win": 0.30666666666666664,
+    "avg_round": 14.165217391304347,
+    "timeouts": 77,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "sauron-dark-lord": {
+   "main": {
+    "deck": "sauron-dark-lord",
+    "games": 1500,
+    "win": 0.10533333333333333,
+    "avg_round": 14.651898734177216,
+    "timeouts": 46,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Bracket 3": {
+    "deck": "sauron-dark-lord@Bracket 3",
+    "games": 1500,
+    "win": 0.10733333333333334,
+    "avg_round": 14.236024844720497,
+    "timeouts": 49,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Nov 15 mana": {
+    "deck": "sauron-dark-lord@Nov 15 mana",
+    "games": 1500,
+    "win": 0.09866666666666667,
+    "avg_round": 14.574324324324325,
+    "timeouts": 41,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "scarab-god": {
+   "main": {
+    "deck": "scarab-god",
+    "games": 1500,
+    "win": 0.252,
+    "avg_round": 13.484126984126984,
+    "timeouts": 34,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "she-ra": {
+   "main": {
+    "deck": "she-ra",
+    "games": 1500,
+    "win": 0.11066666666666666,
+    "avg_round": 14.819277108433734,
+    "timeouts": 59,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Upgrade": {
+    "deck": "she-ra@Upgrade",
+    "games": 1500,
+    "win": 0.134,
+    "avg_round": 14.213930348258707,
+    "timeouts": 44,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Ideal": {
+    "deck": "she-ra@Ideal",
+    "games": 1500,
+    "win": 0.13866666666666666,
+    "avg_round": 14.20673076923077,
+    "timeouts": 33,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "terra-herald-of-hope": {
+   "main": {
+    "deck": "terra-herald-of-hope",
+    "games": 1500,
+    "win": 0.076,
+    "avg_round": 14.166666666666666,
+    "timeouts": 44,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "teval": {
+   "main": {
+    "deck": "teval",
+    "games": 1500,
+    "win": 0.32066666666666666,
+    "avg_round": 11.756756756756756,
+    "timeouts": 22,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "thanos-obosh": {
+   "main": {
+    "deck": "thanos-obosh",
+    "games": 1500,
+    "win": 0.22133333333333333,
+    "avg_round": 15.58433734939759,
+    "timeouts": 197,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Upgrade": {
+    "deck": "thanos-obosh@Upgrade",
+    "games": 1500,
+    "win": 0.21,
+    "avg_round": 15.628571428571428,
+    "timeouts": 182,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Ideal": {
+    "deck": "thanos-obosh@Ideal",
+    "games": 1500,
+    "win": 0.22733333333333333,
+    "avg_round": 15.498533724340176,
+    "timeouts": 187,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "tom-bombadil": {
+   "main": {
+    "deck": "tom-bombadil",
+    "games": 1500,
+    "win": 0.23733333333333334,
+    "avg_round": 13.640449438202246,
+    "timeouts": 40,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "tom-bombadil-oldest": {
+   "main": {
+    "deck": "tom-bombadil-oldest",
+    "games": 1500,
+    "win": 0.19733333333333333,
+    "avg_round": 14.570945945945946,
+    "timeouts": 73,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Upgrade": {
+    "deck": "tom-bombadil-oldest@Upgrade",
+    "games": 1500,
+    "win": 0.20466666666666666,
+    "avg_round": 15.140065146579804,
+    "timeouts": 88,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Ideal": {
+    "deck": "tom-bombadil-oldest@Ideal",
+    "games": 1500,
+    "win": 0.20733333333333334,
+    "avg_round": 14.40192926045016,
+    "timeouts": 68,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "ultron-the-annihilator": {
+   "main": {
+    "deck": "ultron-the-annihilator",
+    "games": 1500,
+    "win": 0.13866666666666666,
+    "avg_round": 13.879807692307692,
+    "timeouts": 51,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Fully Built": {
+    "deck": "ultron-the-annihilator@Fully Built",
+    "games": 1500,
+    "win": 0.13666666666666666,
+    "avg_round": 13.834146341463414,
+    "timeouts": 47,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "winter-soldier": {
+   "main": {
+    "deck": "winter-soldier",
+    "games": 1500,
+    "win": 0.43266666666666664,
+    "avg_round": 11.693374422187981,
+    "timeouts": 37,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "B3": {
+    "deck": "winter-soldier@B3",
+    "games": 1500,
+    "win": 0.41533333333333333,
+    "avg_round": 11.975922953451043,
+    "timeouts": 23,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Ideal B3": {
+    "deck": "winter-soldier@Ideal B3",
+    "games": 1500,
+    "win": 0.44266666666666665,
+    "avg_round": 12.073795180722891,
+    "timeouts": 31,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  },
+  "zaxara-hail-hydra": {
+   "main": {
+    "deck": "zaxara-hail-hydra",
+    "games": 1500,
+    "win": 0.029333333333333333,
+    "avg_round": 15.727272727272727,
+    "timeouts": 89,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "Under $150": {
+    "deck": "zaxara-hail-hydra@Under $150",
+    "games": 1500,
+    "win": 0.024,
+    "avg_round": 15.083333333333334,
+    "timeouts": 89,
+    "crashes": 0,
+    "crash_examples": []
+   },
+   "B3 + 3 Game Changers": {
+    "deck": "zaxara-hail-hydra@B3 + 3 Game Changers",
+    "games": 1500,
+    "win": 0.02,
+    "avg_round": 14.833333333333334,
+    "timeouts": 74,
+    "crashes": 0,
+    "crash_examples": []
+   }
+  }
+ }
+}

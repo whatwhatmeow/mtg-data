@@ -1,0 +1,1333 @@
+deck_id,deck,opponent_id,opponent,games,win_pct
+avatar-aang,Avatar Aang: All Four Elements,avengers-assemble,Avengers Assemble,100,39.0
+avatar-aang,Avatar Aang: All Four Elements,beorn-bears,Beorn: Bears,100,50.0
+avatar-aang,Avatar Aang: All Four Elements,black-panther,Black Panther: Crown & Forge,100,78.0
+avatar-aang,Avatar Aang: All Four Elements,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,62.0
+avatar-aang,Avatar Aang: All Four Elements,captain-america-first-avenger,Captain America: Shield Throw,100,26.0
+avatar-aang,Avatar Aang: All Four Elements,cloud,Cloud's Limit Break,100,33.0
+avatar-aang,Avatar Aang: All Four Elements,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,49.0
+avatar-aang,Avatar Aang: All Four Elements,doctor-doom,Doom's Big Wheels,100,65.0
+avatar-aang,Avatar Aang: All Four Elements,doom-unrivaled,Latveria Does Not Negotiate,100,50.0
+avatar-aang,Avatar Aang: All Four Elements,fantastic-four,Fantastic Four (wife),100,64.0
+avatar-aang,Avatar Aang: All Four Elements,fdc-angels,Calling All Angels,100,32.0
+avatar-aang,Avatar Aang: All Four Elements,fdc-dinos,Tramplesaurus Rex,100,72.0
+avatar-aang,Avatar Aang: All Four Elements,fdc-dragons,Reign of Dragons,100,50.0
+avatar-aang,Avatar Aang: All Four Elements,fdc-thopters,Keen Engineering,100,92.0
+avatar-aang,Avatar Aang: All Four Elements,fdc-zombies,Wretched Ranks,100,75.0
+avatar-aang,Avatar Aang: All Four Elements,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,83.0
+avatar-aang,Avatar Aang: All Four Elements,jace-multiverse-reforged,Jace: Multiverse Reforged,100,29.0
+avatar-aang,Avatar Aang: All Four Elements,lawyer-kynaios-tiro,Lawyer Deck (wife),100,62.0
+avatar-aang,Avatar Aang: All Four Elements,loki-the-deceiver,Loki: God of Lies,100,65.0
+avatar-aang,Avatar Aang: All Four Elements,man-at-arms,Man-At-Arms: Dwarven Armory,100,45.0
+avatar-aang,Avatar Aang: All Four Elements,miles-morales,Miles Morales,100,71.0
+avatar-aang,Avatar Aang: All Four Elements,namor-merfolk,Namor: Atlantis Rising,100,95.0
+avatar-aang,Avatar Aang: All Four Elements,nick-fury,Nick Fury: Avengers Initiative,100,41.0
+avatar-aang,Avatar Aang: All Four Elements,norman-sinister-six,Norman Osborn: Sinister Six,100,91.0
+avatar-aang,Avatar Aang: All Four Elements,quintorius-lorehold,Quintorius: Lorehold Spirit,100,59.0
+avatar-aang,Avatar Aang: All Four Elements,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,69.0
+avatar-aang,Avatar Aang: All Four Elements,scarab-god,Scarab God: Lock & Loot,100,66.0
+avatar-aang,Avatar Aang: All Four Elements,she-ra,"She-Ra, Princess of Power",100,77.0
+avatar-aang,Avatar Aang: All Four Elements,terra-herald-of-hope,"Terra, Herald of Hope",100,85.0
+avatar-aang,Avatar Aang: All Four Elements,teval,Teval: Balanced Books,100,47.0
+avatar-aang,Avatar Aang: All Four Elements,thanos-obosh,Thanos & Obosh,100,77.0
+avatar-aang,Avatar Aang: All Four Elements,tom-bombadil,Tom's Bombs,100,70.0
+avatar-aang,Avatar Aang: All Four Elements,tom-bombadil-oldest,Tom Bombadil (oldest),100,74.0
+avatar-aang,Avatar Aang: All Four Elements,ultron-the-annihilator,Ultron: Age of Annihilation,100,64.0
+avatar-aang,Avatar Aang: All Four Elements,winter-soldier,Winter Soldier,100,52.0
+avatar-aang,Avatar Aang: All Four Elements,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,96.0
+avengers-assemble,Avengers Assemble,avatar-aang,Avatar Aang: All Four Elements,100,61.0
+avengers-assemble,Avengers Assemble,beorn-bears,Beorn: Bears,100,50.0
+avengers-assemble,Avengers Assemble,black-panther,Black Panther: Crown & Forge,100,90.0
+avengers-assemble,Avengers Assemble,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,77.0
+avengers-assemble,Avengers Assemble,captain-america-first-avenger,Captain America: Shield Throw,100,31.0
+avengers-assemble,Avengers Assemble,cloud,Cloud's Limit Break,100,54.0
+avengers-assemble,Avengers Assemble,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,64.0
+avengers-assemble,Avengers Assemble,doctor-doom,Doom's Big Wheels,100,70.0
+avengers-assemble,Avengers Assemble,doom-unrivaled,Latveria Does Not Negotiate,100,57.0
+avengers-assemble,Avengers Assemble,fantastic-four,Fantastic Four (wife),100,74.0
+avengers-assemble,Avengers Assemble,fdc-angels,Calling All Angels,100,47.0
+avengers-assemble,Avengers Assemble,fdc-dinos,Tramplesaurus Rex,100,74.0
+avengers-assemble,Avengers Assemble,fdc-dragons,Reign of Dragons,100,66.0
+avengers-assemble,Avengers Assemble,fdc-thopters,Keen Engineering,100,99.0
+avengers-assemble,Avengers Assemble,fdc-zombies,Wretched Ranks,100,88.0
+avengers-assemble,Avengers Assemble,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,92.0
+avengers-assemble,Avengers Assemble,jace-multiverse-reforged,Jace: Multiverse Reforged,100,40.0
+avengers-assemble,Avengers Assemble,lawyer-kynaios-tiro,Lawyer Deck (wife),100,74.0
+avengers-assemble,Avengers Assemble,loki-the-deceiver,Loki: God of Lies,100,84.0
+avengers-assemble,Avengers Assemble,man-at-arms,Man-At-Arms: Dwarven Armory,100,54.0
+avengers-assemble,Avengers Assemble,miles-morales,Miles Morales,100,81.0
+avengers-assemble,Avengers Assemble,namor-merfolk,Namor: Atlantis Rising,100,98.0
+avengers-assemble,Avengers Assemble,nick-fury,Nick Fury: Avengers Initiative,100,54.0
+avengers-assemble,Avengers Assemble,norman-sinister-six,Norman Osborn: Sinister Six,100,96.0
+avengers-assemble,Avengers Assemble,quintorius-lorehold,Quintorius: Lorehold Spirit,100,76.0
+avengers-assemble,Avengers Assemble,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,74.0
+avengers-assemble,Avengers Assemble,scarab-god,Scarab God: Lock & Loot,100,76.0
+avengers-assemble,Avengers Assemble,she-ra,"She-Ra, Princess of Power",100,87.0
+avengers-assemble,Avengers Assemble,terra-herald-of-hope,"Terra, Herald of Hope",100,87.0
+avengers-assemble,Avengers Assemble,teval,Teval: Balanced Books,100,45.0
+avengers-assemble,Avengers Assemble,thanos-obosh,Thanos & Obosh,100,69.0
+avengers-assemble,Avengers Assemble,tom-bombadil,Tom's Bombs,100,89.0
+avengers-assemble,Avengers Assemble,tom-bombadil-oldest,Tom Bombadil (oldest),100,84.0
+avengers-assemble,Avengers Assemble,ultron-the-annihilator,Ultron: Age of Annihilation,100,74.0
+avengers-assemble,Avengers Assemble,winter-soldier,Winter Soldier,100,55.0
+avengers-assemble,Avengers Assemble,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,99.0
+beorn-bears,Beorn: Bears,avatar-aang,Avatar Aang: All Four Elements,100,50.0
+beorn-bears,Beorn: Bears,avengers-assemble,Avengers Assemble,100,50.0
+beorn-bears,Beorn: Bears,black-panther,Black Panther: Crown & Forge,100,81.0
+beorn-bears,Beorn: Bears,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,75.0
+beorn-bears,Beorn: Bears,captain-america-first-avenger,Captain America: Shield Throw,100,29.0
+beorn-bears,Beorn: Bears,cloud,Cloud's Limit Break,100,50.0
+beorn-bears,Beorn: Bears,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,59.0
+beorn-bears,Beorn: Bears,doctor-doom,Doom's Big Wheels,100,71.0
+beorn-bears,Beorn: Bears,doom-unrivaled,Latveria Does Not Negotiate,100,45.0
+beorn-bears,Beorn: Bears,fantastic-four,Fantastic Four (wife),100,69.0
+beorn-bears,Beorn: Bears,fdc-angels,Calling All Angels,100,36.0
+beorn-bears,Beorn: Bears,fdc-dinos,Tramplesaurus Rex,100,68.0
+beorn-bears,Beorn: Bears,fdc-dragons,Reign of Dragons,100,57.0
+beorn-bears,Beorn: Bears,fdc-thopters,Keen Engineering,100,92.0
+beorn-bears,Beorn: Bears,fdc-zombies,Wretched Ranks,100,79.0
+beorn-bears,Beorn: Bears,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,87.0
+beorn-bears,Beorn: Bears,jace-multiverse-reforged,Jace: Multiverse Reforged,100,35.0
+beorn-bears,Beorn: Bears,lawyer-kynaios-tiro,Lawyer Deck (wife),100,60.0
+beorn-bears,Beorn: Bears,loki-the-deceiver,Loki: God of Lies,100,76.0
+beorn-bears,Beorn: Bears,man-at-arms,Man-At-Arms: Dwarven Armory,100,41.0
+beorn-bears,Beorn: Bears,miles-morales,Miles Morales,100,75.0
+beorn-bears,Beorn: Bears,namor-merfolk,Namor: Atlantis Rising,100,96.0
+beorn-bears,Beorn: Bears,nick-fury,Nick Fury: Avengers Initiative,100,44.0
+beorn-bears,Beorn: Bears,norman-sinister-six,Norman Osborn: Sinister Six,100,84.0
+beorn-bears,Beorn: Bears,quintorius-lorehold,Quintorius: Lorehold Spirit,100,56.0
+beorn-bears,Beorn: Bears,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,79.0
+beorn-bears,Beorn: Bears,scarab-god,Scarab God: Lock & Loot,100,77.0
+beorn-bears,Beorn: Bears,she-ra,"She-Ra, Princess of Power",100,88.0
+beorn-bears,Beorn: Bears,terra-herald-of-hope,"Terra, Herald of Hope",100,91.0
+beorn-bears,Beorn: Bears,teval,Teval: Balanced Books,100,43.0
+beorn-bears,Beorn: Bears,thanos-obosh,Thanos & Obosh,100,54.0
+beorn-bears,Beorn: Bears,tom-bombadil,Tom's Bombs,100,77.0
+beorn-bears,Beorn: Bears,tom-bombadil-oldest,Tom Bombadil (oldest),100,80.0
+beorn-bears,Beorn: Bears,ultron-the-annihilator,Ultron: Age of Annihilation,100,63.0
+beorn-bears,Beorn: Bears,winter-soldier,Winter Soldier,100,45.0
+beorn-bears,Beorn: Bears,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,93.0
+black-panther,Black Panther: Crown & Forge,avatar-aang,Avatar Aang: All Four Elements,100,22.0
+black-panther,Black Panther: Crown & Forge,avengers-assemble,Avengers Assemble,100,10.0
+black-panther,Black Panther: Crown & Forge,beorn-bears,Beorn: Bears,100,19.0
+black-panther,Black Panther: Crown & Forge,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,48.0
+black-panther,Black Panther: Crown & Forge,captain-america-first-avenger,Captain America: Shield Throw,100,13.0
+black-panther,Black Panther: Crown & Forge,cloud,Cloud's Limit Break,100,23.0
+black-panther,Black Panther: Crown & Forge,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,26.0
+black-panther,Black Panther: Crown & Forge,doctor-doom,Doom's Big Wheels,100,33.0
+black-panther,Black Panther: Crown & Forge,doom-unrivaled,Latveria Does Not Negotiate,100,32.0
+black-panther,Black Panther: Crown & Forge,fantastic-four,Fantastic Four (wife),100,25.0
+black-panther,Black Panther: Crown & Forge,fdc-angels,Calling All Angels,100,12.0
+black-panther,Black Panther: Crown & Forge,fdc-dinos,Tramplesaurus Rex,100,27.0
+black-panther,Black Panther: Crown & Forge,fdc-dragons,Reign of Dragons,100,31.0
+black-panther,Black Panther: Crown & Forge,fdc-thopters,Keen Engineering,100,61.0
+black-panther,Black Panther: Crown & Forge,fdc-zombies,Wretched Ranks,100,41.0
+black-panther,Black Panther: Crown & Forge,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,48.0
+black-panther,Black Panther: Crown & Forge,jace-multiverse-reforged,Jace: Multiverse Reforged,100,17.0
+black-panther,Black Panther: Crown & Forge,lawyer-kynaios-tiro,Lawyer Deck (wife),100,35.0
+black-panther,Black Panther: Crown & Forge,loki-the-deceiver,Loki: God of Lies,100,35.0
+black-panther,Black Panther: Crown & Forge,man-at-arms,Man-At-Arms: Dwarven Armory,100,19.0
+black-panther,Black Panther: Crown & Forge,miles-morales,Miles Morales,100,51.0
+black-panther,Black Panther: Crown & Forge,namor-merfolk,Namor: Atlantis Rising,100,72.0
+black-panther,Black Panther: Crown & Forge,nick-fury,Nick Fury: Avengers Initiative,100,23.0
+black-panther,Black Panther: Crown & Forge,norman-sinister-six,Norman Osborn: Sinister Six,100,68.0
+black-panther,Black Panther: Crown & Forge,quintorius-lorehold,Quintorius: Lorehold Spirit,100,13.0
+black-panther,Black Panther: Crown & Forge,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,50.0
+black-panther,Black Panther: Crown & Forge,scarab-god,Scarab God: Lock & Loot,100,53.0
+black-panther,Black Panther: Crown & Forge,she-ra,"She-Ra, Princess of Power",100,39.0
+black-panther,Black Panther: Crown & Forge,terra-herald-of-hope,"Terra, Herald of Hope",100,46.0
+black-panther,Black Panther: Crown & Forge,teval,Teval: Balanced Books,100,19.0
+black-panther,Black Panther: Crown & Forge,thanos-obosh,Thanos & Obosh,100,32.0
+black-panther,Black Panther: Crown & Forge,tom-bombadil,Tom's Bombs,100,45.0
+black-panther,Black Panther: Crown & Forge,tom-bombadil-oldest,Tom Bombadil (oldest),100,44.0
+black-panther,Black Panther: Crown & Forge,ultron-the-annihilator,Ultron: Age of Annihilation,100,23.0
+black-panther,Black Panther: Crown & Forge,winter-soldier,Winter Soldier,100,30.0
+black-panther,Black Panther: Crown & Forge,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,89.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,avatar-aang,Avatar Aang: All Four Elements,100,38.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,avengers-assemble,Avengers Assemble,100,23.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,beorn-bears,Beorn: Bears,100,25.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,black-panther,Black Panther: Crown & Forge,100,52.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,captain-america-first-avenger,Captain America: Shield Throw,100,17.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,cloud,Cloud's Limit Break,100,30.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,33.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,doctor-doom,Doom's Big Wheels,100,45.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,doom-unrivaled,Latveria Does Not Negotiate,100,36.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,fantastic-four,Fantastic Four (wife),100,35.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,fdc-angels,Calling All Angels,100,17.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,fdc-dinos,Tramplesaurus Rex,100,34.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,fdc-dragons,Reign of Dragons,100,42.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,fdc-thopters,Keen Engineering,100,70.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,fdc-zombies,Wretched Ranks,100,49.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,58.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,jace-multiverse-reforged,Jace: Multiverse Reforged,100,23.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,lawyer-kynaios-tiro,Lawyer Deck (wife),100,40.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,loki-the-deceiver,Loki: God of Lies,100,38.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,man-at-arms,Man-At-Arms: Dwarven Armory,100,31.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,miles-morales,Miles Morales,100,38.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,namor-merfolk,Namor: Atlantis Rising,100,82.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,nick-fury,Nick Fury: Avengers Initiative,100,27.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,norman-sinister-six,Norman Osborn: Sinister Six,100,61.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,quintorius-lorehold,Quintorius: Lorehold Spirit,100,38.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,48.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,scarab-god,Scarab God: Lock & Loot,100,56.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,she-ra,"She-Ra, Princess of Power",100,48.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,terra-herald-of-hope,"Terra, Herald of Hope",100,63.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,teval,Teval: Balanced Books,100,23.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,thanos-obosh,Thanos & Obosh,100,24.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,tom-bombadil,Tom's Bombs,100,51.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,tom-bombadil-oldest,Tom Bombadil (oldest),100,51.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,ultron-the-annihilator,Ultron: Age of Annihilation,100,28.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,winter-soldier,Winter Soldier,100,31.0
+bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,84.0
+captain-america-first-avenger,Captain America: Shield Throw,avatar-aang,Avatar Aang: All Four Elements,100,74.0
+captain-america-first-avenger,Captain America: Shield Throw,avengers-assemble,Avengers Assemble,100,69.0
+captain-america-first-avenger,Captain America: Shield Throw,beorn-bears,Beorn: Bears,100,71.0
+captain-america-first-avenger,Captain America: Shield Throw,black-panther,Black Panther: Crown & Forge,100,87.0
+captain-america-first-avenger,Captain America: Shield Throw,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,83.0
+captain-america-first-avenger,Captain America: Shield Throw,cloud,Cloud's Limit Break,100,74.0
+captain-america-first-avenger,Captain America: Shield Throw,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,78.0
+captain-america-first-avenger,Captain America: Shield Throw,doctor-doom,Doom's Big Wheels,100,89.0
+captain-america-first-avenger,Captain America: Shield Throw,doom-unrivaled,Latveria Does Not Negotiate,100,75.0
+captain-america-first-avenger,Captain America: Shield Throw,fantastic-four,Fantastic Four (wife),100,82.0
+captain-america-first-avenger,Captain America: Shield Throw,fdc-angels,Calling All Angels,100,69.0
+captain-america-first-avenger,Captain America: Shield Throw,fdc-dinos,Tramplesaurus Rex,100,83.0
+captain-america-first-avenger,Captain America: Shield Throw,fdc-dragons,Reign of Dragons,100,89.0
+captain-america-first-avenger,Captain America: Shield Throw,fdc-thopters,Keen Engineering,100,97.0
+captain-america-first-avenger,Captain America: Shield Throw,fdc-zombies,Wretched Ranks,100,91.0
+captain-america-first-avenger,Captain America: Shield Throw,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,96.0
+captain-america-first-avenger,Captain America: Shield Throw,jace-multiverse-reforged,Jace: Multiverse Reforged,100,55.0
+captain-america-first-avenger,Captain America: Shield Throw,lawyer-kynaios-tiro,Lawyer Deck (wife),100,88.0
+captain-america-first-avenger,Captain America: Shield Throw,loki-the-deceiver,Loki: God of Lies,100,87.0
+captain-america-first-avenger,Captain America: Shield Throw,man-at-arms,Man-At-Arms: Dwarven Armory,100,68.0
+captain-america-first-avenger,Captain America: Shield Throw,miles-morales,Miles Morales,100,90.0
+captain-america-first-avenger,Captain America: Shield Throw,namor-merfolk,Namor: Atlantis Rising,100,96.0
+captain-america-first-avenger,Captain America: Shield Throw,nick-fury,Nick Fury: Avengers Initiative,100,74.0
+captain-america-first-avenger,Captain America: Shield Throw,norman-sinister-six,Norman Osborn: Sinister Six,100,97.0
+captain-america-first-avenger,Captain America: Shield Throw,quintorius-lorehold,Quintorius: Lorehold Spirit,100,72.0
+captain-america-first-avenger,Captain America: Shield Throw,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,90.0
+captain-america-first-avenger,Captain America: Shield Throw,scarab-god,Scarab God: Lock & Loot,100,89.0
+captain-america-first-avenger,Captain America: Shield Throw,she-ra,"She-Ra, Princess of Power",100,95.0
+captain-america-first-avenger,Captain America: Shield Throw,terra-herald-of-hope,"Terra, Herald of Hope",100,93.0
+captain-america-first-avenger,Captain America: Shield Throw,teval,Teval: Balanced Books,100,66.0
+captain-america-first-avenger,Captain America: Shield Throw,thanos-obosh,Thanos & Obosh,100,85.0
+captain-america-first-avenger,Captain America: Shield Throw,tom-bombadil,Tom's Bombs,100,89.0
+captain-america-first-avenger,Captain America: Shield Throw,tom-bombadil-oldest,Tom Bombadil (oldest),100,95.0
+captain-america-first-avenger,Captain America: Shield Throw,ultron-the-annihilator,Ultron: Age of Annihilation,100,86.0
+captain-america-first-avenger,Captain America: Shield Throw,winter-soldier,Winter Soldier,100,76.0
+captain-america-first-avenger,Captain America: Shield Throw,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,100.0
+cloud,Cloud's Limit Break,avatar-aang,Avatar Aang: All Four Elements,100,67.0
+cloud,Cloud's Limit Break,avengers-assemble,Avengers Assemble,100,46.0
+cloud,Cloud's Limit Break,beorn-bears,Beorn: Bears,100,50.0
+cloud,Cloud's Limit Break,black-panther,Black Panther: Crown & Forge,100,77.0
+cloud,Cloud's Limit Break,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,70.0
+cloud,Cloud's Limit Break,captain-america-first-avenger,Captain America: Shield Throw,100,26.0
+cloud,Cloud's Limit Break,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,56.0
+cloud,Cloud's Limit Break,doctor-doom,Doom's Big Wheels,100,59.0
+cloud,Cloud's Limit Break,doom-unrivaled,Latveria Does Not Negotiate,100,53.0
+cloud,Cloud's Limit Break,fantastic-four,Fantastic Four (wife),100,68.0
+cloud,Cloud's Limit Break,fdc-angels,Calling All Angels,100,37.0
+cloud,Cloud's Limit Break,fdc-dinos,Tramplesaurus Rex,100,61.0
+cloud,Cloud's Limit Break,fdc-dragons,Reign of Dragons,100,62.0
+cloud,Cloud's Limit Break,fdc-thopters,Keen Engineering,100,89.0
+cloud,Cloud's Limit Break,fdc-zombies,Wretched Ranks,100,61.0
+cloud,Cloud's Limit Break,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,77.0
+cloud,Cloud's Limit Break,jace-multiverse-reforged,Jace: Multiverse Reforged,100,44.0
+cloud,Cloud's Limit Break,lawyer-kynaios-tiro,Lawyer Deck (wife),100,60.0
+cloud,Cloud's Limit Break,loki-the-deceiver,Loki: God of Lies,100,75.0
+cloud,Cloud's Limit Break,man-at-arms,Man-At-Arms: Dwarven Armory,100,45.0
+cloud,Cloud's Limit Break,miles-morales,Miles Morales,100,58.0
+cloud,Cloud's Limit Break,namor-merfolk,Namor: Atlantis Rising,100,90.0
+cloud,Cloud's Limit Break,nick-fury,Nick Fury: Avengers Initiative,100,42.0
+cloud,Cloud's Limit Break,norman-sinister-six,Norman Osborn: Sinister Six,100,85.0
+cloud,Cloud's Limit Break,quintorius-lorehold,Quintorius: Lorehold Spirit,100,56.0
+cloud,Cloud's Limit Break,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,71.0
+cloud,Cloud's Limit Break,scarab-god,Scarab God: Lock & Loot,100,75.0
+cloud,Cloud's Limit Break,she-ra,"She-Ra, Princess of Power",100,74.0
+cloud,Cloud's Limit Break,terra-herald-of-hope,"Terra, Herald of Hope",100,80.0
+cloud,Cloud's Limit Break,teval,Teval: Balanced Books,100,46.0
+cloud,Cloud's Limit Break,thanos-obosh,Thanos & Obosh,100,73.0
+cloud,Cloud's Limit Break,tom-bombadil,Tom's Bombs,100,82.0
+cloud,Cloud's Limit Break,tom-bombadil-oldest,Tom Bombadil (oldest),100,72.0
+cloud,Cloud's Limit Break,ultron-the-annihilator,Ultron: Age of Annihilation,100,57.0
+cloud,Cloud's Limit Break,winter-soldier,Winter Soldier,100,55.0
+cloud,Cloud's Limit Break,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,96.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,avatar-aang,Avatar Aang: All Four Elements,100,51.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,avengers-assemble,Avengers Assemble,100,36.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,beorn-bears,Beorn: Bears,100,41.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,black-panther,Black Panther: Crown & Forge,100,74.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,67.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,captain-america-first-avenger,Captain America: Shield Throw,100,22.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,cloud,Cloud's Limit Break,100,44.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,doctor-doom,Doom's Big Wheels,100,59.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,doom-unrivaled,Latveria Does Not Negotiate,100,48.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,fantastic-four,Fantastic Four (wife),100,66.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,fdc-angels,Calling All Angels,100,42.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,fdc-dinos,Tramplesaurus Rex,100,66.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,fdc-dragons,Reign of Dragons,100,58.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,fdc-thopters,Keen Engineering,100,80.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,fdc-zombies,Wretched Ranks,100,71.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,88.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,jace-multiverse-reforged,Jace: Multiverse Reforged,100,34.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,lawyer-kynaios-tiro,Lawyer Deck (wife),100,64.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,loki-the-deceiver,Loki: God of Lies,100,65.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,man-at-arms,Man-At-Arms: Dwarven Armory,100,40.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,miles-morales,Miles Morales,100,76.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,namor-merfolk,Namor: Atlantis Rising,100,99.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,nick-fury,Nick Fury: Avengers Initiative,100,42.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,norman-sinister-six,Norman Osborn: Sinister Six,100,90.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,quintorius-lorehold,Quintorius: Lorehold Spirit,100,48.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,63.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,scarab-god,Scarab God: Lock & Loot,100,77.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,she-ra,"She-Ra, Princess of Power",100,82.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,terra-herald-of-hope,"Terra, Herald of Hope",100,89.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,teval,Teval: Balanced Books,100,37.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,thanos-obosh,Thanos & Obosh,100,75.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,tom-bombadil,Tom's Bombs,100,70.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,tom-bombadil-oldest,Tom Bombadil (oldest),100,72.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,ultron-the-annihilator,Ultron: Age of Annihilation,100,55.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,winter-soldier,Winter Soldier,100,45.0
+cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,96.0
+doctor-doom,Doom's Big Wheels,avatar-aang,Avatar Aang: All Four Elements,100,35.0
+doctor-doom,Doom's Big Wheels,avengers-assemble,Avengers Assemble,100,30.0
+doctor-doom,Doom's Big Wheels,beorn-bears,Beorn: Bears,100,29.0
+doctor-doom,Doom's Big Wheels,black-panther,Black Panther: Crown & Forge,100,67.0
+doctor-doom,Doom's Big Wheels,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,55.0
+doctor-doom,Doom's Big Wheels,captain-america-first-avenger,Captain America: Shield Throw,100,11.0
+doctor-doom,Doom's Big Wheels,cloud,Cloud's Limit Break,100,41.0
+doctor-doom,Doom's Big Wheels,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,41.0
+doctor-doom,Doom's Big Wheels,doom-unrivaled,Latveria Does Not Negotiate,100,35.0
+doctor-doom,Doom's Big Wheels,fantastic-four,Fantastic Four (wife),100,55.0
+doctor-doom,Doom's Big Wheels,fdc-angels,Calling All Angels,100,30.0
+doctor-doom,Doom's Big Wheels,fdc-dinos,Tramplesaurus Rex,100,48.0
+doctor-doom,Doom's Big Wheels,fdc-dragons,Reign of Dragons,100,41.0
+doctor-doom,Doom's Big Wheels,fdc-thopters,Keen Engineering,100,89.0
+doctor-doom,Doom's Big Wheels,fdc-zombies,Wretched Ranks,100,68.0
+doctor-doom,Doom's Big Wheels,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,79.0
+doctor-doom,Doom's Big Wheels,jace-multiverse-reforged,Jace: Multiverse Reforged,100,30.0
+doctor-doom,Doom's Big Wheels,lawyer-kynaios-tiro,Lawyer Deck (wife),100,65.0
+doctor-doom,Doom's Big Wheels,loki-the-deceiver,Loki: God of Lies,100,53.0
+doctor-doom,Doom's Big Wheels,man-at-arms,Man-At-Arms: Dwarven Armory,100,33.0
+doctor-doom,Doom's Big Wheels,miles-morales,Miles Morales,100,53.0
+doctor-doom,Doom's Big Wheels,namor-merfolk,Namor: Atlantis Rising,100,91.0
+doctor-doom,Doom's Big Wheels,nick-fury,Nick Fury: Avengers Initiative,100,39.0
+doctor-doom,Doom's Big Wheels,norman-sinister-six,Norman Osborn: Sinister Six,100,79.0
+doctor-doom,Doom's Big Wheels,quintorius-lorehold,Quintorius: Lorehold Spirit,100,55.0
+doctor-doom,Doom's Big Wheels,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,54.0
+doctor-doom,Doom's Big Wheels,scarab-god,Scarab God: Lock & Loot,100,56.0
+doctor-doom,Doom's Big Wheels,she-ra,"She-Ra, Princess of Power",100,65.0
+doctor-doom,Doom's Big Wheels,terra-herald-of-hope,"Terra, Herald of Hope",100,67.0
+doctor-doom,Doom's Big Wheels,teval,Teval: Balanced Books,100,27.0
+doctor-doom,Doom's Big Wheels,thanos-obosh,Thanos & Obosh,100,42.0
+doctor-doom,Doom's Big Wheels,tom-bombadil,Tom's Bombs,100,66.0
+doctor-doom,Doom's Big Wheels,tom-bombadil-oldest,Tom Bombadil (oldest),100,66.0
+doctor-doom,Doom's Big Wheels,ultron-the-annihilator,Ultron: Age of Annihilation,100,41.0
+doctor-doom,Doom's Big Wheels,winter-soldier,Winter Soldier,100,33.0
+doctor-doom,Doom's Big Wheels,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,90.0
+doom-unrivaled,Latveria Does Not Negotiate,avatar-aang,Avatar Aang: All Four Elements,100,50.0
+doom-unrivaled,Latveria Does Not Negotiate,avengers-assemble,Avengers Assemble,100,43.0
+doom-unrivaled,Latveria Does Not Negotiate,beorn-bears,Beorn: Bears,100,55.0
+doom-unrivaled,Latveria Does Not Negotiate,black-panther,Black Panther: Crown & Forge,100,68.0
+doom-unrivaled,Latveria Does Not Negotiate,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,64.0
+doom-unrivaled,Latveria Does Not Negotiate,captain-america-first-avenger,Captain America: Shield Throw,100,25.0
+doom-unrivaled,Latveria Does Not Negotiate,cloud,Cloud's Limit Break,100,47.0
+doom-unrivaled,Latveria Does Not Negotiate,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,52.0
+doom-unrivaled,Latveria Does Not Negotiate,doctor-doom,Doom's Big Wheels,100,65.0
+doom-unrivaled,Latveria Does Not Negotiate,fantastic-four,Fantastic Four (wife),100,69.0
+doom-unrivaled,Latveria Does Not Negotiate,fdc-angels,Calling All Angels,100,55.0
+doom-unrivaled,Latveria Does Not Negotiate,fdc-dinos,Tramplesaurus Rex,100,64.0
+doom-unrivaled,Latveria Does Not Negotiate,fdc-dragons,Reign of Dragons,100,63.0
+doom-unrivaled,Latveria Does Not Negotiate,fdc-thopters,Keen Engineering,100,83.0
+doom-unrivaled,Latveria Does Not Negotiate,fdc-zombies,Wretched Ranks,100,74.0
+doom-unrivaled,Latveria Does Not Negotiate,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,79.0
+doom-unrivaled,Latveria Does Not Negotiate,jace-multiverse-reforged,Jace: Multiverse Reforged,100,54.0
+doom-unrivaled,Latveria Does Not Negotiate,lawyer-kynaios-tiro,Lawyer Deck (wife),100,71.0
+doom-unrivaled,Latveria Does Not Negotiate,loki-the-deceiver,Loki: God of Lies,100,58.0
+doom-unrivaled,Latveria Does Not Negotiate,man-at-arms,Man-At-Arms: Dwarven Armory,100,44.0
+doom-unrivaled,Latveria Does Not Negotiate,miles-morales,Miles Morales,100,70.0
+doom-unrivaled,Latveria Does Not Negotiate,namor-merfolk,Namor: Atlantis Rising,100,77.0
+doom-unrivaled,Latveria Does Not Negotiate,nick-fury,Nick Fury: Avengers Initiative,100,42.0
+doom-unrivaled,Latveria Does Not Negotiate,norman-sinister-six,Norman Osborn: Sinister Six,100,71.0
+doom-unrivaled,Latveria Does Not Negotiate,quintorius-lorehold,Quintorius: Lorehold Spirit,100,61.0
+doom-unrivaled,Latveria Does Not Negotiate,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,60.0
+doom-unrivaled,Latveria Does Not Negotiate,scarab-god,Scarab God: Lock & Loot,100,74.0
+doom-unrivaled,Latveria Does Not Negotiate,she-ra,"She-Ra, Princess of Power",100,68.0
+doom-unrivaled,Latveria Does Not Negotiate,terra-herald-of-hope,"Terra, Herald of Hope",100,81.0
+doom-unrivaled,Latveria Does Not Negotiate,teval,Teval: Balanced Books,100,55.0
+doom-unrivaled,Latveria Does Not Negotiate,thanos-obosh,Thanos & Obosh,100,59.0
+doom-unrivaled,Latveria Does Not Negotiate,tom-bombadil,Tom's Bombs,100,72.0
+doom-unrivaled,Latveria Does Not Negotiate,tom-bombadil-oldest,Tom Bombadil (oldest),100,75.0
+doom-unrivaled,Latveria Does Not Negotiate,ultron-the-annihilator,Ultron: Age of Annihilation,100,71.0
+doom-unrivaled,Latveria Does Not Negotiate,winter-soldier,Winter Soldier,100,45.0
+doom-unrivaled,Latveria Does Not Negotiate,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,74.0
+fantastic-four,Fantastic Four (wife),avatar-aang,Avatar Aang: All Four Elements,100,36.0
+fantastic-four,Fantastic Four (wife),avengers-assemble,Avengers Assemble,100,25.0
+fantastic-four,Fantastic Four (wife),beorn-bears,Beorn: Bears,100,31.0
+fantastic-four,Fantastic Four (wife),black-panther,Black Panther: Crown & Forge,100,75.0
+fantastic-four,Fantastic Four (wife),bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,65.0
+fantastic-four,Fantastic Four (wife),captain-america-first-avenger,Captain America: Shield Throw,100,18.0
+fantastic-four,Fantastic Four (wife),cloud,Cloud's Limit Break,100,32.0
+fantastic-four,Fantastic Four (wife),cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,34.0
+fantastic-four,Fantastic Four (wife),doctor-doom,Doom's Big Wheels,100,45.0
+fantastic-four,Fantastic Four (wife),doom-unrivaled,Latveria Does Not Negotiate,100,31.0
+fantastic-four,Fantastic Four (wife),fdc-angels,Calling All Angels,100,39.0
+fantastic-four,Fantastic Four (wife),fdc-dinos,Tramplesaurus Rex,100,48.0
+fantastic-four,Fantastic Four (wife),fdc-dragons,Reign of Dragons,100,45.0
+fantastic-four,Fantastic Four (wife),fdc-thopters,Keen Engineering,100,79.0
+fantastic-four,Fantastic Four (wife),fdc-zombies,Wretched Ranks,100,72.0
+fantastic-four,Fantastic Four (wife),gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,75.0
+fantastic-four,Fantastic Four (wife),jace-multiverse-reforged,Jace: Multiverse Reforged,100,34.0
+fantastic-four,Fantastic Four (wife),lawyer-kynaios-tiro,Lawyer Deck (wife),100,70.0
+fantastic-four,Fantastic Four (wife),loki-the-deceiver,Loki: God of Lies,100,60.0
+fantastic-four,Fantastic Four (wife),man-at-arms,Man-At-Arms: Dwarven Armory,100,31.0
+fantastic-four,Fantastic Four (wife),miles-morales,Miles Morales,100,60.0
+fantastic-four,Fantastic Four (wife),namor-merfolk,Namor: Atlantis Rising,100,89.0
+fantastic-four,Fantastic Four (wife),nick-fury,Nick Fury: Avengers Initiative,100,32.0
+fantastic-four,Fantastic Four (wife),norman-sinister-six,Norman Osborn: Sinister Six,100,80.0
+fantastic-four,Fantastic Four (wife),quintorius-lorehold,Quintorius: Lorehold Spirit,100,47.0
+fantastic-four,Fantastic Four (wife),sauron-dark-lord,Sauron: Eye of Barad-dûr,100,58.0
+fantastic-four,Fantastic Four (wife),scarab-god,Scarab God: Lock & Loot,100,55.0
+fantastic-four,Fantastic Four (wife),she-ra,"She-Ra, Princess of Power",100,69.0
+fantastic-four,Fantastic Four (wife),terra-herald-of-hope,"Terra, Herald of Hope",100,77.0
+fantastic-four,Fantastic Four (wife),teval,Teval: Balanced Books,100,31.0
+fantastic-four,Fantastic Four (wife),thanos-obosh,Thanos & Obosh,100,48.0
+fantastic-four,Fantastic Four (wife),tom-bombadil,Tom's Bombs,100,67.0
+fantastic-four,Fantastic Four (wife),tom-bombadil-oldest,Tom Bombadil (oldest),100,60.0
+fantastic-four,Fantastic Four (wife),ultron-the-annihilator,Ultron: Age of Annihilation,100,44.0
+fantastic-four,Fantastic Four (wife),winter-soldier,Winter Soldier,100,44.0
+fantastic-four,Fantastic Four (wife),zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,95.0
+fdc-angels,Calling All Angels,avatar-aang,Avatar Aang: All Four Elements,100,68.0
+fdc-angels,Calling All Angels,avengers-assemble,Avengers Assemble,100,53.0
+fdc-angels,Calling All Angels,beorn-bears,Beorn: Bears,100,64.0
+fdc-angels,Calling All Angels,black-panther,Black Panther: Crown & Forge,100,88.0
+fdc-angels,Calling All Angels,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,83.0
+fdc-angels,Calling All Angels,captain-america-first-avenger,Captain America: Shield Throw,100,31.0
+fdc-angels,Calling All Angels,cloud,Cloud's Limit Break,100,63.0
+fdc-angels,Calling All Angels,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,58.0
+fdc-angels,Calling All Angels,doctor-doom,Doom's Big Wheels,100,70.0
+fdc-angels,Calling All Angels,doom-unrivaled,Latveria Does Not Negotiate,100,45.0
+fdc-angels,Calling All Angels,fantastic-four,Fantastic Four (wife),100,61.0
+fdc-angels,Calling All Angels,fdc-dinos,Tramplesaurus Rex,100,83.0
+fdc-angels,Calling All Angels,fdc-dragons,Reign of Dragons,100,55.0
+fdc-angels,Calling All Angels,fdc-thopters,Keen Engineering,100,95.0
+fdc-angels,Calling All Angels,fdc-zombies,Wretched Ranks,100,87.0
+fdc-angels,Calling All Angels,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,93.0
+fdc-angels,Calling All Angels,jace-multiverse-reforged,Jace: Multiverse Reforged,100,37.0
+fdc-angels,Calling All Angels,lawyer-kynaios-tiro,Lawyer Deck (wife),100,74.0
+fdc-angels,Calling All Angels,loki-the-deceiver,Loki: God of Lies,100,87.0
+fdc-angels,Calling All Angels,man-at-arms,Man-At-Arms: Dwarven Armory,100,59.0
+fdc-angels,Calling All Angels,miles-morales,Miles Morales,100,85.0
+fdc-angels,Calling All Angels,namor-merfolk,Namor: Atlantis Rising,100,98.0
+fdc-angels,Calling All Angels,nick-fury,Nick Fury: Avengers Initiative,100,57.0
+fdc-angels,Calling All Angels,norman-sinister-six,Norman Osborn: Sinister Six,100,98.0
+fdc-angels,Calling All Angels,quintorius-lorehold,Quintorius: Lorehold Spirit,100,65.0
+fdc-angels,Calling All Angels,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,89.0
+fdc-angels,Calling All Angels,scarab-god,Scarab God: Lock & Loot,100,84.0
+fdc-angels,Calling All Angels,she-ra,"She-Ra, Princess of Power",100,91.0
+fdc-angels,Calling All Angels,terra-herald-of-hope,"Terra, Herald of Hope",100,96.0
+fdc-angels,Calling All Angels,teval,Teval: Balanced Books,100,60.0
+fdc-angels,Calling All Angels,thanos-obosh,Thanos & Obosh,100,79.0
+fdc-angels,Calling All Angels,tom-bombadil,Tom's Bombs,100,85.0
+fdc-angels,Calling All Angels,tom-bombadil-oldest,Tom Bombadil (oldest),100,81.0
+fdc-angels,Calling All Angels,ultron-the-annihilator,Ultron: Age of Annihilation,100,76.0
+fdc-angels,Calling All Angels,winter-soldier,Winter Soldier,100,60.0
+fdc-angels,Calling All Angels,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,99.0
+fdc-dinos,Tramplesaurus Rex,avatar-aang,Avatar Aang: All Four Elements,100,28.0
+fdc-dinos,Tramplesaurus Rex,avengers-assemble,Avengers Assemble,100,26.0
+fdc-dinos,Tramplesaurus Rex,beorn-bears,Beorn: Bears,100,32.0
+fdc-dinos,Tramplesaurus Rex,black-panther,Black Panther: Crown & Forge,100,73.0
+fdc-dinos,Tramplesaurus Rex,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,66.0
+fdc-dinos,Tramplesaurus Rex,captain-america-first-avenger,Captain America: Shield Throw,100,17.0
+fdc-dinos,Tramplesaurus Rex,cloud,Cloud's Limit Break,100,39.0
+fdc-dinos,Tramplesaurus Rex,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,34.0
+fdc-dinos,Tramplesaurus Rex,doctor-doom,Doom's Big Wheels,100,52.0
+fdc-dinos,Tramplesaurus Rex,doom-unrivaled,Latveria Does Not Negotiate,100,36.0
+fdc-dinos,Tramplesaurus Rex,fantastic-four,Fantastic Four (wife),100,52.0
+fdc-dinos,Tramplesaurus Rex,fdc-angels,Calling All Angels,100,17.0
+fdc-dinos,Tramplesaurus Rex,fdc-dragons,Reign of Dragons,100,47.0
+fdc-dinos,Tramplesaurus Rex,fdc-thopters,Keen Engineering,100,86.0
+fdc-dinos,Tramplesaurus Rex,fdc-zombies,Wretched Ranks,100,74.0
+fdc-dinos,Tramplesaurus Rex,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,82.0
+fdc-dinos,Tramplesaurus Rex,jace-multiverse-reforged,Jace: Multiverse Reforged,100,19.0
+fdc-dinos,Tramplesaurus Rex,lawyer-kynaios-tiro,Lawyer Deck (wife),100,48.0
+fdc-dinos,Tramplesaurus Rex,loki-the-deceiver,Loki: God of Lies,100,60.0
+fdc-dinos,Tramplesaurus Rex,man-at-arms,Man-At-Arms: Dwarven Armory,100,31.0
+fdc-dinos,Tramplesaurus Rex,miles-morales,Miles Morales,100,57.0
+fdc-dinos,Tramplesaurus Rex,namor-merfolk,Namor: Atlantis Rising,100,93.0
+fdc-dinos,Tramplesaurus Rex,nick-fury,Nick Fury: Avengers Initiative,100,32.0
+fdc-dinos,Tramplesaurus Rex,norman-sinister-six,Norman Osborn: Sinister Six,100,83.0
+fdc-dinos,Tramplesaurus Rex,quintorius-lorehold,Quintorius: Lorehold Spirit,100,42.0
+fdc-dinos,Tramplesaurus Rex,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,61.0
+fdc-dinos,Tramplesaurus Rex,scarab-god,Scarab God: Lock & Loot,100,60.0
+fdc-dinos,Tramplesaurus Rex,she-ra,"She-Ra, Princess of Power",100,71.0
+fdc-dinos,Tramplesaurus Rex,terra-herald-of-hope,"Terra, Herald of Hope",100,78.0
+fdc-dinos,Tramplesaurus Rex,teval,Teval: Balanced Books,100,22.0
+fdc-dinos,Tramplesaurus Rex,thanos-obosh,Thanos & Obosh,100,39.0
+fdc-dinos,Tramplesaurus Rex,tom-bombadil,Tom's Bombs,100,70.0
+fdc-dinos,Tramplesaurus Rex,tom-bombadil-oldest,Tom Bombadil (oldest),100,62.0
+fdc-dinos,Tramplesaurus Rex,ultron-the-annihilator,Ultron: Age of Annihilation,100,50.0
+fdc-dinos,Tramplesaurus Rex,winter-soldier,Winter Soldier,100,43.0
+fdc-dinos,Tramplesaurus Rex,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,88.0
+fdc-dragons,Reign of Dragons,avatar-aang,Avatar Aang: All Four Elements,100,50.0
+fdc-dragons,Reign of Dragons,avengers-assemble,Avengers Assemble,100,34.0
+fdc-dragons,Reign of Dragons,beorn-bears,Beorn: Bears,100,43.0
+fdc-dragons,Reign of Dragons,black-panther,Black Panther: Crown & Forge,100,69.0
+fdc-dragons,Reign of Dragons,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,58.0
+fdc-dragons,Reign of Dragons,captain-america-first-avenger,Captain America: Shield Throw,100,11.0
+fdc-dragons,Reign of Dragons,cloud,Cloud's Limit Break,100,38.0
+fdc-dragons,Reign of Dragons,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,42.0
+fdc-dragons,Reign of Dragons,doctor-doom,Doom's Big Wheels,100,59.0
+fdc-dragons,Reign of Dragons,doom-unrivaled,Latveria Does Not Negotiate,100,37.0
+fdc-dragons,Reign of Dragons,fantastic-four,Fantastic Four (wife),100,55.0
+fdc-dragons,Reign of Dragons,fdc-angels,Calling All Angels,100,42.0
+fdc-dragons,Reign of Dragons,fdc-dinos,Tramplesaurus Rex,100,53.0
+fdc-dragons,Reign of Dragons,fdc-thopters,Keen Engineering,100,88.0
+fdc-dragons,Reign of Dragons,fdc-zombies,Wretched Ranks,100,70.0
+fdc-dragons,Reign of Dragons,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,84.0
+fdc-dragons,Reign of Dragons,jace-multiverse-reforged,Jace: Multiverse Reforged,100,15.0
+fdc-dragons,Reign of Dragons,lawyer-kynaios-tiro,Lawyer Deck (wife),100,62.0
+fdc-dragons,Reign of Dragons,loki-the-deceiver,Loki: God of Lies,100,64.0
+fdc-dragons,Reign of Dragons,man-at-arms,Man-At-Arms: Dwarven Armory,100,37.0
+fdc-dragons,Reign of Dragons,miles-morales,Miles Morales,100,62.0
+fdc-dragons,Reign of Dragons,namor-merfolk,Namor: Atlantis Rising,100,94.0
+fdc-dragons,Reign of Dragons,nick-fury,Nick Fury: Avengers Initiative,100,39.0
+fdc-dragons,Reign of Dragons,norman-sinister-six,Norman Osborn: Sinister Six,100,88.0
+fdc-dragons,Reign of Dragons,quintorius-lorehold,Quintorius: Lorehold Spirit,100,55.0
+fdc-dragons,Reign of Dragons,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,62.0
+fdc-dragons,Reign of Dragons,scarab-god,Scarab God: Lock & Loot,100,62.0
+fdc-dragons,Reign of Dragons,she-ra,"She-Ra, Princess of Power",100,77.0
+fdc-dragons,Reign of Dragons,terra-herald-of-hope,"Terra, Herald of Hope",100,85.0
+fdc-dragons,Reign of Dragons,teval,Teval: Balanced Books,100,42.0
+fdc-dragons,Reign of Dragons,thanos-obosh,Thanos & Obosh,100,53.0
+fdc-dragons,Reign of Dragons,tom-bombadil,Tom's Bombs,100,73.0
+fdc-dragons,Reign of Dragons,tom-bombadil-oldest,Tom Bombadil (oldest),100,66.0
+fdc-dragons,Reign of Dragons,ultron-the-annihilator,Ultron: Age of Annihilation,100,48.0
+fdc-dragons,Reign of Dragons,winter-soldier,Winter Soldier,100,38.0
+fdc-dragons,Reign of Dragons,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,94.0
+fdc-thopters,Keen Engineering,avatar-aang,Avatar Aang: All Four Elements,100,7.0
+fdc-thopters,Keen Engineering,avengers-assemble,Avengers Assemble,100,1.0
+fdc-thopters,Keen Engineering,beorn-bears,Beorn: Bears,100,8.0
+fdc-thopters,Keen Engineering,black-panther,Black Panther: Crown & Forge,100,39.0
+fdc-thopters,Keen Engineering,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,30.0
+fdc-thopters,Keen Engineering,captain-america-first-avenger,Captain America: Shield Throw,100,3.0
+fdc-thopters,Keen Engineering,cloud,Cloud's Limit Break,100,11.0
+fdc-thopters,Keen Engineering,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,19.0
+fdc-thopters,Keen Engineering,doctor-doom,Doom's Big Wheels,100,11.0
+fdc-thopters,Keen Engineering,doom-unrivaled,Latveria Does Not Negotiate,100,17.0
+fdc-thopters,Keen Engineering,fantastic-four,Fantastic Four (wife),100,21.0
+fdc-thopters,Keen Engineering,fdc-angels,Calling All Angels,100,4.0
+fdc-thopters,Keen Engineering,fdc-dinos,Tramplesaurus Rex,100,14.0
+fdc-thopters,Keen Engineering,fdc-dragons,Reign of Dragons,100,10.0
+fdc-thopters,Keen Engineering,fdc-zombies,Wretched Ranks,100,45.0
+fdc-thopters,Keen Engineering,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,48.0
+fdc-thopters,Keen Engineering,jace-multiverse-reforged,Jace: Multiverse Reforged,100,10.0
+fdc-thopters,Keen Engineering,lawyer-kynaios-tiro,Lawyer Deck (wife),100,21.0
+fdc-thopters,Keen Engineering,loki-the-deceiver,Loki: God of Lies,100,24.0
+fdc-thopters,Keen Engineering,man-at-arms,Man-At-Arms: Dwarven Armory,100,14.0
+fdc-thopters,Keen Engineering,miles-morales,Miles Morales,100,27.0
+fdc-thopters,Keen Engineering,namor-merfolk,Namor: Atlantis Rising,100,74.0
+fdc-thopters,Keen Engineering,nick-fury,Nick Fury: Avengers Initiative,100,18.0
+fdc-thopters,Keen Engineering,norman-sinister-six,Norman Osborn: Sinister Six,100,63.0
+fdc-thopters,Keen Engineering,quintorius-lorehold,Quintorius: Lorehold Spirit,100,23.0
+fdc-thopters,Keen Engineering,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,35.0
+fdc-thopters,Keen Engineering,scarab-god,Scarab God: Lock & Loot,100,35.0
+fdc-thopters,Keen Engineering,she-ra,"She-Ra, Princess of Power",100,38.0
+fdc-thopters,Keen Engineering,terra-herald-of-hope,"Terra, Herald of Hope",100,49.0
+fdc-thopters,Keen Engineering,teval,Teval: Balanced Books,100,10.0
+fdc-thopters,Keen Engineering,thanos-obosh,Thanos & Obosh,100,13.0
+fdc-thopters,Keen Engineering,tom-bombadil,Tom's Bombs,100,33.0
+fdc-thopters,Keen Engineering,tom-bombadil-oldest,Tom Bombadil (oldest),100,27.0
+fdc-thopters,Keen Engineering,ultron-the-annihilator,Ultron: Age of Annihilation,100,18.0
+fdc-thopters,Keen Engineering,winter-soldier,Winter Soldier,100,15.0
+fdc-thopters,Keen Engineering,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,83.0
+fdc-zombies,Wretched Ranks,avatar-aang,Avatar Aang: All Four Elements,100,25.0
+fdc-zombies,Wretched Ranks,avengers-assemble,Avengers Assemble,100,12.0
+fdc-zombies,Wretched Ranks,beorn-bears,Beorn: Bears,100,21.0
+fdc-zombies,Wretched Ranks,black-panther,Black Panther: Crown & Forge,100,59.0
+fdc-zombies,Wretched Ranks,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,51.0
+fdc-zombies,Wretched Ranks,captain-america-first-avenger,Captain America: Shield Throw,100,9.0
+fdc-zombies,Wretched Ranks,cloud,Cloud's Limit Break,100,39.0
+fdc-zombies,Wretched Ranks,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,29.0
+fdc-zombies,Wretched Ranks,doctor-doom,Doom's Big Wheels,100,32.0
+fdc-zombies,Wretched Ranks,doom-unrivaled,Latveria Does Not Negotiate,100,26.0
+fdc-zombies,Wretched Ranks,fantastic-four,Fantastic Four (wife),100,28.0
+fdc-zombies,Wretched Ranks,fdc-angels,Calling All Angels,100,13.0
+fdc-zombies,Wretched Ranks,fdc-dinos,Tramplesaurus Rex,100,26.0
+fdc-zombies,Wretched Ranks,fdc-dragons,Reign of Dragons,100,30.0
+fdc-zombies,Wretched Ranks,fdc-thopters,Keen Engineering,100,55.0
+fdc-zombies,Wretched Ranks,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,54.0
+fdc-zombies,Wretched Ranks,jace-multiverse-reforged,Jace: Multiverse Reforged,100,21.0
+fdc-zombies,Wretched Ranks,lawyer-kynaios-tiro,Lawyer Deck (wife),100,22.0
+fdc-zombies,Wretched Ranks,loki-the-deceiver,Loki: God of Lies,100,31.0
+fdc-zombies,Wretched Ranks,man-at-arms,Man-At-Arms: Dwarven Armory,100,30.0
+fdc-zombies,Wretched Ranks,miles-morales,Miles Morales,100,41.0
+fdc-zombies,Wretched Ranks,namor-merfolk,Namor: Atlantis Rising,100,81.0
+fdc-zombies,Wretched Ranks,nick-fury,Nick Fury: Avengers Initiative,100,23.0
+fdc-zombies,Wretched Ranks,norman-sinister-six,Norman Osborn: Sinister Six,100,80.0
+fdc-zombies,Wretched Ranks,quintorius-lorehold,Quintorius: Lorehold Spirit,100,30.0
+fdc-zombies,Wretched Ranks,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,46.0
+fdc-zombies,Wretched Ranks,scarab-god,Scarab God: Lock & Loot,100,33.0
+fdc-zombies,Wretched Ranks,she-ra,"She-Ra, Princess of Power",100,47.0
+fdc-zombies,Wretched Ranks,terra-herald-of-hope,"Terra, Herald of Hope",100,61.0
+fdc-zombies,Wretched Ranks,teval,Teval: Balanced Books,100,18.0
+fdc-zombies,Wretched Ranks,thanos-obosh,Thanos & Obosh,100,20.0
+fdc-zombies,Wretched Ranks,tom-bombadil,Tom's Bombs,100,47.0
+fdc-zombies,Wretched Ranks,tom-bombadil-oldest,Tom Bombadil (oldest),100,38.0
+fdc-zombies,Wretched Ranks,ultron-the-annihilator,Ultron: Age of Annihilation,100,28.0
+fdc-zombies,Wretched Ranks,winter-soldier,Winter Soldier,100,34.0
+fdc-zombies,Wretched Ranks,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,92.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,avatar-aang,Avatar Aang: All Four Elements,100,17.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,avengers-assemble,Avengers Assemble,100,8.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,beorn-bears,Beorn: Bears,100,13.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,black-panther,Black Panther: Crown & Forge,100,52.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,42.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,captain-america-first-avenger,Captain America: Shield Throw,100,4.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,cloud,Cloud's Limit Break,100,23.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,12.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,doctor-doom,Doom's Big Wheels,100,21.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,doom-unrivaled,Latveria Does Not Negotiate,100,21.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,fantastic-four,Fantastic Four (wife),100,25.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,fdc-angels,Calling All Angels,100,7.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,fdc-dinos,Tramplesaurus Rex,100,18.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,fdc-dragons,Reign of Dragons,100,16.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,fdc-thopters,Keen Engineering,100,51.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,fdc-zombies,Wretched Ranks,100,45.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,jace-multiverse-reforged,Jace: Multiverse Reforged,100,16.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,lawyer-kynaios-tiro,Lawyer Deck (wife),100,32.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,loki-the-deceiver,Loki: God of Lies,100,29.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,man-at-arms,Man-At-Arms: Dwarven Armory,100,20.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,miles-morales,Miles Morales,100,34.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,namor-merfolk,Namor: Atlantis Rising,100,73.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,nick-fury,Nick Fury: Avengers Initiative,100,16.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,norman-sinister-six,Norman Osborn: Sinister Six,100,66.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,quintorius-lorehold,Quintorius: Lorehold Spirit,100,24.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,35.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,scarab-god,Scarab God: Lock & Loot,100,38.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,she-ra,"She-Ra, Princess of Power",100,40.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,terra-herald-of-hope,"Terra, Herald of Hope",100,49.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,teval,Teval: Balanced Books,100,12.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,thanos-obosh,Thanos & Obosh,100,13.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,tom-bombadil,Tom's Bombs,100,44.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,tom-bombadil-oldest,Tom Bombadil (oldest),100,32.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,ultron-the-annihilator,Ultron: Age of Annihilation,100,23.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,winter-soldier,Winter Soldier,100,31.0
+gandalf-the-grey,Gandalf the Grey: Izzet Wizards,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,83.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,avatar-aang,Avatar Aang: All Four Elements,100,71.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,avengers-assemble,Avengers Assemble,100,60.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,beorn-bears,Beorn: Bears,100,65.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,black-panther,Black Panther: Crown & Forge,100,83.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,77.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,captain-america-first-avenger,Captain America: Shield Throw,100,45.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,cloud,Cloud's Limit Break,100,56.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,66.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,doctor-doom,Doom's Big Wheels,100,70.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,doom-unrivaled,Latveria Does Not Negotiate,100,46.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,fantastic-four,Fantastic Four (wife),100,66.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,fdc-angels,Calling All Angels,100,63.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,fdc-dinos,Tramplesaurus Rex,100,81.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,fdc-dragons,Reign of Dragons,100,85.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,fdc-thopters,Keen Engineering,100,90.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,fdc-zombies,Wretched Ranks,100,79.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,84.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,lawyer-kynaios-tiro,Lawyer Deck (wife),100,60.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,loki-the-deceiver,Loki: God of Lies,100,86.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,man-at-arms,Man-At-Arms: Dwarven Armory,100,53.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,miles-morales,Miles Morales,100,81.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,namor-merfolk,Namor: Atlantis Rising,100,92.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,nick-fury,Nick Fury: Avengers Initiative,100,53.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,norman-sinister-six,Norman Osborn: Sinister Six,100,86.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,quintorius-lorehold,Quintorius: Lorehold Spirit,100,75.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,88.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,scarab-god,Scarab God: Lock & Loot,100,79.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,she-ra,"She-Ra, Princess of Power",100,80.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,terra-herald-of-hope,"Terra, Herald of Hope",100,84.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,teval,Teval: Balanced Books,100,57.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,thanos-obosh,Thanos & Obosh,100,83.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,tom-bombadil,Tom's Bombs,100,84.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,tom-bombadil-oldest,Tom Bombadil (oldest),100,84.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,ultron-the-annihilator,Ultron: Age of Annihilation,100,69.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,winter-soldier,Winter Soldier,100,63.0
+jace-multiverse-reforged,Jace: Multiverse Reforged,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,97.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),avatar-aang,Avatar Aang: All Four Elements,100,37.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),avengers-assemble,Avengers Assemble,100,25.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),beorn-bears,Beorn: Bears,100,40.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),black-panther,Black Panther: Crown & Forge,100,65.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,59.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),captain-america-first-avenger,Captain America: Shield Throw,100,12.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),cloud,Cloud's Limit Break,100,40.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,32.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),doctor-doom,Doom's Big Wheels,100,35.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),doom-unrivaled,Latveria Does Not Negotiate,100,29.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),fantastic-four,Fantastic Four (wife),100,30.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),fdc-angels,Calling All Angels,100,22.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),fdc-dinos,Tramplesaurus Rex,100,51.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),fdc-dragons,Reign of Dragons,100,37.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),fdc-thopters,Keen Engineering,100,73.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),fdc-zombies,Wretched Ranks,100,76.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,64.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),jace-multiverse-reforged,Jace: Multiverse Reforged,100,38.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),loki-the-deceiver,Loki: God of Lies,100,57.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),man-at-arms,Man-At-Arms: Dwarven Armory,100,35.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),miles-morales,Miles Morales,100,60.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),namor-merfolk,Namor: Atlantis Rising,100,81.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),nick-fury,Nick Fury: Avengers Initiative,100,26.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),norman-sinister-six,Norman Osborn: Sinister Six,100,70.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),quintorius-lorehold,Quintorius: Lorehold Spirit,100,40.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),sauron-dark-lord,Sauron: Eye of Barad-dûr,100,64.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),scarab-god,Scarab God: Lock & Loot,100,38.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),she-ra,"She-Ra, Princess of Power",100,64.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),terra-herald-of-hope,"Terra, Herald of Hope",100,75.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),teval,Teval: Balanced Books,100,31.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),thanos-obosh,Thanos & Obosh,100,36.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),tom-bombadil,Tom's Bombs,100,59.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),tom-bombadil-oldest,Tom Bombadil (oldest),100,54.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),ultron-the-annihilator,Ultron: Age of Annihilation,100,44.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),winter-soldier,Winter Soldier,100,30.0
+lawyer-kynaios-tiro,Lawyer Deck (wife),zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,93.0
+loki-the-deceiver,Loki: God of Lies,avatar-aang,Avatar Aang: All Four Elements,100,35.0
+loki-the-deceiver,Loki: God of Lies,avengers-assemble,Avengers Assemble,100,16.0
+loki-the-deceiver,Loki: God of Lies,beorn-bears,Beorn: Bears,100,24.0
+loki-the-deceiver,Loki: God of Lies,black-panther,Black Panther: Crown & Forge,100,65.0
+loki-the-deceiver,Loki: God of Lies,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,62.0
+loki-the-deceiver,Loki: God of Lies,captain-america-first-avenger,Captain America: Shield Throw,100,13.0
+loki-the-deceiver,Loki: God of Lies,cloud,Cloud's Limit Break,100,25.0
+loki-the-deceiver,Loki: God of Lies,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,35.0
+loki-the-deceiver,Loki: God of Lies,doctor-doom,Doom's Big Wheels,100,47.0
+loki-the-deceiver,Loki: God of Lies,doom-unrivaled,Latveria Does Not Negotiate,100,42.0
+loki-the-deceiver,Loki: God of Lies,fantastic-four,Fantastic Four (wife),100,40.0
+loki-the-deceiver,Loki: God of Lies,fdc-angels,Calling All Angels,100,13.0
+loki-the-deceiver,Loki: God of Lies,fdc-dinos,Tramplesaurus Rex,100,40.0
+loki-the-deceiver,Loki: God of Lies,fdc-dragons,Reign of Dragons,100,35.0
+loki-the-deceiver,Loki: God of Lies,fdc-thopters,Keen Engineering,100,75.0
+loki-the-deceiver,Loki: God of Lies,fdc-zombies,Wretched Ranks,100,69.0
+loki-the-deceiver,Loki: God of Lies,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,71.0
+loki-the-deceiver,Loki: God of Lies,jace-multiverse-reforged,Jace: Multiverse Reforged,100,14.0
+loki-the-deceiver,Loki: God of Lies,lawyer-kynaios-tiro,Lawyer Deck (wife),100,34.0
+loki-the-deceiver,Loki: God of Lies,man-at-arms,Man-At-Arms: Dwarven Armory,100,35.0
+loki-the-deceiver,Loki: God of Lies,miles-morales,Miles Morales,100,50.0
+loki-the-deceiver,Loki: God of Lies,namor-merfolk,Namor: Atlantis Rising,100,90.0
+loki-the-deceiver,Loki: God of Lies,nick-fury,Nick Fury: Avengers Initiative,100,20.0
+loki-the-deceiver,Loki: God of Lies,norman-sinister-six,Norman Osborn: Sinister Six,100,81.0
+loki-the-deceiver,Loki: God of Lies,quintorius-lorehold,Quintorius: Lorehold Spirit,100,27.0
+loki-the-deceiver,Loki: God of Lies,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,57.0
+loki-the-deceiver,Loki: God of Lies,scarab-god,Scarab God: Lock & Loot,100,51.0
+loki-the-deceiver,Loki: God of Lies,she-ra,"She-Ra, Princess of Power",100,71.0
+loki-the-deceiver,Loki: God of Lies,terra-herald-of-hope,"Terra, Herald of Hope",100,76.0
+loki-the-deceiver,Loki: God of Lies,teval,Teval: Balanced Books,100,32.0
+loki-the-deceiver,Loki: God of Lies,thanos-obosh,Thanos & Obosh,100,41.0
+loki-the-deceiver,Loki: God of Lies,tom-bombadil,Tom's Bombs,100,60.0
+loki-the-deceiver,Loki: God of Lies,tom-bombadil-oldest,Tom Bombadil (oldest),100,57.0
+loki-the-deceiver,Loki: God of Lies,ultron-the-annihilator,Ultron: Age of Annihilation,100,42.0
+loki-the-deceiver,Loki: God of Lies,winter-soldier,Winter Soldier,100,37.0
+loki-the-deceiver,Loki: God of Lies,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,95.0
+man-at-arms,Man-At-Arms: Dwarven Armory,avatar-aang,Avatar Aang: All Four Elements,100,55.0
+man-at-arms,Man-At-Arms: Dwarven Armory,avengers-assemble,Avengers Assemble,100,46.0
+man-at-arms,Man-At-Arms: Dwarven Armory,beorn-bears,Beorn: Bears,100,59.0
+man-at-arms,Man-At-Arms: Dwarven Armory,black-panther,Black Panther: Crown & Forge,100,81.0
+man-at-arms,Man-At-Arms: Dwarven Armory,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,69.0
+man-at-arms,Man-At-Arms: Dwarven Armory,captain-america-first-avenger,Captain America: Shield Throw,100,32.0
+man-at-arms,Man-At-Arms: Dwarven Armory,cloud,Cloud's Limit Break,100,55.0
+man-at-arms,Man-At-Arms: Dwarven Armory,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,60.0
+man-at-arms,Man-At-Arms: Dwarven Armory,doctor-doom,Doom's Big Wheels,100,67.0
+man-at-arms,Man-At-Arms: Dwarven Armory,doom-unrivaled,Latveria Does Not Negotiate,100,56.0
+man-at-arms,Man-At-Arms: Dwarven Armory,fantastic-four,Fantastic Four (wife),100,69.0
+man-at-arms,Man-At-Arms: Dwarven Armory,fdc-angels,Calling All Angels,100,41.0
+man-at-arms,Man-At-Arms: Dwarven Armory,fdc-dinos,Tramplesaurus Rex,100,69.0
+man-at-arms,Man-At-Arms: Dwarven Armory,fdc-dragons,Reign of Dragons,100,63.0
+man-at-arms,Man-At-Arms: Dwarven Armory,fdc-thopters,Keen Engineering,100,86.0
+man-at-arms,Man-At-Arms: Dwarven Armory,fdc-zombies,Wretched Ranks,100,70.0
+man-at-arms,Man-At-Arms: Dwarven Armory,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,80.0
+man-at-arms,Man-At-Arms: Dwarven Armory,jace-multiverse-reforged,Jace: Multiverse Reforged,100,47.0
+man-at-arms,Man-At-Arms: Dwarven Armory,lawyer-kynaios-tiro,Lawyer Deck (wife),100,64.0
+man-at-arms,Man-At-Arms: Dwarven Armory,loki-the-deceiver,Loki: God of Lies,100,64.0
+man-at-arms,Man-At-Arms: Dwarven Armory,miles-morales,Miles Morales,100,71.0
+man-at-arms,Man-At-Arms: Dwarven Armory,namor-merfolk,Namor: Atlantis Rising,100,89.0
+man-at-arms,Man-At-Arms: Dwarven Armory,nick-fury,Nick Fury: Avengers Initiative,100,50.0
+man-at-arms,Man-At-Arms: Dwarven Armory,norman-sinister-six,Norman Osborn: Sinister Six,100,82.0
+man-at-arms,Man-At-Arms: Dwarven Armory,quintorius-lorehold,Quintorius: Lorehold Spirit,100,52.0
+man-at-arms,Man-At-Arms: Dwarven Armory,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,71.0
+man-at-arms,Man-At-Arms: Dwarven Armory,scarab-god,Scarab God: Lock & Loot,100,78.0
+man-at-arms,Man-At-Arms: Dwarven Armory,she-ra,"She-Ra, Princess of Power",100,73.0
+man-at-arms,Man-At-Arms: Dwarven Armory,terra-herald-of-hope,"Terra, Herald of Hope",100,89.0
+man-at-arms,Man-At-Arms: Dwarven Armory,teval,Teval: Balanced Books,100,35.0
+man-at-arms,Man-At-Arms: Dwarven Armory,thanos-obosh,Thanos & Obosh,100,67.0
+man-at-arms,Man-At-Arms: Dwarven Armory,tom-bombadil,Tom's Bombs,100,75.0
+man-at-arms,Man-At-Arms: Dwarven Armory,tom-bombadil-oldest,Tom Bombadil (oldest),100,73.0
+man-at-arms,Man-At-Arms: Dwarven Armory,ultron-the-annihilator,Ultron: Age of Annihilation,100,67.0
+man-at-arms,Man-At-Arms: Dwarven Armory,winter-soldier,Winter Soldier,100,52.0
+man-at-arms,Man-At-Arms: Dwarven Armory,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,93.0
+miles-morales,Miles Morales,avatar-aang,Avatar Aang: All Four Elements,100,29.0
+miles-morales,Miles Morales,avengers-assemble,Avengers Assemble,100,19.0
+miles-morales,Miles Morales,beorn-bears,Beorn: Bears,100,25.0
+miles-morales,Miles Morales,black-panther,Black Panther: Crown & Forge,100,49.0
+miles-morales,Miles Morales,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,62.0
+miles-morales,Miles Morales,captain-america-first-avenger,Captain America: Shield Throw,100,10.0
+miles-morales,Miles Morales,cloud,Cloud's Limit Break,100,42.0
+miles-morales,Miles Morales,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,24.0
+miles-morales,Miles Morales,doctor-doom,Doom's Big Wheels,100,47.0
+miles-morales,Miles Morales,doom-unrivaled,Latveria Does Not Negotiate,100,30.0
+miles-morales,Miles Morales,fantastic-four,Fantastic Four (wife),100,40.0
+miles-morales,Miles Morales,fdc-angels,Calling All Angels,100,15.0
+miles-morales,Miles Morales,fdc-dinos,Tramplesaurus Rex,100,43.0
+miles-morales,Miles Morales,fdc-dragons,Reign of Dragons,100,38.0
+miles-morales,Miles Morales,fdc-thopters,Keen Engineering,100,73.0
+miles-morales,Miles Morales,fdc-zombies,Wretched Ranks,100,59.0
+miles-morales,Miles Morales,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,66.0
+miles-morales,Miles Morales,jace-multiverse-reforged,Jace: Multiverse Reforged,100,19.0
+miles-morales,Miles Morales,lawyer-kynaios-tiro,Lawyer Deck (wife),100,34.0
+miles-morales,Miles Morales,loki-the-deceiver,Loki: God of Lies,100,50.0
+miles-morales,Miles Morales,man-at-arms,Man-At-Arms: Dwarven Armory,100,28.0
+miles-morales,Miles Morales,namor-merfolk,Namor: Atlantis Rising,100,92.0
+miles-morales,Miles Morales,nick-fury,Nick Fury: Avengers Initiative,100,27.0
+miles-morales,Miles Morales,norman-sinister-six,Norman Osborn: Sinister Six,100,82.0
+miles-morales,Miles Morales,quintorius-lorehold,Quintorius: Lorehold Spirit,100,37.0
+miles-morales,Miles Morales,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,58.0
+miles-morales,Miles Morales,scarab-god,Scarab God: Lock & Loot,100,56.0
+miles-morales,Miles Morales,she-ra,"She-Ra, Princess of Power",100,50.0
+miles-morales,Miles Morales,terra-herald-of-hope,"Terra, Herald of Hope",100,61.0
+miles-morales,Miles Morales,teval,Teval: Balanced Books,100,26.0
+miles-morales,Miles Morales,thanos-obosh,Thanos & Obosh,100,35.0
+miles-morales,Miles Morales,tom-bombadil,Tom's Bombs,100,48.0
+miles-morales,Miles Morales,tom-bombadil-oldest,Tom Bombadil (oldest),100,49.0
+miles-morales,Miles Morales,ultron-the-annihilator,Ultron: Age of Annihilation,100,24.0
+miles-morales,Miles Morales,winter-soldier,Winter Soldier,100,29.0
+miles-morales,Miles Morales,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,92.0
+namor-merfolk,Namor: Atlantis Rising,avatar-aang,Avatar Aang: All Four Elements,100,5.0
+namor-merfolk,Namor: Atlantis Rising,avengers-assemble,Avengers Assemble,100,2.0
+namor-merfolk,Namor: Atlantis Rising,beorn-bears,Beorn: Bears,100,4.0
+namor-merfolk,Namor: Atlantis Rising,black-panther,Black Panther: Crown & Forge,100,28.0
+namor-merfolk,Namor: Atlantis Rising,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,17.0
+namor-merfolk,Namor: Atlantis Rising,captain-america-first-avenger,Captain America: Shield Throw,100,4.0
+namor-merfolk,Namor: Atlantis Rising,cloud,Cloud's Limit Break,100,10.0
+namor-merfolk,Namor: Atlantis Rising,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,1.0
+namor-merfolk,Namor: Atlantis Rising,doctor-doom,Doom's Big Wheels,100,9.0
+namor-merfolk,Namor: Atlantis Rising,doom-unrivaled,Latveria Does Not Negotiate,100,23.0
+namor-merfolk,Namor: Atlantis Rising,fantastic-four,Fantastic Four (wife),100,11.0
+namor-merfolk,Namor: Atlantis Rising,fdc-angels,Calling All Angels,100,2.0
+namor-merfolk,Namor: Atlantis Rising,fdc-dinos,Tramplesaurus Rex,100,7.0
+namor-merfolk,Namor: Atlantis Rising,fdc-dragons,Reign of Dragons,100,6.0
+namor-merfolk,Namor: Atlantis Rising,fdc-thopters,Keen Engineering,100,26.0
+namor-merfolk,Namor: Atlantis Rising,fdc-zombies,Wretched Ranks,100,18.0
+namor-merfolk,Namor: Atlantis Rising,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,26.0
+namor-merfolk,Namor: Atlantis Rising,jace-multiverse-reforged,Jace: Multiverse Reforged,100,8.0
+namor-merfolk,Namor: Atlantis Rising,lawyer-kynaios-tiro,Lawyer Deck (wife),100,14.0
+namor-merfolk,Namor: Atlantis Rising,loki-the-deceiver,Loki: God of Lies,100,10.0
+namor-merfolk,Namor: Atlantis Rising,man-at-arms,Man-At-Arms: Dwarven Armory,100,11.0
+namor-merfolk,Namor: Atlantis Rising,miles-morales,Miles Morales,100,8.0
+namor-merfolk,Namor: Atlantis Rising,nick-fury,Nick Fury: Avengers Initiative,100,8.0
+namor-merfolk,Namor: Atlantis Rising,norman-sinister-six,Norman Osborn: Sinister Six,100,38.0
+namor-merfolk,Namor: Atlantis Rising,quintorius-lorehold,Quintorius: Lorehold Spirit,100,10.0
+namor-merfolk,Namor: Atlantis Rising,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,21.0
+namor-merfolk,Namor: Atlantis Rising,scarab-god,Scarab God: Lock & Loot,100,29.0
+namor-merfolk,Namor: Atlantis Rising,she-ra,"She-Ra, Princess of Power",100,17.0
+namor-merfolk,Namor: Atlantis Rising,terra-herald-of-hope,"Terra, Herald of Hope",100,30.0
+namor-merfolk,Namor: Atlantis Rising,teval,Teval: Balanced Books,100,6.0
+namor-merfolk,Namor: Atlantis Rising,thanos-obosh,Thanos & Obosh,100,7.0
+namor-merfolk,Namor: Atlantis Rising,tom-bombadil,Tom's Bombs,100,26.0
+namor-merfolk,Namor: Atlantis Rising,tom-bombadil-oldest,Tom Bombadil (oldest),100,12.0
+namor-merfolk,Namor: Atlantis Rising,ultron-the-annihilator,Ultron: Age of Annihilation,100,11.0
+namor-merfolk,Namor: Atlantis Rising,winter-soldier,Winter Soldier,100,19.0
+namor-merfolk,Namor: Atlantis Rising,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,59.0
+nick-fury,Nick Fury: Avengers Initiative,avatar-aang,Avatar Aang: All Four Elements,100,59.0
+nick-fury,Nick Fury: Avengers Initiative,avengers-assemble,Avengers Assemble,100,46.0
+nick-fury,Nick Fury: Avengers Initiative,beorn-bears,Beorn: Bears,100,56.0
+nick-fury,Nick Fury: Avengers Initiative,black-panther,Black Panther: Crown & Forge,100,77.0
+nick-fury,Nick Fury: Avengers Initiative,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,73.0
+nick-fury,Nick Fury: Avengers Initiative,captain-america-first-avenger,Captain America: Shield Throw,100,26.0
+nick-fury,Nick Fury: Avengers Initiative,cloud,Cloud's Limit Break,100,58.0
+nick-fury,Nick Fury: Avengers Initiative,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,58.0
+nick-fury,Nick Fury: Avengers Initiative,doctor-doom,Doom's Big Wheels,100,61.0
+nick-fury,Nick Fury: Avengers Initiative,doom-unrivaled,Latveria Does Not Negotiate,100,58.0
+nick-fury,Nick Fury: Avengers Initiative,fantastic-four,Fantastic Four (wife),100,68.0
+nick-fury,Nick Fury: Avengers Initiative,fdc-angels,Calling All Angels,100,42.0
+nick-fury,Nick Fury: Avengers Initiative,fdc-dinos,Tramplesaurus Rex,100,68.0
+nick-fury,Nick Fury: Avengers Initiative,fdc-dragons,Reign of Dragons,100,61.0
+nick-fury,Nick Fury: Avengers Initiative,fdc-thopters,Keen Engineering,100,79.0
+nick-fury,Nick Fury: Avengers Initiative,fdc-zombies,Wretched Ranks,100,77.0
+nick-fury,Nick Fury: Avengers Initiative,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,84.0
+nick-fury,Nick Fury: Avengers Initiative,jace-multiverse-reforged,Jace: Multiverse Reforged,100,47.0
+nick-fury,Nick Fury: Avengers Initiative,lawyer-kynaios-tiro,Lawyer Deck (wife),100,66.0
+nick-fury,Nick Fury: Avengers Initiative,loki-the-deceiver,Loki: God of Lies,100,80.0
+nick-fury,Nick Fury: Avengers Initiative,man-at-arms,Man-At-Arms: Dwarven Armory,100,50.0
+nick-fury,Nick Fury: Avengers Initiative,miles-morales,Miles Morales,100,73.0
+nick-fury,Nick Fury: Avengers Initiative,namor-merfolk,Namor: Atlantis Rising,100,92.0
+nick-fury,Nick Fury: Avengers Initiative,norman-sinister-six,Norman Osborn: Sinister Six,100,88.0
+nick-fury,Nick Fury: Avengers Initiative,quintorius-lorehold,Quintorius: Lorehold Spirit,100,65.0
+nick-fury,Nick Fury: Avengers Initiative,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,78.0
+nick-fury,Nick Fury: Avengers Initiative,scarab-god,Scarab God: Lock & Loot,100,82.0
+nick-fury,Nick Fury: Avengers Initiative,she-ra,"She-Ra, Princess of Power",100,73.0
+nick-fury,Nick Fury: Avengers Initiative,terra-herald-of-hope,"Terra, Herald of Hope",100,79.0
+nick-fury,Nick Fury: Avengers Initiative,teval,Teval: Balanced Books,100,47.0
+nick-fury,Nick Fury: Avengers Initiative,thanos-obosh,Thanos & Obosh,100,63.0
+nick-fury,Nick Fury: Avengers Initiative,tom-bombadil,Tom's Bombs,100,79.0
+nick-fury,Nick Fury: Avengers Initiative,tom-bombadil-oldest,Tom Bombadil (oldest),100,69.0
+nick-fury,Nick Fury: Avengers Initiative,ultron-the-annihilator,Ultron: Age of Annihilation,100,57.0
+nick-fury,Nick Fury: Avengers Initiative,winter-soldier,Winter Soldier,100,54.0
+nick-fury,Nick Fury: Avengers Initiative,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,95.0
+norman-sinister-six,Norman Osborn: Sinister Six,avatar-aang,Avatar Aang: All Four Elements,100,9.0
+norman-sinister-six,Norman Osborn: Sinister Six,avengers-assemble,Avengers Assemble,100,4.0
+norman-sinister-six,Norman Osborn: Sinister Six,beorn-bears,Beorn: Bears,100,16.0
+norman-sinister-six,Norman Osborn: Sinister Six,black-panther,Black Panther: Crown & Forge,100,32.0
+norman-sinister-six,Norman Osborn: Sinister Six,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,38.0
+norman-sinister-six,Norman Osborn: Sinister Six,captain-america-first-avenger,Captain America: Shield Throw,100,3.0
+norman-sinister-six,Norman Osborn: Sinister Six,cloud,Cloud's Limit Break,100,15.0
+norman-sinister-six,Norman Osborn: Sinister Six,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,10.0
+norman-sinister-six,Norman Osborn: Sinister Six,doctor-doom,Doom's Big Wheels,100,21.0
+norman-sinister-six,Norman Osborn: Sinister Six,doom-unrivaled,Latveria Does Not Negotiate,100,28.0
+norman-sinister-six,Norman Osborn: Sinister Six,fantastic-four,Fantastic Four (wife),100,20.0
+norman-sinister-six,Norman Osborn: Sinister Six,fdc-angels,Calling All Angels,100,2.0
+norman-sinister-six,Norman Osborn: Sinister Six,fdc-dinos,Tramplesaurus Rex,100,17.0
+norman-sinister-six,Norman Osborn: Sinister Six,fdc-dragons,Reign of Dragons,100,12.0
+norman-sinister-six,Norman Osborn: Sinister Six,fdc-thopters,Keen Engineering,100,36.0
+norman-sinister-six,Norman Osborn: Sinister Six,fdc-zombies,Wretched Ranks,100,19.0
+norman-sinister-six,Norman Osborn: Sinister Six,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,34.0
+norman-sinister-six,Norman Osborn: Sinister Six,jace-multiverse-reforged,Jace: Multiverse Reforged,100,14.0
+norman-sinister-six,Norman Osborn: Sinister Six,lawyer-kynaios-tiro,Lawyer Deck (wife),100,26.0
+norman-sinister-six,Norman Osborn: Sinister Six,loki-the-deceiver,Loki: God of Lies,100,19.0
+norman-sinister-six,Norman Osborn: Sinister Six,man-at-arms,Man-At-Arms: Dwarven Armory,100,18.0
+norman-sinister-six,Norman Osborn: Sinister Six,miles-morales,Miles Morales,100,18.0
+norman-sinister-six,Norman Osborn: Sinister Six,namor-merfolk,Namor: Atlantis Rising,100,61.0
+norman-sinister-six,Norman Osborn: Sinister Six,nick-fury,Nick Fury: Avengers Initiative,100,12.0
+norman-sinister-six,Norman Osborn: Sinister Six,quintorius-lorehold,Quintorius: Lorehold Spirit,100,11.0
+norman-sinister-six,Norman Osborn: Sinister Six,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,42.0
+norman-sinister-six,Norman Osborn: Sinister Six,scarab-god,Scarab God: Lock & Loot,100,38.0
+norman-sinister-six,Norman Osborn: Sinister Six,she-ra,"She-Ra, Princess of Power",100,28.0
+norman-sinister-six,Norman Osborn: Sinister Six,terra-herald-of-hope,"Terra, Herald of Hope",100,34.0
+norman-sinister-six,Norman Osborn: Sinister Six,teval,Teval: Balanced Books,100,10.0
+norman-sinister-six,Norman Osborn: Sinister Six,thanos-obosh,Thanos & Obosh,100,9.0
+norman-sinister-six,Norman Osborn: Sinister Six,tom-bombadil,Tom's Bombs,100,42.0
+norman-sinister-six,Norman Osborn: Sinister Six,tom-bombadil-oldest,Tom Bombadil (oldest),100,27.0
+norman-sinister-six,Norman Osborn: Sinister Six,ultron-the-annihilator,Ultron: Age of Annihilation,100,6.0
+norman-sinister-six,Norman Osborn: Sinister Six,winter-soldier,Winter Soldier,100,17.0
+norman-sinister-six,Norman Osborn: Sinister Six,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,88.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,avatar-aang,Avatar Aang: All Four Elements,100,41.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,avengers-assemble,Avengers Assemble,100,24.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,beorn-bears,Beorn: Bears,100,44.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,black-panther,Black Panther: Crown & Forge,100,87.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,62.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,captain-america-first-avenger,Captain America: Shield Throw,100,28.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,cloud,Cloud's Limit Break,100,44.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,52.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,doctor-doom,Doom's Big Wheels,100,45.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,doom-unrivaled,Latveria Does Not Negotiate,100,39.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,fantastic-four,Fantastic Four (wife),100,53.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,fdc-angels,Calling All Angels,100,34.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,fdc-dinos,Tramplesaurus Rex,100,57.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,fdc-dragons,Reign of Dragons,100,45.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,fdc-thopters,Keen Engineering,100,76.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,fdc-zombies,Wretched Ranks,100,70.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,76.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,jace-multiverse-reforged,Jace: Multiverse Reforged,100,25.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,lawyer-kynaios-tiro,Lawyer Deck (wife),100,55.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,loki-the-deceiver,Loki: God of Lies,100,72.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,man-at-arms,Man-At-Arms: Dwarven Armory,100,48.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,miles-morales,Miles Morales,100,63.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,namor-merfolk,Namor: Atlantis Rising,100,90.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,nick-fury,Nick Fury: Avengers Initiative,100,35.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,norman-sinister-six,Norman Osborn: Sinister Six,100,89.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,69.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,scarab-god,Scarab God: Lock & Loot,100,63.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,she-ra,"She-Ra, Princess of Power",100,78.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,terra-herald-of-hope,"Terra, Herald of Hope",100,72.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,teval,Teval: Balanced Books,100,29.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,thanos-obosh,Thanos & Obosh,100,52.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,tom-bombadil,Tom's Bombs,100,66.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,tom-bombadil-oldest,Tom Bombadil (oldest),100,58.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,ultron-the-annihilator,Ultron: Age of Annihilation,100,48.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,winter-soldier,Winter Soldier,100,46.0
+quintorius-lorehold,Quintorius: Lorehold Spirit,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,97.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,avatar-aang,Avatar Aang: All Four Elements,100,31.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,avengers-assemble,Avengers Assemble,100,26.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,beorn-bears,Beorn: Bears,100,21.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,black-panther,Black Panther: Crown & Forge,100,50.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,52.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,captain-america-first-avenger,Captain America: Shield Throw,100,10.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,cloud,Cloud's Limit Break,100,29.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,37.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,doctor-doom,Doom's Big Wheels,100,46.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,doom-unrivaled,Latveria Does Not Negotiate,100,40.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,fantastic-four,Fantastic Four (wife),100,42.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,fdc-angels,Calling All Angels,100,11.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,fdc-dinos,Tramplesaurus Rex,100,39.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,fdc-dragons,Reign of Dragons,100,38.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,fdc-thopters,Keen Engineering,100,65.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,fdc-zombies,Wretched Ranks,100,54.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,65.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,jace-multiverse-reforged,Jace: Multiverse Reforged,100,12.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,lawyer-kynaios-tiro,Lawyer Deck (wife),100,34.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,loki-the-deceiver,Loki: God of Lies,100,43.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,man-at-arms,Man-At-Arms: Dwarven Armory,100,29.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,miles-morales,Miles Morales,100,42.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,namor-merfolk,Namor: Atlantis Rising,100,79.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,nick-fury,Nick Fury: Avengers Initiative,100,22.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,norman-sinister-six,Norman Osborn: Sinister Six,100,58.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,quintorius-lorehold,Quintorius: Lorehold Spirit,100,31.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,scarab-god,Scarab God: Lock & Loot,100,57.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,she-ra,"She-Ra, Princess of Power",100,54.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,terra-herald-of-hope,"Terra, Herald of Hope",100,62.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,teval,Teval: Balanced Books,100,16.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,thanos-obosh,Thanos & Obosh,100,24.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,tom-bombadil,Tom's Bombs,100,57.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,tom-bombadil-oldest,Tom Bombadil (oldest),100,55.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,ultron-the-annihilator,Ultron: Age of Annihilation,100,29.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,winter-soldier,Winter Soldier,100,30.0
+sauron-dark-lord,Sauron: Eye of Barad-dûr,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,89.0
+scarab-god,Scarab God: Lock & Loot,avatar-aang,Avatar Aang: All Four Elements,100,34.0
+scarab-god,Scarab God: Lock & Loot,avengers-assemble,Avengers Assemble,100,24.0
+scarab-god,Scarab God: Lock & Loot,beorn-bears,Beorn: Bears,100,23.0
+scarab-god,Scarab God: Lock & Loot,black-panther,Black Panther: Crown & Forge,100,47.0
+scarab-god,Scarab God: Lock & Loot,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,44.0
+scarab-god,Scarab God: Lock & Loot,captain-america-first-avenger,Captain America: Shield Throw,100,11.0
+scarab-god,Scarab God: Lock & Loot,cloud,Cloud's Limit Break,100,25.0
+scarab-god,Scarab God: Lock & Loot,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,23.0
+scarab-god,Scarab God: Lock & Loot,doctor-doom,Doom's Big Wheels,100,44.0
+scarab-god,Scarab God: Lock & Loot,doom-unrivaled,Latveria Does Not Negotiate,100,26.0
+scarab-god,Scarab God: Lock & Loot,fantastic-four,Fantastic Four (wife),100,45.0
+scarab-god,Scarab God: Lock & Loot,fdc-angels,Calling All Angels,100,16.0
+scarab-god,Scarab God: Lock & Loot,fdc-dinos,Tramplesaurus Rex,100,40.0
+scarab-god,Scarab God: Lock & Loot,fdc-dragons,Reign of Dragons,100,38.0
+scarab-god,Scarab God: Lock & Loot,fdc-thopters,Keen Engineering,100,65.0
+scarab-god,Scarab God: Lock & Loot,fdc-zombies,Wretched Ranks,100,67.0
+scarab-god,Scarab God: Lock & Loot,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,62.0
+scarab-god,Scarab God: Lock & Loot,jace-multiverse-reforged,Jace: Multiverse Reforged,100,21.0
+scarab-god,Scarab God: Lock & Loot,lawyer-kynaios-tiro,Lawyer Deck (wife),100,60.0
+scarab-god,Scarab God: Lock & Loot,loki-the-deceiver,Loki: God of Lies,100,49.0
+scarab-god,Scarab God: Lock & Loot,man-at-arms,Man-At-Arms: Dwarven Armory,100,22.0
+scarab-god,Scarab God: Lock & Loot,miles-morales,Miles Morales,100,44.0
+scarab-god,Scarab God: Lock & Loot,namor-merfolk,Namor: Atlantis Rising,100,71.0
+scarab-god,Scarab God: Lock & Loot,nick-fury,Nick Fury: Avengers Initiative,100,18.0
+scarab-god,Scarab God: Lock & Loot,norman-sinister-six,Norman Osborn: Sinister Six,100,62.0
+scarab-god,Scarab God: Lock & Loot,quintorius-lorehold,Quintorius: Lorehold Spirit,100,37.0
+scarab-god,Scarab God: Lock & Loot,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,42.0
+scarab-god,Scarab God: Lock & Loot,she-ra,"She-Ra, Princess of Power",100,60.0
+scarab-god,Scarab God: Lock & Loot,terra-herald-of-hope,"Terra, Herald of Hope",100,69.0
+scarab-god,Scarab God: Lock & Loot,teval,Teval: Balanced Books,100,18.0
+scarab-god,Scarab God: Lock & Loot,thanos-obosh,Thanos & Obosh,100,30.0
+scarab-god,Scarab God: Lock & Loot,tom-bombadil,Tom's Bombs,100,68.0
+scarab-god,Scarab God: Lock & Loot,tom-bombadil-oldest,Tom Bombadil (oldest),100,59.0
+scarab-god,Scarab God: Lock & Loot,ultron-the-annihilator,Ultron: Age of Annihilation,100,41.0
+scarab-god,Scarab God: Lock & Loot,winter-soldier,Winter Soldier,100,20.0
+scarab-god,Scarab God: Lock & Loot,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,80.0
+she-ra,"She-Ra, Princess of Power",avatar-aang,Avatar Aang: All Four Elements,100,23.0
+she-ra,"She-Ra, Princess of Power",avengers-assemble,Avengers Assemble,100,13.0
+she-ra,"She-Ra, Princess of Power",beorn-bears,Beorn: Bears,100,12.0
+she-ra,"She-Ra, Princess of Power",black-panther,Black Panther: Crown & Forge,100,60.0
+she-ra,"She-Ra, Princess of Power",bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,52.0
+she-ra,"She-Ra, Princess of Power",captain-america-first-avenger,Captain America: Shield Throw,100,5.0
+she-ra,"She-Ra, Princess of Power",cloud,Cloud's Limit Break,100,26.0
+she-ra,"She-Ra, Princess of Power",cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,18.0
+she-ra,"She-Ra, Princess of Power",doctor-doom,Doom's Big Wheels,100,35.0
+she-ra,"She-Ra, Princess of Power",doom-unrivaled,Latveria Does Not Negotiate,100,32.0
+she-ra,"She-Ra, Princess of Power",fantastic-four,Fantastic Four (wife),100,31.0
+she-ra,"She-Ra, Princess of Power",fdc-angels,Calling All Angels,100,9.0
+she-ra,"She-Ra, Princess of Power",fdc-dinos,Tramplesaurus Rex,100,29.0
+she-ra,"She-Ra, Princess of Power",fdc-dragons,Reign of Dragons,100,23.0
+she-ra,"She-Ra, Princess of Power",fdc-thopters,Keen Engineering,100,61.0
+she-ra,"She-Ra, Princess of Power",fdc-zombies,Wretched Ranks,100,52.0
+she-ra,"She-Ra, Princess of Power",gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,60.0
+she-ra,"She-Ra, Princess of Power",jace-multiverse-reforged,Jace: Multiverse Reforged,100,20.0
+she-ra,"She-Ra, Princess of Power",lawyer-kynaios-tiro,Lawyer Deck (wife),100,28.0
+she-ra,"She-Ra, Princess of Power",loki-the-deceiver,Loki: God of Lies,100,29.0
+she-ra,"She-Ra, Princess of Power",man-at-arms,Man-At-Arms: Dwarven Armory,100,27.0
+she-ra,"She-Ra, Princess of Power",miles-morales,Miles Morales,100,50.0
+she-ra,"She-Ra, Princess of Power",namor-merfolk,Namor: Atlantis Rising,100,83.0
+she-ra,"She-Ra, Princess of Power",nick-fury,Nick Fury: Avengers Initiative,100,27.0
+she-ra,"She-Ra, Princess of Power",norman-sinister-six,Norman Osborn: Sinister Six,100,72.0
+she-ra,"She-Ra, Princess of Power",quintorius-lorehold,Quintorius: Lorehold Spirit,100,22.0
+she-ra,"She-Ra, Princess of Power",sauron-dark-lord,Sauron: Eye of Barad-dûr,100,46.0
+she-ra,"She-Ra, Princess of Power",scarab-god,Scarab God: Lock & Loot,100,40.0
+she-ra,"She-Ra, Princess of Power",terra-herald-of-hope,"Terra, Herald of Hope",100,54.0
+she-ra,"She-Ra, Princess of Power",teval,Teval: Balanced Books,100,11.0
+she-ra,"She-Ra, Princess of Power",thanos-obosh,Thanos & Obosh,100,15.0
+she-ra,"She-Ra, Princess of Power",tom-bombadil,Tom's Bombs,100,35.0
+she-ra,"She-Ra, Princess of Power",tom-bombadil-oldest,Tom Bombadil (oldest),100,34.0
+she-ra,"She-Ra, Princess of Power",ultron-the-annihilator,Ultron: Age of Annihilation,100,20.0
+she-ra,"She-Ra, Princess of Power",winter-soldier,Winter Soldier,100,35.0
+she-ra,"She-Ra, Princess of Power",zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,81.0
+terra-herald-of-hope,"Terra, Herald of Hope",avatar-aang,Avatar Aang: All Four Elements,100,15.0
+terra-herald-of-hope,"Terra, Herald of Hope",avengers-assemble,Avengers Assemble,100,12.0
+terra-herald-of-hope,"Terra, Herald of Hope",beorn-bears,Beorn: Bears,100,9.0
+terra-herald-of-hope,"Terra, Herald of Hope",black-panther,Black Panther: Crown & Forge,100,53.0
+terra-herald-of-hope,"Terra, Herald of Hope",bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,37.0
+terra-herald-of-hope,"Terra, Herald of Hope",captain-america-first-avenger,Captain America: Shield Throw,100,7.0
+terra-herald-of-hope,"Terra, Herald of Hope",cloud,Cloud's Limit Break,100,20.0
+terra-herald-of-hope,"Terra, Herald of Hope",cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,11.0
+terra-herald-of-hope,"Terra, Herald of Hope",doctor-doom,Doom's Big Wheels,100,33.0
+terra-herald-of-hope,"Terra, Herald of Hope",doom-unrivaled,Latveria Does Not Negotiate,100,19.0
+terra-herald-of-hope,"Terra, Herald of Hope",fantastic-four,Fantastic Four (wife),100,23.0
+terra-herald-of-hope,"Terra, Herald of Hope",fdc-angels,Calling All Angels,100,4.0
+terra-herald-of-hope,"Terra, Herald of Hope",fdc-dinos,Tramplesaurus Rex,100,22.0
+terra-herald-of-hope,"Terra, Herald of Hope",fdc-dragons,Reign of Dragons,100,15.0
+terra-herald-of-hope,"Terra, Herald of Hope",fdc-thopters,Keen Engineering,100,50.0
+terra-herald-of-hope,"Terra, Herald of Hope",fdc-zombies,Wretched Ranks,100,39.0
+terra-herald-of-hope,"Terra, Herald of Hope",gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,51.0
+terra-herald-of-hope,"Terra, Herald of Hope",jace-multiverse-reforged,Jace: Multiverse Reforged,100,16.0
+terra-herald-of-hope,"Terra, Herald of Hope",lawyer-kynaios-tiro,Lawyer Deck (wife),100,20.0
+terra-herald-of-hope,"Terra, Herald of Hope",loki-the-deceiver,Loki: God of Lies,100,24.0
+terra-herald-of-hope,"Terra, Herald of Hope",man-at-arms,Man-At-Arms: Dwarven Armory,100,11.0
+terra-herald-of-hope,"Terra, Herald of Hope",miles-morales,Miles Morales,100,39.0
+terra-herald-of-hope,"Terra, Herald of Hope",namor-merfolk,Namor: Atlantis Rising,100,70.0
+terra-herald-of-hope,"Terra, Herald of Hope",nick-fury,Nick Fury: Avengers Initiative,100,21.0
+terra-herald-of-hope,"Terra, Herald of Hope",norman-sinister-six,Norman Osborn: Sinister Six,100,66.0
+terra-herald-of-hope,"Terra, Herald of Hope",quintorius-lorehold,Quintorius: Lorehold Spirit,100,28.0
+terra-herald-of-hope,"Terra, Herald of Hope",sauron-dark-lord,Sauron: Eye of Barad-dûr,100,38.0
+terra-herald-of-hope,"Terra, Herald of Hope",scarab-god,Scarab God: Lock & Loot,100,31.0
+terra-herald-of-hope,"Terra, Herald of Hope",she-ra,"She-Ra, Princess of Power",100,46.0
+terra-herald-of-hope,"Terra, Herald of Hope",teval,Teval: Balanced Books,100,10.0
+terra-herald-of-hope,"Terra, Herald of Hope",thanos-obosh,Thanos & Obosh,100,16.0
+terra-herald-of-hope,"Terra, Herald of Hope",tom-bombadil,Tom's Bombs,100,38.0
+terra-herald-of-hope,"Terra, Herald of Hope",tom-bombadil-oldest,Tom Bombadil (oldest),100,32.0
+terra-herald-of-hope,"Terra, Herald of Hope",ultron-the-annihilator,Ultron: Age of Annihilation,100,19.0
+terra-herald-of-hope,"Terra, Herald of Hope",winter-soldier,Winter Soldier,100,25.0
+terra-herald-of-hope,"Terra, Herald of Hope",zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,84.0
+teval,Teval: Balanced Books,avatar-aang,Avatar Aang: All Four Elements,100,53.0
+teval,Teval: Balanced Books,avengers-assemble,Avengers Assemble,100,55.0
+teval,Teval: Balanced Books,beorn-bears,Beorn: Bears,100,57.0
+teval,Teval: Balanced Books,black-panther,Black Panther: Crown & Forge,100,81.0
+teval,Teval: Balanced Books,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,77.0
+teval,Teval: Balanced Books,captain-america-first-avenger,Captain America: Shield Throw,100,34.0
+teval,Teval: Balanced Books,cloud,Cloud's Limit Break,100,54.0
+teval,Teval: Balanced Books,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,63.0
+teval,Teval: Balanced Books,doctor-doom,Doom's Big Wheels,100,73.0
+teval,Teval: Balanced Books,doom-unrivaled,Latveria Does Not Negotiate,100,45.0
+teval,Teval: Balanced Books,fantastic-four,Fantastic Four (wife),100,69.0
+teval,Teval: Balanced Books,fdc-angels,Calling All Angels,100,40.0
+teval,Teval: Balanced Books,fdc-dinos,Tramplesaurus Rex,100,78.0
+teval,Teval: Balanced Books,fdc-dragons,Reign of Dragons,100,58.0
+teval,Teval: Balanced Books,fdc-thopters,Keen Engineering,100,90.0
+teval,Teval: Balanced Books,fdc-zombies,Wretched Ranks,100,82.0
+teval,Teval: Balanced Books,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,88.0
+teval,Teval: Balanced Books,jace-multiverse-reforged,Jace: Multiverse Reforged,100,43.0
+teval,Teval: Balanced Books,lawyer-kynaios-tiro,Lawyer Deck (wife),100,67.0
+teval,Teval: Balanced Books,loki-the-deceiver,Loki: God of Lies,100,68.0
+teval,Teval: Balanced Books,man-at-arms,Man-At-Arms: Dwarven Armory,100,65.0
+teval,Teval: Balanced Books,miles-morales,Miles Morales,100,74.0
+teval,Teval: Balanced Books,namor-merfolk,Namor: Atlantis Rising,100,94.0
+teval,Teval: Balanced Books,nick-fury,Nick Fury: Avengers Initiative,100,53.0
+teval,Teval: Balanced Books,norman-sinister-six,Norman Osborn: Sinister Six,100,90.0
+teval,Teval: Balanced Books,quintorius-lorehold,Quintorius: Lorehold Spirit,100,71.0
+teval,Teval: Balanced Books,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,84.0
+teval,Teval: Balanced Books,scarab-god,Scarab God: Lock & Loot,100,82.0
+teval,Teval: Balanced Books,she-ra,"She-Ra, Princess of Power",100,89.0
+teval,Teval: Balanced Books,terra-herald-of-hope,"Terra, Herald of Hope",100,90.0
+teval,Teval: Balanced Books,thanos-obosh,Thanos & Obosh,100,74.0
+teval,Teval: Balanced Books,tom-bombadil,Tom's Bombs,100,77.0
+teval,Teval: Balanced Books,tom-bombadil-oldest,Tom Bombadil (oldest),100,76.0
+teval,Teval: Balanced Books,ultron-the-annihilator,Ultron: Age of Annihilation,100,70.0
+teval,Teval: Balanced Books,winter-soldier,Winter Soldier,100,56.0
+teval,Teval: Balanced Books,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,95.0
+thanos-obosh,Thanos & Obosh,avatar-aang,Avatar Aang: All Four Elements,100,23.0
+thanos-obosh,Thanos & Obosh,avengers-assemble,Avengers Assemble,100,28.0
+thanos-obosh,Thanos & Obosh,beorn-bears,Beorn: Bears,100,44.0
+thanos-obosh,Thanos & Obosh,black-panther,Black Panther: Crown & Forge,100,68.0
+thanos-obosh,Thanos & Obosh,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,76.0
+thanos-obosh,Thanos & Obosh,captain-america-first-avenger,Captain America: Shield Throw,100,14.0
+thanos-obosh,Thanos & Obosh,cloud,Cloud's Limit Break,100,27.0
+thanos-obosh,Thanos & Obosh,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,24.0
+thanos-obosh,Thanos & Obosh,doctor-doom,Doom's Big Wheels,100,58.0
+thanos-obosh,Thanos & Obosh,doom-unrivaled,Latveria Does Not Negotiate,100,41.0
+thanos-obosh,Thanos & Obosh,fantastic-four,Fantastic Four (wife),100,51.0
+thanos-obosh,Thanos & Obosh,fdc-angels,Calling All Angels,100,20.0
+thanos-obosh,Thanos & Obosh,fdc-dinos,Tramplesaurus Rex,100,58.0
+thanos-obosh,Thanos & Obosh,fdc-dragons,Reign of Dragons,100,45.0
+thanos-obosh,Thanos & Obosh,fdc-thopters,Keen Engineering,100,83.0
+thanos-obosh,Thanos & Obosh,fdc-zombies,Wretched Ranks,100,79.0
+thanos-obosh,Thanos & Obosh,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,85.0
+thanos-obosh,Thanos & Obosh,jace-multiverse-reforged,Jace: Multiverse Reforged,100,17.0
+thanos-obosh,Thanos & Obosh,lawyer-kynaios-tiro,Lawyer Deck (wife),100,52.0
+thanos-obosh,Thanos & Obosh,loki-the-deceiver,Loki: God of Lies,100,55.0
+thanos-obosh,Thanos & Obosh,man-at-arms,Man-At-Arms: Dwarven Armory,100,33.0
+thanos-obosh,Thanos & Obosh,miles-morales,Miles Morales,100,65.0
+thanos-obosh,Thanos & Obosh,namor-merfolk,Namor: Atlantis Rising,100,92.0
+thanos-obosh,Thanos & Obosh,nick-fury,Nick Fury: Avengers Initiative,100,35.0
+thanos-obosh,Thanos & Obosh,norman-sinister-six,Norman Osborn: Sinister Six,100,90.0
+thanos-obosh,Thanos & Obosh,quintorius-lorehold,Quintorius: Lorehold Spirit,100,44.0
+thanos-obosh,Thanos & Obosh,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,75.0
+thanos-obosh,Thanos & Obosh,scarab-god,Scarab God: Lock & Loot,100,67.0
+thanos-obosh,Thanos & Obosh,she-ra,"She-Ra, Princess of Power",100,83.0
+thanos-obosh,Thanos & Obosh,terra-herald-of-hope,"Terra, Herald of Hope",100,81.0
+thanos-obosh,Thanos & Obosh,teval,Teval: Balanced Books,100,26.0
+thanos-obosh,Thanos & Obosh,tom-bombadil,Tom's Bombs,100,61.0
+thanos-obosh,Thanos & Obosh,tom-bombadil-oldest,Tom Bombadil (oldest),100,57.0
+thanos-obosh,Thanos & Obosh,ultron-the-annihilator,Ultron: Age of Annihilation,100,50.0
+thanos-obosh,Thanos & Obosh,winter-soldier,Winter Soldier,100,47.0
+thanos-obosh,Thanos & Obosh,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,90.0
+tom-bombadil,Tom's Bombs,avatar-aang,Avatar Aang: All Four Elements,100,30.0
+tom-bombadil,Tom's Bombs,avengers-assemble,Avengers Assemble,100,11.0
+tom-bombadil,Tom's Bombs,beorn-bears,Beorn: Bears,100,23.0
+tom-bombadil,Tom's Bombs,black-panther,Black Panther: Crown & Forge,100,55.0
+tom-bombadil,Tom's Bombs,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,49.0
+tom-bombadil,Tom's Bombs,captain-america-first-avenger,Captain America: Shield Throw,100,11.0
+tom-bombadil,Tom's Bombs,cloud,Cloud's Limit Break,100,18.0
+tom-bombadil,Tom's Bombs,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,30.0
+tom-bombadil,Tom's Bombs,doctor-doom,Doom's Big Wheels,100,34.0
+tom-bombadil,Tom's Bombs,doom-unrivaled,Latveria Does Not Negotiate,100,28.0
+tom-bombadil,Tom's Bombs,fantastic-four,Fantastic Four (wife),100,33.0
+tom-bombadil,Tom's Bombs,fdc-angels,Calling All Angels,100,15.0
+tom-bombadil,Tom's Bombs,fdc-dinos,Tramplesaurus Rex,100,30.0
+tom-bombadil,Tom's Bombs,fdc-dragons,Reign of Dragons,100,27.0
+tom-bombadil,Tom's Bombs,fdc-thopters,Keen Engineering,100,67.0
+tom-bombadil,Tom's Bombs,fdc-zombies,Wretched Ranks,100,53.0
+tom-bombadil,Tom's Bombs,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,56.0
+tom-bombadil,Tom's Bombs,jace-multiverse-reforged,Jace: Multiverse Reforged,100,16.0
+tom-bombadil,Tom's Bombs,lawyer-kynaios-tiro,Lawyer Deck (wife),100,39.0
+tom-bombadil,Tom's Bombs,loki-the-deceiver,Loki: God of Lies,100,40.0
+tom-bombadil,Tom's Bombs,man-at-arms,Man-At-Arms: Dwarven Armory,100,25.0
+tom-bombadil,Tom's Bombs,miles-morales,Miles Morales,100,52.0
+tom-bombadil,Tom's Bombs,namor-merfolk,Namor: Atlantis Rising,100,74.0
+tom-bombadil,Tom's Bombs,nick-fury,Nick Fury: Avengers Initiative,100,21.0
+tom-bombadil,Tom's Bombs,norman-sinister-six,Norman Osborn: Sinister Six,100,58.0
+tom-bombadil,Tom's Bombs,quintorius-lorehold,Quintorius: Lorehold Spirit,100,34.0
+tom-bombadil,Tom's Bombs,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,43.0
+tom-bombadil,Tom's Bombs,scarab-god,Scarab God: Lock & Loot,100,32.0
+tom-bombadil,Tom's Bombs,she-ra,"She-Ra, Princess of Power",100,65.0
+tom-bombadil,Tom's Bombs,terra-herald-of-hope,"Terra, Herald of Hope",100,62.0
+tom-bombadil,Tom's Bombs,teval,Teval: Balanced Books,100,23.0
+tom-bombadil,Tom's Bombs,thanos-obosh,Thanos & Obosh,100,36.0
+tom-bombadil,Tom's Bombs,tom-bombadil-oldest,Tom Bombadil (oldest),100,44.0
+tom-bombadil,Tom's Bombs,ultron-the-annihilator,Ultron: Age of Annihilation,100,26.0
+tom-bombadil,Tom's Bombs,winter-soldier,Winter Soldier,100,27.0
+tom-bombadil,Tom's Bombs,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,81.0
+tom-bombadil-oldest,Tom Bombadil (oldest),avatar-aang,Avatar Aang: All Four Elements,100,26.0
+tom-bombadil-oldest,Tom Bombadil (oldest),avengers-assemble,Avengers Assemble,100,16.0
+tom-bombadil-oldest,Tom Bombadil (oldest),beorn-bears,Beorn: Bears,100,20.0
+tom-bombadil-oldest,Tom Bombadil (oldest),black-panther,Black Panther: Crown & Forge,100,55.0
+tom-bombadil-oldest,Tom Bombadil (oldest),bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,49.0
+tom-bombadil-oldest,Tom Bombadil (oldest),captain-america-first-avenger,Captain America: Shield Throw,100,5.0
+tom-bombadil-oldest,Tom Bombadil (oldest),cloud,Cloud's Limit Break,100,28.0
+tom-bombadil-oldest,Tom Bombadil (oldest),cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,28.0
+tom-bombadil-oldest,Tom Bombadil (oldest),doctor-doom,Doom's Big Wheels,100,34.0
+tom-bombadil-oldest,Tom Bombadil (oldest),doom-unrivaled,Latveria Does Not Negotiate,100,25.0
+tom-bombadil-oldest,Tom Bombadil (oldest),fantastic-four,Fantastic Four (wife),100,40.0
+tom-bombadil-oldest,Tom Bombadil (oldest),fdc-angels,Calling All Angels,100,19.0
+tom-bombadil-oldest,Tom Bombadil (oldest),fdc-dinos,Tramplesaurus Rex,100,38.0
+tom-bombadil-oldest,Tom Bombadil (oldest),fdc-dragons,Reign of Dragons,100,34.0
+tom-bombadil-oldest,Tom Bombadil (oldest),fdc-thopters,Keen Engineering,100,72.0
+tom-bombadil-oldest,Tom Bombadil (oldest),fdc-zombies,Wretched Ranks,100,62.0
+tom-bombadil-oldest,Tom Bombadil (oldest),gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,67.0
+tom-bombadil-oldest,Tom Bombadil (oldest),jace-multiverse-reforged,Jace: Multiverse Reforged,100,16.0
+tom-bombadil-oldest,Tom Bombadil (oldest),lawyer-kynaios-tiro,Lawyer Deck (wife),100,39.0
+tom-bombadil-oldest,Tom Bombadil (oldest),loki-the-deceiver,Loki: God of Lies,100,43.0
+tom-bombadil-oldest,Tom Bombadil (oldest),man-at-arms,Man-At-Arms: Dwarven Armory,100,27.0
+tom-bombadil-oldest,Tom Bombadil (oldest),miles-morales,Miles Morales,100,51.0
+tom-bombadil-oldest,Tom Bombadil (oldest),namor-merfolk,Namor: Atlantis Rising,100,88.0
+tom-bombadil-oldest,Tom Bombadil (oldest),nick-fury,Nick Fury: Avengers Initiative,100,31.0
+tom-bombadil-oldest,Tom Bombadil (oldest),norman-sinister-six,Norman Osborn: Sinister Six,100,73.0
+tom-bombadil-oldest,Tom Bombadil (oldest),quintorius-lorehold,Quintorius: Lorehold Spirit,100,42.0
+tom-bombadil-oldest,Tom Bombadil (oldest),sauron-dark-lord,Sauron: Eye of Barad-dûr,100,45.0
+tom-bombadil-oldest,Tom Bombadil (oldest),scarab-god,Scarab God: Lock & Loot,100,41.0
+tom-bombadil-oldest,Tom Bombadil (oldest),she-ra,"She-Ra, Princess of Power",100,66.0
+tom-bombadil-oldest,Tom Bombadil (oldest),terra-herald-of-hope,"Terra, Herald of Hope",100,68.0
+tom-bombadil-oldest,Tom Bombadil (oldest),teval,Teval: Balanced Books,100,24.0
+tom-bombadil-oldest,Tom Bombadil (oldest),thanos-obosh,Thanos & Obosh,100,40.0
+tom-bombadil-oldest,Tom Bombadil (oldest),tom-bombadil,Tom's Bombs,100,56.0
+tom-bombadil-oldest,Tom Bombadil (oldest),ultron-the-annihilator,Ultron: Age of Annihilation,100,54.0
+tom-bombadil-oldest,Tom Bombadil (oldest),winter-soldier,Winter Soldier,100,33.0
+tom-bombadil-oldest,Tom Bombadil (oldest),zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,89.0
+ultron-the-annihilator,Ultron: Age of Annihilation,avatar-aang,Avatar Aang: All Four Elements,100,36.0
+ultron-the-annihilator,Ultron: Age of Annihilation,avengers-assemble,Avengers Assemble,100,26.0
+ultron-the-annihilator,Ultron: Age of Annihilation,beorn-bears,Beorn: Bears,100,37.0
+ultron-the-annihilator,Ultron: Age of Annihilation,black-panther,Black Panther: Crown & Forge,100,77.0
+ultron-the-annihilator,Ultron: Age of Annihilation,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,72.0
+ultron-the-annihilator,Ultron: Age of Annihilation,captain-america-first-avenger,Captain America: Shield Throw,100,14.0
+ultron-the-annihilator,Ultron: Age of Annihilation,cloud,Cloud's Limit Break,100,43.0
+ultron-the-annihilator,Ultron: Age of Annihilation,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,45.0
+ultron-the-annihilator,Ultron: Age of Annihilation,doctor-doom,Doom's Big Wheels,100,59.0
+ultron-the-annihilator,Ultron: Age of Annihilation,doom-unrivaled,Latveria Does Not Negotiate,100,29.0
+ultron-the-annihilator,Ultron: Age of Annihilation,fantastic-four,Fantastic Four (wife),100,56.0
+ultron-the-annihilator,Ultron: Age of Annihilation,fdc-angels,Calling All Angels,100,23.0
+ultron-the-annihilator,Ultron: Age of Annihilation,fdc-dinos,Tramplesaurus Rex,100,49.0
+ultron-the-annihilator,Ultron: Age of Annihilation,fdc-dragons,Reign of Dragons,100,52.0
+ultron-the-annihilator,Ultron: Age of Annihilation,fdc-thopters,Keen Engineering,100,82.0
+ultron-the-annihilator,Ultron: Age of Annihilation,fdc-zombies,Wretched Ranks,100,72.0
+ultron-the-annihilator,Ultron: Age of Annihilation,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,77.0
+ultron-the-annihilator,Ultron: Age of Annihilation,jace-multiverse-reforged,Jace: Multiverse Reforged,100,31.0
+ultron-the-annihilator,Ultron: Age of Annihilation,lawyer-kynaios-tiro,Lawyer Deck (wife),100,51.0
+ultron-the-annihilator,Ultron: Age of Annihilation,loki-the-deceiver,Loki: God of Lies,100,58.0
+ultron-the-annihilator,Ultron: Age of Annihilation,man-at-arms,Man-At-Arms: Dwarven Armory,100,33.0
+ultron-the-annihilator,Ultron: Age of Annihilation,miles-morales,Miles Morales,100,76.0
+ultron-the-annihilator,Ultron: Age of Annihilation,namor-merfolk,Namor: Atlantis Rising,100,89.0
+ultron-the-annihilator,Ultron: Age of Annihilation,nick-fury,Nick Fury: Avengers Initiative,100,43.0
+ultron-the-annihilator,Ultron: Age of Annihilation,norman-sinister-six,Norman Osborn: Sinister Six,100,94.0
+ultron-the-annihilator,Ultron: Age of Annihilation,quintorius-lorehold,Quintorius: Lorehold Spirit,100,52.0
+ultron-the-annihilator,Ultron: Age of Annihilation,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,71.0
+ultron-the-annihilator,Ultron: Age of Annihilation,scarab-god,Scarab God: Lock & Loot,100,59.0
+ultron-the-annihilator,Ultron: Age of Annihilation,she-ra,"She-Ra, Princess of Power",100,79.0
+ultron-the-annihilator,Ultron: Age of Annihilation,terra-herald-of-hope,"Terra, Herald of Hope",100,80.0
+ultron-the-annihilator,Ultron: Age of Annihilation,teval,Teval: Balanced Books,100,30.0
+ultron-the-annihilator,Ultron: Age of Annihilation,thanos-obosh,Thanos & Obosh,100,46.0
+ultron-the-annihilator,Ultron: Age of Annihilation,tom-bombadil,Tom's Bombs,100,74.0
+ultron-the-annihilator,Ultron: Age of Annihilation,tom-bombadil-oldest,Tom Bombadil (oldest),100,46.0
+ultron-the-annihilator,Ultron: Age of Annihilation,winter-soldier,Winter Soldier,100,50.0
+ultron-the-annihilator,Ultron: Age of Annihilation,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,99.0
+winter-soldier,Winter Soldier,avatar-aang,Avatar Aang: All Four Elements,100,48.0
+winter-soldier,Winter Soldier,avengers-assemble,Avengers Assemble,100,45.0
+winter-soldier,Winter Soldier,beorn-bears,Beorn: Bears,100,55.0
+winter-soldier,Winter Soldier,black-panther,Black Panther: Crown & Forge,100,70.0
+winter-soldier,Winter Soldier,bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,69.0
+winter-soldier,Winter Soldier,captain-america-first-avenger,Captain America: Shield Throw,100,24.0
+winter-soldier,Winter Soldier,cloud,Cloud's Limit Break,100,45.0
+winter-soldier,Winter Soldier,cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,55.0
+winter-soldier,Winter Soldier,doctor-doom,Doom's Big Wheels,100,67.0
+winter-soldier,Winter Soldier,doom-unrivaled,Latveria Does Not Negotiate,100,55.0
+winter-soldier,Winter Soldier,fantastic-four,Fantastic Four (wife),100,56.0
+winter-soldier,Winter Soldier,fdc-angels,Calling All Angels,100,40.0
+winter-soldier,Winter Soldier,fdc-dinos,Tramplesaurus Rex,100,57.0
+winter-soldier,Winter Soldier,fdc-dragons,Reign of Dragons,100,62.0
+winter-soldier,Winter Soldier,fdc-thopters,Keen Engineering,100,85.0
+winter-soldier,Winter Soldier,fdc-zombies,Wretched Ranks,100,65.0
+winter-soldier,Winter Soldier,gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,69.0
+winter-soldier,Winter Soldier,jace-multiverse-reforged,Jace: Multiverse Reforged,100,37.0
+winter-soldier,Winter Soldier,lawyer-kynaios-tiro,Lawyer Deck (wife),100,69.0
+winter-soldier,Winter Soldier,loki-the-deceiver,Loki: God of Lies,100,63.0
+winter-soldier,Winter Soldier,man-at-arms,Man-At-Arms: Dwarven Armory,100,48.0
+winter-soldier,Winter Soldier,miles-morales,Miles Morales,100,71.0
+winter-soldier,Winter Soldier,namor-merfolk,Namor: Atlantis Rising,100,81.0
+winter-soldier,Winter Soldier,nick-fury,Nick Fury: Avengers Initiative,100,46.0
+winter-soldier,Winter Soldier,norman-sinister-six,Norman Osborn: Sinister Six,100,83.0
+winter-soldier,Winter Soldier,quintorius-lorehold,Quintorius: Lorehold Spirit,100,53.0
+winter-soldier,Winter Soldier,sauron-dark-lord,Sauron: Eye of Barad-dûr,100,70.0
+winter-soldier,Winter Soldier,scarab-god,Scarab God: Lock & Loot,100,80.0
+winter-soldier,Winter Soldier,she-ra,"She-Ra, Princess of Power",100,64.0
+winter-soldier,Winter Soldier,terra-herald-of-hope,"Terra, Herald of Hope",100,75.0
+winter-soldier,Winter Soldier,teval,Teval: Balanced Books,100,44.0
+winter-soldier,Winter Soldier,thanos-obosh,Thanos & Obosh,100,53.0
+winter-soldier,Winter Soldier,tom-bombadil,Tom's Bombs,100,72.0
+winter-soldier,Winter Soldier,tom-bombadil-oldest,Tom Bombadil (oldest),100,67.0
+winter-soldier,Winter Soldier,ultron-the-annihilator,Ultron: Age of Annihilation,100,50.0
+winter-soldier,Winter Soldier,zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),100,92.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),avatar-aang,Avatar Aang: All Four Elements,100,2.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),avengers-assemble,Avengers Assemble,100,1.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),beorn-bears,Beorn: Bears,100,7.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),black-panther,Black Panther: Crown & Forge,100,11.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),bruce-banner-hulk,Bruce Banner // Hulk: Gamma Smash,100,14.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),captain-america-first-avenger,Captain America: Shield Throw,100,0.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),cloud,Cloud's Limit Break,100,4.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),cosmic-spider-man,Cosmic Spider-Man: Spider-Verse,100,4.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),doctor-doom,Doom's Big Wheels,100,9.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),doom-unrivaled,Latveria Does Not Negotiate,100,24.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),fantastic-four,Fantastic Four (wife),100,5.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),fdc-angels,Calling All Angels,100,1.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),fdc-dinos,Tramplesaurus Rex,100,10.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),fdc-dragons,Reign of Dragons,100,5.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),fdc-thopters,Keen Engineering,100,12.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),fdc-zombies,Wretched Ranks,100,5.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),gandalf-the-grey,Gandalf the Grey: Izzet Wizards,100,15.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),jace-multiverse-reforged,Jace: Multiverse Reforged,100,3.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),lawyer-kynaios-tiro,Lawyer Deck (wife),100,2.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),loki-the-deceiver,Loki: God of Lies,100,3.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),man-at-arms,Man-At-Arms: Dwarven Armory,100,6.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),miles-morales,Miles Morales,100,7.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),namor-merfolk,Namor: Atlantis Rising,100,28.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),nick-fury,Nick Fury: Avengers Initiative,100,4.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),norman-sinister-six,Norman Osborn: Sinister Six,100,12.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),quintorius-lorehold,Quintorius: Lorehold Spirit,100,3.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),sauron-dark-lord,Sauron: Eye of Barad-dûr,100,9.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),scarab-god,Scarab God: Lock & Loot,100,16.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),she-ra,"She-Ra, Princess of Power",100,12.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),terra-herald-of-hope,"Terra, Herald of Hope",100,12.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),teval,Teval: Balanced Books,100,5.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),thanos-obosh,Thanos & Obosh,100,1.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),tom-bombadil,Tom's Bombs,100,11.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),tom-bombadil-oldest,Tom Bombadil (oldest),100,6.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),ultron-the-annihilator,Ultron: Age of Annihilation,100,1.0
+zaxara-hail-hydra,Hail Hydra (Zaxara + Gargos merged),winter-soldier,Winter Soldier,100,8.0
