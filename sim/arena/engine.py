@@ -50,6 +50,36 @@ import gear as GEAR
 
 HOOKS = {}
 MAX_ROUNDS = 20
+
+
+class Yard(list):
+    """A graveyard that tells the game when cards leave it ('whenever one or more cards leave your graveyard').
+    remove()/pop() fire one event per call; take() moves several cards as one event. Slicing and clear() are silent."""
+
+    def __init__(self, owner):
+        super().__init__()
+        self.owner = owner
+
+    def remove(self, c):
+        super().remove(c)
+        self.owner.g.gy_left(self.owner, [c])
+
+    def pop(self, i=-1):
+        c = super().pop(i)
+        self.owner.g.gy_left(self.owner, [c])
+        return c
+
+    def append(self, c):
+        super().append(c)
+        self.owner.gy_in_turn = getattr(self.owner, "gy_in_turn", 0) + 1
+
+    def take(self, cards):
+        cards = [c for c in cards if c in self]
+        for c in cards:
+            super().remove(c)
+        if cards:
+            self.owner.g.gy_left(self.owner, cards)
+        return cards
 COMMANDER_DMG = 21
 
 
@@ -111,7 +141,8 @@ class Player:
         self.cmdrs = [card(n, ident) for n in commanders]
         self.cmd_zone = list(self.cmdrs)
         self.tax = {c.name: 0 for c in self.cmdrs}
-        self.hand, self.gy, self.exile, self.bf = [], [], [], []
+        self.hand, self.exile, self.bf = [], [], []
+        self.gy = Yard(self)
         self.life, self.poison, self.cdmg = 40, 0, {}
         self.lost = False
         self.land_played = False
@@ -259,6 +290,9 @@ class Game:
             for _ in range(7):
                 self.draw(p)
             self.mulligan(p)
+            p.flags["self_mill"] = any(self.hook(c.name, "self_mill") for c in p.cmdrs)  # graveyard decks mill themselves
+            p.flags["mill_focus"] = any(self.hook(c.name, "mill_focus") for c in p.cmdrs)
+        self.started = True
 
     # ---------- utilities ----------
     def log(self, *a):
@@ -529,6 +563,12 @@ class Game:
                     f = self.hook(y.name, "dies")
                     if f:
                         f(self, p, y, x)
+                self.died_turn = getattr(self, "died_turn", 0) + 1
+                for q in self.alive():
+                    for y in list(q.bf):
+                        f = self.hook(y.name, "any_dies")  # Grave Betrayal: any creature, anyone's
+                        if f and y in q.bf:
+                            f(self, q, y, x)
         elif to == "exile":
             o.exile.append(x.card)
         elif to == "hand":
@@ -541,6 +581,44 @@ class Game:
             return False
         self.leave(x, "gy")
         return True
+
+    # ---------- graveyard ----------
+    def gy_left(self, p, cards):
+        """cards just left p's graveyard (one event): hooks gy_leave(g, p, perm, cards) on p's permanents."""
+        if not getattr(self, "started", False):
+            return
+        for y in list(p.bf):
+            f = self.hook(y.name, "gy_leave")
+            if f and y in p.bf:
+                f(self, p, y, cards)
+            if self.winner:
+                return
+
+    def mill(self, p, n):
+        """Top n cards of p's library into p's graveyard; hooks milled(g, q, perm, p, cards) on every permanent."""
+        got = []
+        for _ in range(n):
+            if not p.library:
+                break
+            c = p.library.pop()
+            p.gy.append(c)
+            got.append(c)
+        if got:
+            self.log(f"{p} mills {len(got)}")
+            for q in self.alive():
+                for y in list(q.bf):
+                    f = self.hook(y.name, "milled")
+                    if f and y in q.bf:
+                        f(self, q, y, p, got)
+        return got
+
+    def mill_target(self, p):
+        """Who p points 'target player mills' at: itself if it plays the graveyard, else the leader."""
+        if p.flags.get("self_mill"):
+            return p
+        if p.flags.get("mill_focus") and p.opponents():  # mill decks deck one player at a time
+            return min(p.opponents(), key=lambda o: len(o.library))
+        return self.leader(p) or p
 
     # ---------- blink ----------
     BLINK_ETB = {"removal": 5, "tokens": 2.5, "draw": 2.5, "treasure": 1.5, "ramp": 2.5, "tutor": 3, "reanimate": 3,
@@ -669,6 +747,15 @@ class Game:
                 y.indestructible_eot = True
         elif k == "removal":
             self.do_removal(p, q, x)
+        elif k == "mill":
+            who = q.get("who", "self")
+            if who == "self":
+                self.mill(p, n)
+            elif who == "target":
+                self.mill(self.mill_target(p), n)
+            else:
+                for o in (p.opponents() if who == "opps" else self.alive()):
+                    self.mill(o, n)
         elif k == "blink":
             self.blink_best(p, n, counter=q.get("counter"), tapped=q.get("tapped"), skip=src, delay=q.get("delay"))
         elif k == "wipe":
@@ -789,6 +876,13 @@ class Game:
     # ---------- casting ----------
     def spellcast(self, p, c):
         """'Whenever you cast' triggers for p casting c: normal casts, counterspells and responses."""
+        for o in p.opponents():
+            for y in list(o.bf):
+                f = self.hook(y.name, "opp_cast")  # Painful Quandary
+                if f and y in o.bf:
+                    f(self, o, y, p, c)
+            if p.lost or self.winner:
+                return
         if "Creature" in c.types:
             return
         if p is self.active:
@@ -825,6 +919,8 @@ class Game:
                         if only == "creature" and "Creature" not in c.types:
                             continue
                         if only in ("instant", "sorcery") and only.capitalize() not in c.types:
+                            continue
+                        if only == "instant or sorcery" and not ({"Instant", "Sorcery"} & c.types):
                             continue
                         if o.pay(o.total_cost(k)):
                             o.hand.remove(k)
@@ -932,6 +1028,15 @@ class Game:
 
     def main_phase(self, p):
         # land
+        gyl = [c for c in p.gy if c.land] if p.flags.get("gy_lands") else []
+        if gyl and not p.land_played:  # Ramunap, Mole Man, Conduit, Muldrotha: graveyard lands first (keeps the hand)
+            c = max(gyl, key=lambda c: (c.tapped_land == 0, len(c.produces), bool(c.effects)))
+            p.gy.remove(c)
+            p.land_played = True
+            self.log(f"{p} plays {c.name} from the graveyard")
+            self.enter(p, c)
+            if self.winner:
+                return
         lands = [c for c in p.hand if c.land]
         if lands and not p.land_played:
             need = {col for c in p.hand if not c.land for col in COLORS if c.cost.get(col)}
@@ -1013,7 +1118,9 @@ class Game:
                 for e in y.card.effects:
                     if e.trigger != "act" or e.kind in ("mana",) or e.p.get("sac"):
                         continue
-                    if e.kind not in ("draw", "tokens", "drain", "treasure", "blink"):
+                    if e.kind not in ("draw", "tokens", "drain", "treasure", "blink", "mill"):
+                        continue
+                    if e.kind == "mill" and e.p.get("who") == "self" and not p.flags.get("self_mill"):
                         continue
                     if e.kind == "blink" and not self.blink_targets(p, skip=y):
                         continue
@@ -1155,6 +1262,7 @@ class Game:
             y.tags["atk_target"] = assign[y]
             self.log(f"{p}: {y} ({y.P}/{y.T}) -> {assign[y]}")
         self.attackers = list(assign)  # this combat's attackers (War Machine, Reyav)
+        p.flags["attacked_round"] = self.round
         self.joining = []
         for q in self.alive():
             for z in list(q.bf):
@@ -1339,7 +1447,9 @@ class Game:
             q.gained_turn = 0
             q.drawn_turn = 0
             q.discarded_turn = 0
+            q.gy_in_turn = 0
             q.flags.pop("_step_drawn", None)
+        self.died_turn = 0  # nontoken creatures that died this turn (Rise of the Dread Marn)
         if p.flags.get("phased"):
             p.flags.pop("phased")
         for y in p.bf:
@@ -1428,8 +1538,9 @@ class Game:
                         break
         self.check()
         # cleanup
-        if len(p.hand) > 7 and not p.flags.get("no_max_hand"):
-            self.discard(p, self.choose_discard(p, len(p.hand) - 7))
+        mh = p.flags.get("max_hand", 7)  # Cursed Rack
+        if len(p.hand) > mh and not p.flags.get("no_max_hand"):
+            self.discard(p, self.choose_discard(p, len(p.hand) - mh))
         for q in self.players:
             for y in q.bf:
                 y.dmg = 0

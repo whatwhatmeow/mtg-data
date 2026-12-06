@@ -126,8 +126,9 @@ def _effects(line, trig, ident):
     l = line.lower()
     out = []
     E = lambda k, **p: out.append(Effect(trig, k, p))  # noqa: E731
-    if re.search(r"counter target (\w+ )?spell", l):
-        E("counter", only=re.search(r"counter target (\w+) spell", l) and re.search(r"counter target (\w+) spell", l).group(1))
+    if re.search(r"counter target (\w+ |instant or sorcery )?spell", l):
+        m_ = re.search(r"counter target (instant or sorcery|\w+) spell", l)
+        E("counter", only=m_ and m_.group(1))
     for m in re.finditer(r"(?<!opponent )(?<!player )draws? " + NUMRE + r" cards?", l):
         if re.search(r"(each opponent|target opponent|each player) draws", l):
             continue
@@ -147,11 +148,11 @@ def _effects(line, trig, ident):
         E("blink", n=3 if "any number" in l else 1, tapped="battlefield tapped" in l, counter="+1/+1 counter" in l,
           delay="beginning of the next end step" in l)
     m = re.search(r"(destroy|exile) all (other )?(creatures|nonland permanents|artifacts|enchantments|permanents)", l)
-    if m or re.search(r"each creature gets -\d+/-\d+|deals \d+ damage to each creature", l):
+    if m or re.search(r"(each creature gets|all creatures get) -(\d+|x)/-(\d+|x)|deals \d+ damage to each creature", l):
         E("wipe", mode=m.group(1) if m else "destroy", what=m.group(3) if m else "creatures",
           x5="if x is 5 or more" in l, other=bool(m and m.group(2)))
     else:
-        m = re.search(r"(destroy|exile) (up to one )?target (nonland permanent|permanent|creature or planeswalker|"
+        m = re.search(r"(destroy|exile) (up to one )?target (?:non\w+ )?(nonland permanent|permanent|creature or planeswalker|"
                       r"creature|artifact or enchantment|artifact|enchantment|planeswalker)", l)
         if m and not blink:
             mv = re.search(r"mana value (\d+) or (greater|less)", l)
@@ -163,6 +164,10 @@ def _effects(line, trig, ident):
             E("removal", mode="bounce", what="creature")
         if re.search(r"(put|puts) target (creature|nonland permanent)[^.]* (on the bottom|into its owner's library)", l):
             E("removal", mode="tuck", what="creature")
+    m = re.search(r"(target player|target opponent|each opponent|each player|you)? ?mills? " + NUMRE + r" cards?", l)
+    if m and not re.search(r"(cards? (are|is) put into|milled|mills? a card\)|whenever [^,]* mill)", l.split(m.group(0))[0][-40:]):
+        who = {"target player": "target", "target opponent": "opps", "each opponent": "opps", "each player": "all"}.get(m.group(1), "self")
+        E("mill", n=num(m.group(2)), who=who)
     m = re.search(r"each opponent loses (\d+|x) life", l)
     if m:
         E("drain", n=num(m.group(1)))

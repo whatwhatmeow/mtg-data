@@ -285,15 +285,17 @@ H["Library of Leng"] = dict(static=leng_static)
 
 def tectonic_activate(g, p, y):
     used = False
-    while True:
+    for _ in range(10):  # Dec 5 2026: capped; with Library of Leng the land comes straight back and this looped forever
         lands = [c for c in p.hand if c.land]
         keep = 0 if len(p.lands()) >= 5 else 1
         if len(lands) <= keep or not p.can_pay({"R": 1, "gen": 0, "X": False}) or g.phase != "main2":
             return used
-        p.pay({"R": 1, "gen": 0, "X": False})
+        if not p.pay({"R": 1, "gen": 0, "X": False}):
+            return used
         g.discard(p, [lands[0]])
         g.draw(p)
         used = True
+    return used
 
 
 H["Tectonic Reformation"] = dict(activate=tectonic_activate)
@@ -598,7 +600,7 @@ H["Leveler"] = dict(etb=leveler_etb, want=emptier_want)
 def inverter_etb(g, p, y):
     exile_library(g, p)
     p.library = list(p.gy)
-    p.gy = []
+    p.gy.clear()
     g.rng.shuffle(p.library)
 
 
