@@ -252,6 +252,7 @@ class Game:
         self.in_draw_step = False
         self.joining = []
         self.attackers = []
+        self._blink_chain = None
         self.phase = None
         self.extra_combats = 0
         for p in self.players:
@@ -476,6 +477,11 @@ class Game:
                 f(self, p, x)
         if x in p.bf:
             GEAR.on_enter(self, p, x)
+        if x.creature and x in p.bf:
+            for y in list(p.bf):
+                f = self.hook(y.name, "ally_enters")
+                if f and y is not x and y in p.bf:
+                    f(self, p, y, x)
         self.check()
         return x
 
@@ -499,6 +505,8 @@ class Game:
         p.bf.remove(x)
         if x.gear or x.on is not None:
             GEAR.on_leave(self, x, to)
+        if x.tags.get("front") is not None:  # a transformed card goes back to its front face
+            x.card = x.tags.pop("front")
         for e in x.card.effects:
             if e.trigger == "static" and e.kind == "anthem":
                 p.anthem[0] -= e.p["p"]
@@ -533,6 +541,65 @@ class Game:
             return False
         self.leave(x, "gy")
         return True
+
+    # ---------- blink ----------
+    BLINK_ETB = {"removal": 5, "tokens": 2.5, "draw": 2.5, "treasure": 1.5, "ramp": 2.5, "tutor": 3, "reanimate": 3,
+                 "wipe": -4, "gain": 0.5, "monarch": 2, "drain": 2, "blink": 1}
+
+    def blink_value(self, x):
+        """How much x's controller gains by exiling and returning it (ETBs again; loses gear, counters, back face)."""
+        if x.token or x.card.land:
+            return -99
+        c = x.tags.get("front", x.card)
+        v = sum(self.BLINK_ETB.get(e.kind, 1) for e in c.effects if e.trigger == "etb")
+        f = self.hook(c.name, "blink_value")
+        if f:
+            v += f(self, x.ctrl, x)
+        elif self.hook(c.name, "etb"):
+            v += 2
+        if x.tags.get("front") is not None:
+            v -= 6
+        v -= 2 * len(x.gear) + 0.5 * x.counters
+        if "Saga" in c.subtypes:
+            v -= 3
+        return v
+
+    def blink_targets(self, p, skip=None):
+        return [x for x in p.bf if x is not skip and (x.creature or "Artifact" in x.card.types) and self.blink_value(x) > 0]
+
+    def blink(self, x, tapped=False, counter=False, delay=False):
+        o, c = x.owner, x.tags.get("front", x.card)
+        self.log(f"{x.ctrl} blinks {x}" + (" (back at end of turn)" if delay else ""))
+        self.leave(x, "blink")
+
+        def back():
+            if o.lost:
+                return None
+            y = self.enter(o, c)
+            if tapped:
+                y.tapped = True
+            if counter and y.creature:
+                y.counters += 1
+            return y
+        if delay:
+            self.delayed.append(back)
+            return None
+        return back()
+
+    def blink_best(self, p, n=1, counter=False, tapped=False, skip=None, delay=False):
+        """Blink p's best targets. One chain never blinks the same card twice (Silver Surfer + Flying Car looped)."""
+        top = not self._blink_chain
+        if top:
+            self._blink_chain = set()
+        try:
+            cands = [x for x in self.blink_targets(p, skip) if id(x.tags.get("front", x.card)) not in self._blink_chain]
+            for x in sorted(cands, key=self.blink_value, reverse=True)[:n]:
+                if x in p.bf:
+                    self._blink_chain.add(id(x.tags.get("front", x.card)))
+                    self.blink(x, tapped=tapped, counter=counter, delay=delay)
+        finally:
+            if top:
+                self._blink_chain = None
 
     # ---------- effects ----------
     def effect(self, p, e, src=None, x=0):
@@ -602,6 +669,8 @@ class Game:
                 y.indestructible_eot = True
         elif k == "removal":
             self.do_removal(p, q, x)
+        elif k == "blink":
+            self.blink_best(p, n, counter=q.get("counter"), tapped=q.get("tapped"), skip=src, delay=q.get("delay"))
         elif k == "wipe":
             if q.get("x5") and x < 5:
                 return
@@ -824,6 +893,9 @@ class Game:
         kinds = {e.kind for e in c.effects if e.trigger in ("cast", "etb", "static", "act", "upkeep", "end", "spellcast", "attack", "landfall", "pw")}
         if c.produces and not c.land:
             return 9 if t <= 6 else 2
+        if not c.permanent and kinds == {"blink"}:
+            best = max((self.blink_value(y) for y in self.blink_targets(p)), default=0)
+            return 2 + best * 0.6 if best >= 2 else -1
         if "ramp" in kinds and "Creature" not in c.types:
             return 8.5 if t <= 6 else 1.5
         if "Instant" in c.types and kinds & {"counter", "protect"}:
@@ -870,6 +942,12 @@ class Game:
             p.land_played = True
             self.enter(p, c)
             if self.winner:
+                return
+        for y in list(p.bf):  # abilities worth more than casting (Nick Fury's power-up)
+            f = self.hook(y.name, "activate_first")
+            if f and y in p.bf and not y.tapped:
+                f(self, p, y)
+            if p.lost or self.winner:
                 return
         for _ in range(30):
             if p.lost or self.winner:
@@ -935,7 +1013,9 @@ class Game:
                 for e in y.card.effects:
                     if e.trigger != "act" or e.kind in ("mana",) or e.p.get("sac"):
                         continue
-                    if e.kind not in ("draw", "tokens", "drain", "treasure"):
+                    if e.kind not in ("draw", "tokens", "drain", "treasure", "blink"):
+                        continue
+                    if e.kind == "blink" and not self.blink_targets(p, skip=y):
                         continue
                     if e.p.get("tap") and (y.tapped or (y.creature and y.sick)):
                         continue

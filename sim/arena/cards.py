@@ -141,6 +141,11 @@ def _effects(line, trig, ident):
     if "treasure token" in l and "create" in l:
         m = re.search(r"create " + NUMRE + r" treasure", l)
         E("treasure", n=num(m.group(1)) if m else 1)
+    blink = re.search(r"exile (up to one |any number of )?(other |another )?target[^.]*?(, then return|\. return) "
+                      r"(it|that card|those cards|them)( to the battlefield)?", l)
+    if blink:  # Ephemerate, Conjurer's Closet, Photon...: exile your own and bring it back (Dec 5 2026: was read as removal)
+        E("blink", n=3 if "any number" in l else 1, tapped="battlefield tapped" in l, counter="+1/+1 counter" in l,
+          delay="beginning of the next end step" in l)
     m = re.search(r"(destroy|exile) all (other )?(creatures|nonland permanents|artifacts|enchantments|permanents)", l)
     if m or re.search(r"each creature gets -\d+/-\d+|deals \d+ damage to each creature", l):
         E("wipe", mode=m.group(1) if m else "destroy", what=m.group(3) if m else "creatures",
@@ -148,7 +153,7 @@ def _effects(line, trig, ident):
     else:
         m = re.search(r"(destroy|exile) (up to one )?target (nonland permanent|permanent|creature or planeswalker|"
                       r"creature|artifact or enchantment|artifact|enchantment|planeswalker)", l)
-        if m:
+        if m and not blink:
             mv = re.search(r"mana value (\d+) or (greater|less)", l)
             E("removal", mode=m.group(1), what=m.group(3), mv=mv and (int(mv.group(1)), mv.group(2)))
         m = re.search(r"deals (\d+|x) damage to (any target|target creature|target creature or planeswalker)", l)
@@ -238,6 +243,31 @@ def card(name, ident="WUBRG"):
         c = Card(name, {"gen": 0, "X": False}, 0, set(), set())
         _cache[key] = c
         return c
+    c = _build(r, ident)
+    _cache[key] = c
+    return c
+
+
+def back_card(name, ident="WUBRG"):
+    """The back face of a double-faced card as its own Card (transform heroes), or None."""
+    key = ("back", name, ident)
+    if key in _cache:
+        return _cache[key]
+    r = db().get(name) or _lower().get(name.lower())
+    if r is None or " // " not in r["type_line"]:
+        _cache[key] = None
+        return None
+    sp = lambda v, i=1: (v.split(" // ") + [""])[i] if isinstance(v, str) else v  # noqa: E731
+    text = r["oracle_text"] or ""
+    back = text.split(" // ", 1)[1] if " // " in text else ""
+    r2 = dict(r, name=sp(r["name"]), type_line=sp(r["type_line"]), oracle_text=back, mana_cost=sp(r["mana_cost"]),
+              power=sp(r["power"]), toughness=sp(r["toughness"]), loyalty=sp(r["loyalty"]), keywords="")
+    c = _build(r2, ident)
+    _cache[key] = c
+    return c
+
+
+def _build(r, ident):
     face = r["type_line"].split(" // ")[0]
     main, _, sub = face.partition(" — ")
     types = set(main.split()) - {"Legendary", "Basic", "Snow", "World", "Tribal", "Kindred"}
@@ -309,5 +339,5 @@ def card(name, ident="WUBRG"):
         if cols:
             c.produces = tuple(sorted(cols - {"C"} or {"C"}))
             c.mana_amt = amt
-    _cache[key] = c
     return c
+
