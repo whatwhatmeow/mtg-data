@@ -663,3 +663,201 @@ for n in ("Reanimate", "Animate Dead", "Persist", "Zombify", "Victimize", "Dread
 
 # Swiftfoot Boots, Lightning Greaves, Champion's Helm and Whispersilk Cloak used to be faked here (free,
 # always on the commander, in every deck that ran them). Dec 5 2026: real equip costs and attaching in gear.py.
+
+
+# ---------------- Doom's Big Wheels, Dec 8 2026 rebuild: cards the sim used to read as blanks ----------------
+def bmc_main(g, p, y):
+    """Black Market Connections at the first main phase: Treasure (1 life), card (2 life), 3/2 (3 life)."""
+    if g.phase != "main1" or y.tags.get("bmc") == (g.round, id(g.active)):
+        return
+    y.tags["bmc"] = (g.round, id(g.active))
+    if p.life > 6:
+        g.enter(p, engine._treasure(), token=True)
+        g.lose_life(p, 1)
+    if p.life > 8:
+        g.draw(p)
+        g.lose_life(p, 2)
+    if p.life > 20:
+        g.token(p, "Mercenary", 3, 2)
+        g.lose_life(p, 3)
+
+
+strip("Black Market Connections", "static")
+H["Black Market Connections"] = dict(activate_first=bmc_main)
+
+
+def orc_army(g, p, n=1):
+    a = next((z for z in p.bf if z.name == "Orc Army" and z.token), None)
+    if a is None:
+        a = g.token(p, "Orc Army", 0, 0)[0]
+    a.counters += n
+
+
+def bowmasters_ping(g, p, y, n=1):
+    """n pings: kill an x/1 that matters, else the drawing player's face (lowest life breaks ties)."""
+    for _ in range(n):
+        if p.lost or g.winner:
+            return
+        small = [z for o in p.opponents() for z in o.creatures() if z.T - z.dmg <= 1 and g.threat(z) >= 4
+                 and "hexproof" not in z.kw]
+        if small:
+            g.damage(max(small, key=g.threat), 1)
+        else:
+            o = min(p.opponents(), key=lambda o: o.life, default=None)
+            if o:
+                g.lose_life(o, 1, y)
+        orc_army(g, p, 1)
+    g.check()
+
+
+strip("Orcish Bowmasters", "etb")
+H["Orcish Bowmasters"] = dict(etb=lambda g, p, y: bowmasters_ping(g, p, y, 1))
+
+_draw = engine.Game.draw
+
+
+def _draw_bow(self, p, n=1, stolen=False):
+    """Orcish Bowmasters: every draw an opponent makes except the first in their draw step."""
+    before = p.drawn_turn
+    first = self.in_draw_step and p is self.active and not p.flags.get("_step_drawn")
+    _draw(self, p, n, stolen)
+    k = p.drawn_turn - before - (1 if first else 0)
+    if k <= 0 or self.winner:
+        return
+    for q in p.opponents():
+        for y in [y for y in q.bf if y.name == "Orcish Bowmasters"]:
+            bowmasters_ping(self, q, y, k)
+
+
+engine.Game.draw = _draw_bow
+
+
+def discard_outlet_worth(g, p):
+    """Does discarding a land do something right now (Doom, Cool but Rude level 2, Monument, Waste Not...)?"""
+    pay = {DOOM_KL, "Irma, Part-Time Mutant", "Taskmaster, Mercenary Mimic", "Monument to Endurance", "Waste Not",
+           "Bone Miser", "Archfiend of Ifnir", "Glint-Horn Buccaneer", "Tinybones, Pocket Nuisance", "Green Goblin, Nemesis",
+           "Psychosis Crawler"}
+    return any(z.name in pay or z.tags.get("doom") or (z.name == "Cool but Rude" and z.tags.get("level", 1) >= 2)
+               for z in p.bf)
+
+
+def spare_lands(g, p):
+    lands = [c for c in p.hand if c.land]
+    keep = 0 if p.land_played else 1
+    return lands[keep:]
+
+
+def frog_activate(g, p, y):
+    if g.phase != "main2" or not discard_outlet_worth(g, p):
+        return False
+    extra = spare_lands(g, p)
+    if not extra:
+        return False
+    for c in extra:
+        if c in p.hand:
+            g.discard(p, [c])
+            if y in p.bf:
+                y.counters += 1
+        if p.lost or g.winner:
+            break
+    return True
+
+
+H["Psychic Frog"] = dict(activate=frog_activate)
+
+
+def trade_routes_activate(g, p, y):
+    """{1}, discard a land: draw. {1}: return a land you control to hand (only with lands to spare)."""
+    if g.phase != "main2":
+        return False
+    used = False
+    for _ in range(6):
+        if p.lost or g.winner:
+            break
+        spare = p.mana_available() - g.reserve(p)
+        extra = spare_lands(g, p)
+        if extra and spare >= 1:
+            p.pay({"gen": 1, "X": False})
+            g.discard(p, [extra[0]])
+            g.draw(p)
+            used = True
+            continue
+        if spare >= 2 and len(p.lands()) >= 7 and discard_outlet_worth(g, p):
+            t = [z for z in p.lands() if z.tapped and not z.card.effects]
+            if not t:
+                break
+            p.pay({"gen": 1, "X": False})
+            g.leave(t[0], "hand")
+            used = True
+            continue
+        break
+    return used
+
+
+strip("Trade Routes", "act")
+H["Trade Routes"] = dict(activate=trade_routes_activate)
+
+
+def shred_transmute(g, p):
+    """Shred Memory's transmute (mana value 2) fetches Cool but Rude."""
+    k = next((c for c in p.hand if c.name == "Shred Memory"), None)
+    if not k or any(z.name == "Cool but Rude" for z in p.bf) or any(c.name == "Cool but Rude" for c in p.hand):
+        return
+    t = next((c for c in p.library if c.name == "Cool but Rude"), None)
+    cost = {"gen": 1, "X": False, "B": 2}
+    if t and p.can_pay(cost) and p.mana_available() >= 5:
+        p.pay(cost)
+        p.hand.remove(k)
+        p.gy.append(k)
+        p.library.remove(t)
+        p.hand.append(t)
+        g.rng.shuffle(p.library)
+        g.log(f"{p}: Shred Memory transmutes for Cool but Rude")
+
+
+def shredder_spellcast(self, p, c):
+    if p.spells_this_turn == 2 and p is self.active:
+        for q in self.alive():
+            for y in [y for y in q.bf if y.name == "Ledger Shredder"]:
+                connive(self, q, y)
+
+
+_spellcast_d = engine.Game.spellcast
+
+
+def _spellcast_shredder(self, p, c):
+    _spellcast_d(self, p, c)
+    if not (p.lost or self.winner):
+        shredder_spellcast(self, p, c)
+
+
+engine.Game.spellcast = _spellcast_shredder
+
+_main_d = engine.Game.main_phase
+
+
+def _main_doom(self, p):
+    if self.phase == "main1" and self.active is p and any(c.name == DOOM_KL for c in p.cmdrs):
+        shred_transmute(self, p)
+    return _main_d(self, p)
+
+
+engine.Game.main_phase = _main_doom
+
+
+def norman_static(g, p, y):
+    y.kw.add("unblockable")
+
+
+for _n in ("Norman Osborn // Green Goblin", "Norman Osborn"):
+    H.setdefault(_n, {}).update(static=norman_static, hit=lambda g, p, y, o: connive(g, p, y))
+
+
+def ten_rings_end(g, p, y):
+    n = 10 - len(p.hand)
+    if n > 0:
+        g.draw(p, n)
+
+
+H["The Ten Rings"] = dict(static=lambda g, p, y: p.flags.__setitem__("max_hand", 10), end=ten_rings_end,
+                          leaves=lambda g, p, y, to: p.flags.pop("max_hand", None))

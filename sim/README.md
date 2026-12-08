@@ -22,7 +22,7 @@ The engines written so far live in `sim/vault/<id>/`, unpacked from the vault's 
 | `doomsim` | Doom's Big Wheels | `test.py 5000` (uses its own `deck.json`) |
 | `dusim` | Doom Unrivaled | `du_tools.py deck.json bracket3 4000` |
 | `tomsim` | Tom's Bombs | `tom_tools.py deck.json bracket3 3000` |
-| `namorsim` | Namor | `nm_loo.py bracket2 3000` |
+| `namorsim` | Namor (old solitaire sim; the arena module is sim/arena/modules/namor.py) | `nm_loo.py bracket2 3000` |
 | `wssim` | Winter Soldier | `ws_loo.py deck.json bracket2 3000` |
 | `lawyersim` | Lawyers | `lawyer.py 3000` (set `CARDS_CSV=data/cards.csv.gz`) |
 

@@ -54,7 +54,7 @@
    "qty": 1
   },
   {
-   "name": "Arcade Cabinet",
+   "name": "Summon: Leviathan",
    "qty": 1
   },
   {
@@ -339,6 +339,8 @@
  "format": "Commander",
  "name": "Namor: Atlantis Rising",
  "notes": [
+  "Dec 7, 2026: Summon: Leviathan (owned) in for Arcade Cabinet, as planned. Chapter I bounces every non-Merfolk creature; II and III draw a card per attacking Merfolk. Andrew's line: Back to Basics one turn, Leviathan the next, so nobody can recast what got bounced.",
+  "Dec 7, 2026: Back to Basics stays. The sim scores it near zero, but at Andrew's table it causes scoops (multicolor family decks lose their nonbasics), so it's effectively a win con here. It's also the main reason the family hates playing against the deck.",
   "Swaps applied from the binder: -Merrow Levitator, Prismwake Merrow, Familiar's Ruse, Merfolk Falconer, Hullbreacher, Sky Diamond; +Harbinger of the Tides, Merfolk Sovereign, Bident of Thassa, Crashing Tide, Merfolk Wayfinder, Scroll Thief.",
   "Nov 11 swaps: -Zephyr Boots, We Say Thee Nay!, Merrow Wavebreakers, Aether Tradewinds, Negate; +Assassin Gauntlet, Muddle the Mixture, Chrome Host Seedshark, Treasure Cruise, Pongify. Also -Write into Being, Commander's Sphere; +Timeline Inquiry, Thirst for Knowledge. Aetherize back in (you have a copy); Negate out instead. Dream Fracture kept over Psychic Barrier (hard counter for any spell, draws you a card). Coastal Piracy in (owned) for Merfolk Secretkeeper.",
   "Keep all Marvel Merfolk and Atlantis Attacks for theme; planned-add cuts avoid them.",
@@ -357,5 +359,5 @@
  "source": "Sleeved list + binder swaps (Oct 27) + Nov 11 swaps (all cards owned)",
  "target": 100,
  "themeLabel": "Merfolk tide",
- "updated": "Nov 13, 2026"
+ "updated": "Dec 7, 2026 (Summon: Leviathan in for Arcade Cabinet)"
 }

@@ -33,6 +33,8 @@ class CardDB:
             for r in csv.DictReader(f):
                 if r["digital"] == "1":
                     continue
+                if r["type_line"] == "Card":  # Jumpstart theme cards share names with real cards (Pym Particles)
+                    continue
                 for n in {r["name"], r["name"].split(" // ")[0]}:
                     self.cards.setdefault(n, r)
 
