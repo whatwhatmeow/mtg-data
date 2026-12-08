@@ -861,3 +861,26 @@ def ten_rings_end(g, p, y):
 
 H["The Ten Rings"] = dict(static=lambda g, p, y: p.flags.__setitem__("max_hand", 10), end=ten_rings_end,
                           leaves=lambda g, p, y, to: p.flags.pop("max_hand", None))
+
+
+# Roaming Throne (the "Doom Variant" slot in Doom's Big Wheels), naming Human: Doom, Irma and Taskmaster's
+# triggers happen one more time per Throne (land-discard drain, combat connive, Irma's counter).
+def thrones(p, y):
+    if "Human" not in y.card.subtypes and not doomlike(y):
+        return 0
+    return sum(1 for z in p.bf if z.name == "Roaming Throne" and z is not y)
+
+
+def doubled(fn):
+    def f(g, p, y, *a):
+        for _ in range(1 + thrones(y.ctrl, y)):
+            if y not in y.ctrl.bf or g.winner:
+                return
+            fn(g, p, y, *a)
+    return f
+
+
+for _n in (DOOM_KL, "Irma, Part-Time Mutant", "Taskmaster, Mercenary Mimic"):
+    for _k in ("discard", "combat_start"):
+        if _k in H.get(_n, {}):
+            H[_n][_k] = doubled(H[_n][_k])

@@ -155,11 +155,10 @@
    "type": "Sorcery"
   },
   {
-   "name": "Doom Variant",
+   "name": "Roaming Throne",
    "qty": 1,
    "role": "eng",
-   "type": "Creature",
-   "uv": true
+   "type": "Creature"
   },
   {
    "name": "Dragonskull Summit",
