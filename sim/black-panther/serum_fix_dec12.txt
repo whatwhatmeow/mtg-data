@@ -1,0 +1,10 @@
+== bracket2 after the Serum fix
+  base (Serum fixed)                 avg 12.81  by10  14.6%  by12  48.9%  by16  91.5%  vs base +0.000±0.000
+  Serum -> BLANK                     avg 12.84  by10  14.3%  by12  48.3%  by16  91.3%  vs base -0.036±0.006
+  Serum -> Baseball Bat              avg 12.78  by10  14.6%  by12  49.2%  by16  91.9%  vs base +0.027±0.006
+  Ring -> Bronze Guardian, Visitation -> Jhoira avg 12.57  by10  17.4%  by12  53.8%  by16  92.6%  vs base +0.238±0.012
+== bracket3 after the Serum fix
+  base (Serum fixed)                 avg 13.71  by10   8.1%  by12  33.5%  by16  81.5%  vs base +0.000±0.000
+  Serum -> BLANK                     avg 13.76  by10   7.8%  by12  32.7%  by16  81.0%  vs base -0.042±0.006
+  Serum -> Baseball Bat              avg 13.69  by10   8.1%  by12  33.5%  by16  82.1%  vs base +0.026±0.006
+  Ring -> Bronze Guardian, Visitation -> Jhoira avg 13.49  by10  10.0%  by12  37.8%  by16  83.5%  vs base +0.224±0.013

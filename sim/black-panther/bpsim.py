@@ -534,6 +534,10 @@ class Game:
         return False
 
     # ---------------- equipment ----------------
+    def serum_holder(s):
+        a = next((a for a in s.bf if a.name == "Super-Soldier Serum" and a.attached in s.bf), None)
+        return a.attached if a else None
+
     def best_holder(s):
         cs = [c for c in s.creatures(False) if not c.token or s.pol["equip_on"] == "best" or True]
         if not cs: return None
@@ -578,6 +582,9 @@ class Game:
             # don't stack Cloak and Boots both
             if e.name == "Whispersilk Cloak" and any(x.name == "Swiftfoot Boots" for x in tgt.eq) is False:
                 pass
+            sh = s.serum_holder()
+            if sh is tgt and (not sh.sick or "haste" in s.kw(sh)) and s.equip_cost(e) > 0:
+                continue
             cost = s.equip_cost(e)
             if s.can_pay((cost, 0, 0), ability=True, reserve=res):
                 s.pay((cost, 0, 0), ability=True); s.attach(e, tgt)
@@ -659,6 +666,8 @@ class Game:
             return sum(b[0] for bl in s.blk for b in bl) > mine + 8
         if name == "Royal Talon Fighter Jet":
             return False  # X handled separately
+        if name == "Super-Soldier Serum":
+            return s.best_holder() is not None
         return True
 
     def main(s, post=False):
@@ -844,6 +853,12 @@ class Game:
             elif c.cmdr and not any(b[0] >= t for b in bl):
                 att.append(c)
         if not att: return
+        sh = s.serum_holder()
+        if sh in att:
+            for e in [e for e in s.bf if e.kind == "equip" and e.attached is not sh]:
+                if e.name == "Nettlecyst" and e.attached is not None and e.attached.name == "Germ": continue
+                if e.attached is not None and e.attached in att and e.name in ("Whispersilk Cloak",): continue
+                s.attach(e, sh)
         # attack triggers
         wk = s.has("W'Kabi, Shield of the Nation") and cm in att and any(p.art and p.mv >= 4 for p in s.bf)
         for c in att:
