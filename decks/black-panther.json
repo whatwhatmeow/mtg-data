@@ -150,10 +150,10 @@
    "type": "Creature"
   },
   {
-   "name": "Dora Milaje Elite",
+   "name": "Heroic Intervention",
    "qty": 1,
    "role": "prot",
-   "type": "Creature"
+   "type": "Instant"
   },
   {
    "name": "Metalwork Colossus",
@@ -384,10 +384,10 @@
    "type": "Artifact"
   },
   {
-   "name": "Trading Post",
+   "name": "Court of Bounty",
    "qty": 1,
-   "role": "other",
-   "type": "Artifact"
+   "role": "ramp",
+   "type": "Enchantment"
   },
   {
    "name": "Vibranium Mining Mech",
@@ -402,10 +402,10 @@
    "type": "Artifact"
   },
   {
-   "name": "Wayfarer's Bauble",
+   "name": "Bronze Guardian",
    "qty": 1,
-   "role": "ramp",
-   "type": "Artifact"
+   "role": "win",
+   "type": "Creature"
   },
   {
    "name": "Whispersilk Cloak",
@@ -486,10 +486,10 @@
    "type": "Instant"
   },
   {
-   "name": "Divine Visitation",
+   "name": "Jhoira's Familiar",
    "qty": 1,
-   "role": "other",
-   "type": "Enchantment"
+   "role": "ramp",
+   "type": "Creature"
   },
   {
    "name": "Super-Soldier Serum",
@@ -604,6 +604,7 @@
  "format": "Commander",
  "name": "Black Panther: Crown & Forge",
  "notes": [
+  "Dec 12, 2026: Synced to Andrew's photo of the physical deck (Heroic Intervention and Court of Bounty are in; Dora Milaje Elite and Trading Post are out). Then, from a 10,000-game sim (mtg-data sim/black-panther): Bronze Guardian in for Wayfarer's Bauble and Jhoira's Familiar in for Divine Visitation, about 0.2 turns faster at Brackets 2 and 3. Aladdin's Ring stays (Vibranium pays for it). Skullclamp tested neutral here and stays out; Baseball Bat edges Super-Soldier Serum by only ~0.03 turns, so Serum stays. Trading Post is gone, so the Bracket 3 Game Changer plan needs a new third cut, and the plan notes that mention Divine Visitation are out of date.",
   "Nov 27, 2026: Crown & Forge is now the main list; the stock Wakanda Forever precon list was deleted from the vault (it was the only other version).",
   "Nov 23, 2026: now the oldest's A-tier deck (swapped with Hulk).",
   "Vibranium tokens are indestructible artifacts that tap for {C}, and that mana can only cast artifact spells. T'Challa makes one when he enters or attacks and gets two +1/+1 counters whenever you cast an artifact with mana value 4 or more.",
@@ -626,6 +627,6 @@
  "source": "Streamlined by Claude from the Vibranium Forge build plus the options list, Nov 8, 2026; made the main list Nov 27, 2026",
  "target": 100,
  "themeLabel": "Vibranium & monarch",
- "updated": "Nov 27, 2026",
+ "updated": "Dec 12, 2026",
  "variants": []
 }
