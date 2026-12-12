@@ -640,7 +640,7 @@ class Game:
         if name in ("Inspiring Statuary", "Jhoira's Familiar"): sc += 25 if t <= 6 else 0
         if name == "SOLDIER Military Program": sc += 15
         if name in ("Shuri, the Black Panther", "Black Panther, Wakandan King", "W'Kabi, Shield of the Nation", "Zuri, Warrior of Wakanda"): sc += 8
-        if name == "Divine Visitation": sc += 10
+        if name == "Divine Visitation": sc += 10 + (200 if pol.get("vis_early") else 0)
         if name == "Aladdin's Ring": sc += 30 if pol["ring_first"] else -40
         if name in ("Harmonize",) and len(s.hand) <= 2: sc += 20
         return sc

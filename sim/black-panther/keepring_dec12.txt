@@ -1,0 +1,12 @@
+== bracket2 keeping Aladdin's Ring
+  base                               avg 12.81  by10  14.6%  by12  48.9%  by16  91.5%  vs base +0.000±0.000
+  Bauble -> Cultivate                avg 12.81  by10  14.5%  by12  48.8%  by16  91.5%  vs base -0.000±0.011
+  Bauble -> Bronze Guardian          avg 12.69  by10  15.7%  by12  50.9%  by16  92.5%  vs base +0.116±0.011
+  Bauble -> Bronze Guardian, Visitation -> Jhoira avg 12.60  by10  16.9%  by12  52.8%  by16  92.8%  vs base +0.204±0.014
+  Bauble -> Cultivate, Visitation -> Bronze Guardian avg 12.66  by10  16.0%  by12  51.7%  by16  92.6%  vs base +0.141±0.014
+== bracket3 keeping Aladdin's Ring
+  base                               avg 13.71  by10   8.1%  by12  33.5%  by16  81.5%  vs base +0.000±0.000
+  Bauble -> Cultivate                avg 13.71  by10   8.2%  by12  33.3%  by16  81.8%  vs base +0.005±0.012
+  Bauble -> Bronze Guardian          avg 13.60  by10   8.9%  by12  35.2%  by16  82.8%  vs base +0.110±0.012
+  Bauble -> Bronze Guardian, Visitation -> Jhoira avg 13.51  by10  10.1%  by12  37.1%  by16  83.4%  vs base +0.198±0.015
+  Bauble -> Cultivate, Visitation -> Bronze Guardian avg 13.57  by10   9.0%  by12  35.7%  by16  83.4%  vs base +0.138±0.014

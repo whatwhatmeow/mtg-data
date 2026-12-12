@@ -1,0 +1,10 @@
+== bracket2 Divine Visitation timing
+  base (Visitation, normal priority) avg 12.81  by10  14.6%  by12  48.9%  by16  91.5%  vs base +0.000±0.000
+  Visitation cast first at 5 mana    avg 12.82  by10  14.5%  by12  48.7%  by16  91.3%  vs base -0.017±0.004
+  no Visitation (blank)              avg 12.82  by10  15.0%  by12  48.9%  by16  90.8%  vs base -0.016±0.008
+== bracket3 Divine Visitation timing
+  base (Visitation, normal priority) avg 13.71  by10   8.1%  by12  33.5%  by16  81.5%  vs base +0.000±0.000
+  Visitation cast first at 5 mana    avg 13.73  by10   8.0%  by12  33.2%  by16  81.3%  vs base -0.013±0.005
+  no Visitation (blank)              avg 13.73  by10   8.4%  by12  33.6%  by16  80.8%  vs base -0.013±0.008
+normal cast in 29.08 % of games, avg turn 9.0 angels per cast 7.3
+{'vis_early': True} cast in 29.14 % of games, avg turn 8.6 angels per cast 7.1
