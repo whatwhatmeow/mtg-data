@@ -1,0 +1,11 @@
+{
+ "name": "Black Panther (T'Challa, the Black Panther) solitaire simulator",
+ "updated": "Dec 12, 2026",
+ "deck": "photo_dec12.txt = the oldest's physical 100 from Andrew's Dec 12 photo (Marvel flavour names: Black Panther's Claws = Hammer of Nazahn, Skybreaker = Sword of the Animist, Vibranium Dynamo = Thran Dynamo)",
+ "run": ["PYTHONHASHSEED=0 python3 lines.py          # play-policy lines, 10k games each, B2 and B3",
+         "PYTHONHASHSEED=0 python3 loo.py bracket2 10000   # leave-one-out",
+         "PYTHONHASHSEED=0 python3 openings.py        # which openings win fastest"],
+ "modeled": "Every card in the photo list: T'Challa Vibranium/+2 counters, Zuri, W'Kabi rhinos, Shuri, Storm, Bast, both Okoyes, Nakia, T'Chaka (mill + monarch from graveyard), Wakandan King land counters + Mine Vibranium, Most Dangerous power-up; all equipment incl. Puresteel equip {0}, Hammer auto-attach, Helm copies, Panther Habit, Omnitool dig, Gauntlets draw; vehicles + crew (sick creatures crew); Vibranium mana only for artifacts/abilities; monarch (draws, steals by opponents scaled by untapped guards, Ramonda, retaking by connecting with the holder; Herb, Frogs, Throne, T'Chaka buttons); Divine Visitation tokens; Martial Coup X>=5; Wakanda Forever; Metalwork/Panther Robot discounts; opponents' blockers (25% flying), removal, wipes, artifact/enchantment hits and counters by common.PROFILES. Candidates Skullclamp, Inspiring Statuary (cost only), Bronze Guardian (body only), Jhoira's Familiar (body only), Rogue's Gloves, Cultivate have entries.",
+ "not_modeled": "Opponents attacking you or racing (so Don't Move, Ramonda, Herb's prevention, lifegain and defensive blockers are undervalued); politics; Most Dangerous's damage redirect beyond blocks; Helm copies keep only P/T and keywords.",
+ "results_dec12": "B2 baseline avg win turn 12.82 (by12 48.5%, by16 91.5%); B3 13.74. Lines: commander ASAP (+0.65 turn vs waiting for protection), attack the monarch holder (+0.16), smart attacks over all-in (+0.26), gear on T'Challa. Top cards: Gauntlets, Omnitool, Royal Talon Jet, Stampede, Whispersilk. Bottom: Martial Coup, Don't Move, Aladdin's Ring, Okoye Dora Milaje, Take Up the Shield, Heroic, Divine Visitation. Full tables in results_lines_dec12.txt and loo_b2.txt."
+}

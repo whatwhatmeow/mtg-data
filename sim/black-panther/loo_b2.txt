@@ -1,0 +1,64 @@
+== bracket2 leave-one-out, 10000 games each (negative = deck slower without the card)
+  base                               avg 12.82  by10  14.3%  by12  48.5%  by16  91.5%  vs base +0.000±0.000
+  -Vibranium Strike Gauntlets        avg 13.14  by10  10.9%  by12  42.6%  by16  89.0%  vs base -0.314±0.011
+  -Adaptive Omnitool                 avg 13.13  by10  10.7%  by12  42.9%  by16  89.4%  vs base -0.307±0.010
+  -Royal Talon Fighter Jet           avg 13.10  by10  12.6%  by12  43.8%  by16  88.7%  vs base -0.273±0.010
+  -Overwhelming Stampede             avg 13.09  by10  11.4%  by12  43.6%  by16  89.6%  vs base -0.262±0.007
+  -Whispersilk Cloak                 avg 13.05  by10  12.4%  by12  44.8%  by16  89.2%  vs base -0.224±0.009
+  -Nettlecyst                        avg 13.00  by10  13.3%  by12  45.6%  by16  89.5%  vs base -0.173±0.008
+  -Bast, Panther Goddess             avg 12.99  by10  13.1%  by12  45.4%  by16  89.7%  vs base -0.172±0.008
+  -Steel Seraph                      avg 12.99  by10  12.9%  by12  45.4%  by16  90.1%  vs base -0.169±0.009
+  -Black Panther's Claws             avg 12.98  by10  13.1%  by12  45.3%  by16  90.2%  vs base -0.159±0.009
+  -Vibranium Mining Mech             avg 12.95  by10  13.2%  by12  46.1%  by16  90.2%  vs base -0.129±0.008
+  -N'Yami-Class Mother Ship          avg 12.95  by10  13.6%  by12  46.1%  by16  89.7%  vs base -0.128±0.009
+  -Sol Ring                          avg 12.95  by10  12.4%  by12  46.2%  by16  90.8%  vs base -0.127±0.010
+  -King Solomon's Frogs              avg 12.95  by10  13.4%  by12  46.4%  by16  90.1%  vs base -0.123±0.009
+  -Panther Robot                     avg 12.94  by10  13.7%  by12  46.2%  by16  90.1%  vs base -0.121±0.008
+  -Storm, Queen of Wakanda           avg 12.93  by10  13.6%  by12  46.5%  by16  90.4%  vs base -0.110±0.008
+  -Shuri's Fabricator                avg 12.93  by10  13.7%  by12  46.8%  by16  90.1%  vs base -0.110±0.009
+  -The Spear of Bashenga             avg 12.93  by10  13.5%  by12  46.7%  by16  90.5%  vs base -0.108±0.009
+  -Zuri, Warrior of Wakanda          avg 12.93  by10  13.2%  by12  46.6%  by16  90.6%  vs base -0.106±0.007
+  -Kimoyo Beads                      avg 12.93  by10  13.7%  by12  46.6%  by16  90.1%  vs base -0.105±0.008
+  -Okoye, Mighty and Adored          avg 12.92  by10  13.7%  by12  46.7%  by16  90.4%  vs base -0.098±0.009
+  -Wakanda Forever!                  avg 12.91  by10  13.9%  by12  47.3%  by16  90.2%  vs base -0.086±0.008
+  -Vibranium Dynamo                  avg 12.91  by10  13.5%  by12  46.8%  by16  91.0%  vs base -0.085±0.009
+  -Metalwork Colossus                avg 12.90  by10  14.0%  by12  46.9%  by16  90.5%  vs base -0.080±0.008
+  -Puresteel Paladin                 avg 12.90  by10  13.5%  by12  47.1%  by16  91.0%  vs base -0.077±0.007
+  -Solemn Simulacrum                 avg 12.90  by10  13.8%  by12  47.1%  by16  90.6%  vs base -0.075±0.010
+  -T'Chaka, Venerable King           avg 12.90  by10  13.9%  by12  47.4%  by16  90.6%  vs base -0.072±0.008
+  -Harmonize                         avg 12.89  by10  14.1%  by12  47.6%  by16  90.4%  vs base -0.067±0.008
+  -W'Kabi, Shield of the Nation      avg 12.89  by10  13.7%  by12  47.5%  by16  90.9%  vs base -0.065±0.007
+  -Black Panther, Wakandan King      avg 12.89  by10  13.9%  by12  47.4%  by16  90.6%  vs base -0.065±0.007
+  -Fight for the Throne              avg 12.89  by10  13.7%  by12  47.6%  by16  90.7%  vs base -0.065±0.006
+  -Court of Bounty                   avg 12.89  by10  14.0%  by12  47.6%  by16  90.7%  vs base -0.062±0.008
+  -Wakandan Drone Flock              avg 12.88  by10  14.1%  by12  47.4%  by16  90.8%  vs base -0.059±0.009
+  -Mind Stone                        avg 12.88  by10  13.9%  by12  47.5%  by16  90.9%  vs base -0.057±0.009
+  -Helm of the Host                  avg 12.88  by10  13.9%  by12  48.0%  by16  90.7%  vs base -0.053±0.008
+  -Big Mother Mouser                 avg 12.87  by10  13.9%  by12  47.2%  by16  91.0%  vs base -0.051±0.008
+  -Panther Habit                     avg 12.87  by10  14.1%  by12  48.0%  by16  90.7%  vs base -0.051±0.008
+  -Selesnya Signet                   avg 12.87  by10  13.8%  by12  47.7%  by16  91.0%  vs base -0.050±0.009
+  -Captain America's Shield          avg 12.87  by10  14.1%  by12  47.7%  by16  90.7%  vs base -0.049±0.006
+  -Arcane Signet                     avg 12.87  by10  14.2%  by12  47.7%  by16  91.0%  vs base -0.048±0.009
+  -Heart-Shaped Herb                 avg 12.87  by10  14.1%  by12  47.7%  by16  90.9%  vs base -0.048±0.008
+  -Palace Jailer                     avg 12.87  by10  14.5%  by12  48.0%  by16  90.7%  vs base -0.047±0.008
+  -Swiftfoot Boots                   avg 12.87  by10  14.0%  by12  47.7%  by16  91.0%  vs base -0.045±0.007
+  -Nature's Lore                     avg 12.87  by10  13.9%  by12  47.8%  by16  91.2%  vs base -0.043±0.009
+  -Meteor Golem                      avg 12.87  by10  14.3%  by12  47.8%  by16  90.9%  vs base -0.042±0.008
+  -Path to Exile                     avg 12.86  by10  14.1%  by12  47.8%  by16  91.0%  vs base -0.040±0.006
+  -Swords to Plowshares              avg 12.86  by10  14.0%  by12  47.9%  by16  91.1%  vs base -0.039±0.005
+  -Shuri, the Black Panther          avg 12.86  by10  14.0%  by12  47.8%  by16  91.1%  vs base -0.039±0.006
+  -Skybreaker, Sword of Bashenga     avg 12.86  by10  14.0%  by12  47.8%  by16  91.1%  vs base -0.038±0.009
+  -Nakia, Wakandan Operative         avg 12.86  by10  14.2%  by12  48.1%  by16  91.0%  vs base -0.037±0.006
+  -Wayfarer's Bauble                 avg 12.85  by10  14.1%  by12  47.8%  by16  91.0%  vs base -0.030±0.010
+  -Generous Gift                     avg 12.85  by10  14.1%  by12  48.3%  by16  91.1%  vs base -0.028±0.005
+  -Black Panther, Most Dangerous     avg 12.85  by10  14.5%  by12  47.9%  by16  91.0%  vs base -0.028±0.006
+  -Beast Within                      avg 12.84  by10  14.1%  by12  48.2%  by16  91.2%  vs base -0.021±0.006
+  -Queen Mother Ramonda              avg 12.84  by10  14.6%  by12  48.2%  by16  91.1%  vs base -0.018±0.007
+  -Super-Soldier Serum               avg 12.84  by10  14.3%  by12  48.3%  by16  91.3%  vs base -0.018±0.006
+  -Divine Visitation                 avg 12.84  by10  14.6%  by12  48.7%  by16  90.8%  vs base -0.015±0.008
+  -Heroic Intervention               avg 12.84  by10  14.4%  by12  48.5%  by16  91.2%  vs base -0.012±0.007
+  -Take Up the Shield                avg 12.83  by10  14.3%  by12  48.3%  by16  91.5%  vs base -0.009±0.003
+  -Okoye, Dora Milaje Leader         avg 12.83  by10  14.4%  by12  48.8%  by16  91.3%  vs base -0.002±0.007
+  -Aladdin's Ring                    avg 12.82  by10  14.6%  by12  48.5%  by16  91.2%  vs base -0.000±0.007
+  -Don't Move                        avg 12.82  by10  14.3%  by12  48.6%  by16  91.5%  vs base +0.001±0.001
+  -Martial Coup                      avg 12.82  by10  14.4%  by12  48.8%  by16  91.3%  vs base +0.008±0.007
