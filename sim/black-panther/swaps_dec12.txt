@@ -1,0 +1,20 @@
+== bracket2 direct swaps, 10,000 games each
+  base                               avg 12.82  by10  14.3%  by12  48.5%  by16  91.5%  vs base +0.000±0.000
+  Ring -> Bronze Guardian            avg 12.67  by10  15.8%  by12  51.4%  by16  92.3%  vs base +0.152±0.008
+  Visitation -> Jhoira's Familiar    avg 12.74  by10  15.4%  by12  50.5%  by16  91.7%  vs base +0.086±0.009
+  Serum -> Baseball Bat              avg 12.78  by10  14.6%  by12  49.2%  by16  91.9%  vs base +0.045±0.005
+  3-card package                     avg 12.53  by10  17.6%  by12  54.1%  by16  93.1%  vs base +0.293±0.012
+  package + Okoye(DML) -> Elena      avg 12.45  by10  18.1%  by12  55.8%  by16  93.9%  vs base +0.373±0.014
+  package + Okoye(DML) -> SOLDIER Program avg 12.46  by10  18.1%  by12  55.5%  by16  93.8%  vs base +0.358±0.014
+  package + Okoye(DML) -> Explorer's Scope avg 12.47  by10  18.1%  by12  55.4%  by16  93.7%  vs base +0.355±0.014
+  package + Wayfarer's Bauble -> Explorer's Scope avg 12.50  by10  17.8%  by12  54.6%  by16  93.3%  vs base +0.321±0.015
+== bracket3 direct swaps, 10,000 games each
+  base                               avg 13.74  by10   7.9%  by12  32.9%  by16  81.2%  vs base +0.000±0.000
+  Ring -> Bronze Guardian            avg 13.60  by10   8.5%  by12  35.6%  by16  82.9%  vs base +0.143±0.009
+  Visitation -> Jhoira's Familiar    avg 13.66  by10   9.0%  by12  34.7%  by16  81.6%  vs base +0.086±0.010
+  Serum -> Baseball Bat              avg 13.69  by10   8.1%  by12  33.5%  by16  82.1%  vs base +0.054±0.005
+  3-card package                     avg 13.46  by10  10.1%  by12  38.0%  by16  84.0%  vs base +0.282±0.014
+  package + Okoye(DML) -> Elena      avg 13.37  by10  10.3%  by12  39.2%  by16  85.7%  vs base +0.374±0.015
+  package + Okoye(DML) -> SOLDIER Program avg 13.40  by10  10.3%  by12  38.7%  by16  85.0%  vs base +0.338±0.015
+  package + Okoye(DML) -> Explorer's Scope avg 13.41  by10  10.3%  by12  38.8%  by16  85.0%  vs base +0.336±0.015
+  package + Wayfarer's Bauble -> Explorer's Scope avg 13.42  by10  10.3%  by12  38.6%  by16  84.5%  vs base +0.326±0.016

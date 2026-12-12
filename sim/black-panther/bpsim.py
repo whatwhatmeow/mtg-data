@@ -97,8 +97,15 @@ CARDS = {
     # candidates for later tests
     "Skullclamp": C((1, 0, 0), "equip", 1, art=True, eq=1, ep=1, et=-1),
     "Inspiring Statuary": C((3, 0, 0), "rock", 3, art=True, make=""),
-    "Bronze Guardian": C((4, 0, 1), "creature", 5, 0, 5, art=True),
+    "Bronze Guardian": C((4, 0, 1), "creature", 5, 0, 5, "double", art=True),
     "Jhoira's Familiar": C((4, 0, 0), "creature", 4, 2, 2, "flying", art=True),
+    "Helitrooper": C((1, 0, 1), "creature", 2, 1, 2, "flying"),
+    "Elena, Turk Recruit": C((2, 0, 1), "creature", 3, 1, 4, legend=True),
+    "Baseball Bat": C((0, 1, 1), "equip", 2, art=True, eq=3, ep=1, et=1),
+    "Explorer's Scope": C((1, 0, 0), "equip", 1, art=True, eq=1, ep=0, et=0),
+    "SOLDIER Military Program": C((2, 0, 1), "ench", 3),
+    "Unfinished Business": C((3, 0, 2), "spell", 5),
+    "Vanquish the Horde": C((6, 0, 2), "spell", 8),
     "Rogue's Gloves": C((2, 0, 0), "equip", 2, art=True, eq=2, ep=0, et=0),
     "Cultivate": C((2, 1, 0), "spell", 3),
     "BLANK": C((99, 0, 0), "spell", 99),
@@ -209,6 +216,7 @@ class Game:
             if e.name == "Nettlecyst": p += s.arts() + s.ench_count(); t += s.arts() + s.ench_count()
         if any(a.name == "Super-Soldier Serum" and a.attached is c for a in s.bf):
             p += 2; t += 2
+        if c.name == "Bronze Guardian": p += s.arts()
         return p, t
 
     def kw(s, c):
@@ -221,7 +229,7 @@ class Game:
 
     # ---------------- mana ----------------
     def refresh_pool(s):
-        pool = dict(G=0, W=0, A=0, C=0, V=0)
+        pool = dict(G=0, W=0, A=0, C=0, V=0, I=0)
         for l in s.lands:
             if not l["tapped"] and l["u"]:
                 pool[l["u"]] += 1
@@ -231,6 +239,10 @@ class Game:
                     pool[u] += 1
             if p.name == "Vibranium" and not p.tapped:
                 pool["V"] += 1
+        pool["I"] = 0
+        if s.has("Inspiring Statuary"):
+            pool["I"] = sum(1 for p in s.bf if p.art and not p.tapped and p.name != "Vibranium"
+                            and not (p.kind == "rock" and CARDS[p.name]["make"]) and p.kind != "creature")
         s.pool = pool
 
     def total(s, pool=None):
@@ -251,7 +263,8 @@ class Game:
             if need:
                 if q["A"] < need: return False
                 q["A"] -= need
-        order = (["V"] if (artifact or ability) else []) + ["C", "G", "W", "A"]
+        imp = not artifact and not ability and s.has("Inspiring Statuary")
+        order = (["V"] if (artifact or ability or imp) else []) + ["C", "G", "W", "A"] + (["I"] if imp else [])
         for u in order:
             a = min(q[u], g); q[u] -= a; g -= a
         return g == 0
@@ -352,6 +365,9 @@ class Game:
             if s.cmdr(): s.cmdr().ctr += 2
             if s.has("Zuri, Warrior of Wakanda"):
                 for c in s.creatures(False): c.ctr += 1
+        if d["art"] or d.get("legend"):
+            for e in s.bf:
+                if e.name == "Elena, Turk Recruit": e.ctr += 1
         if mv >= 4 and s.rng.random() < s.prof["counter"] * 3:
             s.log(f"{name} countered"); s.gy.append(name); return
         s.resolve(name, x)
@@ -414,6 +430,13 @@ class Game:
         elif n == "Royal Talon Fighter Jet":
             c.ctr = x
             for _ in range(x): s.make_token("Soldier", 1, 1)
+        elif n == "Elena, Turk Recruit":
+            h = [x for x in s.gy if x in CARDS and (CARDS[x]["art"] or CARDS[x].get("legend"))]
+            if h:
+                b = max(h, key=lambda x: CARDS[x]["mv"]); s.gy.remove(b); s.hand.append(b)
+        elif n == "Baseball Bat":
+            t = s.best_holder()
+            if t: s.attach(c, t)
         elif n == "Nettlecyst":
             g = s.make_token("Germ", 0, 0)
             s.attach(c, g)
@@ -473,6 +496,21 @@ class Game:
                     if "indestructible" not in s.kw(c): s.die(c)
                 for i in range(3): s.blk[i] = []
             for _ in range(x): s.make_token("Soldier", 1, 1)
+        elif n == "Cultivate":
+            s.fetch_basic(True); s.fetch_basic(to_hand=True)
+        elif n == "Unfinished Business":
+            cr = [x for x in s.gy if x in CARDS and CARDS[x]["kind"] == "creature"]
+            if cr:
+                b = max(cr, key=lambda x: CARDS[x]["mv"]); s.gy.remove(b)
+                before = len(s.bf); s.resolve(b); body = s.bf[before] if len(s.bf) > before else None
+                eqs = sorted([x for x in s.gy if x in CARDS and CARDS[x]["kind"] == "equip"], key=lambda x: -CARDS[x]["mv"])[:2]
+                for e in eqs:
+                    s.gy.remove(e); before = len(s.bf); s.resolve(e)
+                    if body and body in s.bf: s.attach(s.bf[before], body)
+        elif n == "Vanquish the Horde":
+            for c in list(s.creatures(False)):
+                if "indestructible" not in s.kw(c): s.die(c)
+            for i in range(3): s.blk[i] = []
         elif n == "Don't Move":
             s.dontmove = True
 
@@ -507,7 +545,7 @@ class Game:
         if e.attached: e.attached.eq.remove(e)
         e.attached = c; c.eq.append(e)
 
-    def equip_cost(s, e):
+    def equip_cost(s, e, tgt=None):
         if s.has("Puresteel Paladin") and s.arts() >= 3: return 0
         return CARDS[e.name]["eq"]
 
@@ -546,15 +584,21 @@ class Game:
         # Skullclamp: clamp X/1 tokens/creatures for 2 cards
         cl = next((e for e in s.bf if e.name == "Skullclamp"), None)
         if cl:
-            for _ in range(4):
+            smart = s.pol.get("clamp") == "smart"
+            for _ in range(2 if smart else 4):
                 fodder = [c for c in s.creatures(False) if not c.cmdr and s.power(c)[1] <= 1 and c.name not in ("Puresteel Paladin",)]
+                if smart:
+                    need = max((CARDS[v.name]["crew"] for v in s.bf if v.kind == "vehicle"), default=0)
+                    spare = len(fodder) - need
+                    if len(s.hand) > 4 or spare <= 0: break
+                    fodder = [c for c in fodder if c.sick] + [c for c in fodder if not c.sick]
                 if not fodder: break
                 cost = s.equip_cost(cl)
                 if not s.can_pay((cost, 0, 0), ability=True, reserve=res): break
                 s.pay((cost, 0, 0), ability=True)
                 f = fodder[0]; s.attach(cl, f)
                 if s.power(f)[1] <= 0:
-                    s.die(f); s.draw(2)
+                    s.die(f)
 
     # ---------------- main-phase decisions ----------------
     def castable(s, name, res):
@@ -565,12 +609,16 @@ class Game:
             cost = (max(0, 11 - red), 0, 0)
         if name == "Panther Robot":
             cost = (max(0, 10 - s.arts()), 0, 0)
+        if name == "Vanquish the Horde":
+            cost = (max(0, 6 - len(s.creatures(False)) - sum(len(b) for b in s.blk)), 0, 2)
         if name == "Steel Seraph" and not s.can_pay(cost, True, reserve=res):
             return ("proto", (1, 0, 2)) if s.can_pay((1, 0, 2), True, reserve=res) else None
         if name == "Inspiring Statuary":
             pass
         if d.get("legend") and s.has(name):
             return None
+        if s.has("Jhoira's Familiar") and (d["art"] or d.get("legend")) and cost[0] > 0:
+            cost = (cost[0] - 1, cost[1], cost[2])
         return ("full", cost) if s.can_pay(cost, d["art"], reserve=res) else None
 
     def score(s, name):
@@ -582,6 +630,8 @@ class Game:
         if name in MONARCH_CARDS and s.monarch != "me": sc += 25
         if d["art"] and d["mv"] >= 4 and pol["art_first"] and (s.cmdr() or s.has("Zuri, Warrior of Wakanda")): sc += 15
         if name == "Puresteel Paladin": sc += 20
+        if name in ("Inspiring Statuary", "Jhoira's Familiar"): sc += 25 if t <= 6 else 0
+        if name == "SOLDIER Military Program": sc += 15
         if name in ("Shuri, the Black Panther", "Black Panther, Wakandan King", "W'Kabi, Shield of the Nation", "Zuri, Warrior of Wakanda"): sc += 8
         if name == "Divine Visitation": sc += 10
         if name == "Aladdin's Ring": sc += 30 if pol["ring_first"] else -40
@@ -602,6 +652,11 @@ class Game:
             return pol["dont_move"] and sum(len(b) for b in s.blk) >= 4 and not any(c for c in s.creatures(False) if not c.token)
         if name == "Martial Coup":
             return False  # handled separately
+        if name == "Unfinished Business":
+            return any(x in CARDS and CARDS[x]["kind"] == "creature" and CARDS[x]["mv"] >= 3 for x in s.gy)
+        if name == "Vanquish the Horde":
+            mine = sum(s.power(c)[0] for c in s.creatures(False) if "indestructible" not in s.kw(c))
+            return sum(b[0] for bl in s.blk for b in bl) > mine + 8
         if name == "Royal Talon Fighter Jet":
             return False  # X handled separately
         return True
@@ -612,7 +667,7 @@ class Game:
         pol = s.pol
         res = s.reserve_cost()
         if cm_ok and not post:
-            cost = (1 + s.tax, 1, 1)
+            cost = (1 + s.tax - (1 if s.has("Jhoira's Familiar") else 0), 1, 1)
             go = True
             if pol["cmd"] == "protected":
                 prot = any(e.name in ("Swiftfoot Boots", "Whispersilk Cloak") for e in s.bf) or "Heroic Intervention" in s.hand
@@ -750,6 +805,11 @@ class Game:
         cs = s.creatures(False)
         # beginning of combat
         for p in list(s.bf):
+            if p.name == "SOLDIER Military Program":
+                s.make_token("Soldier", 1, 1)
+                if s.cmdr():
+                    sol = sorted([c for c in s.creatures(False) if c.name in ("Soldier", "Palace Jailer")], key=lambda c: c.sick)[:2]
+                    for c in sol: c.ctr += 1
             if p.name == "Okoye, Mighty and Adored":
                 t = s.best_holder()
                 if t: t.ctr += 1
@@ -800,6 +860,9 @@ class Game:
                 o = max((a for a in att if a is not c), key=lambda a: s.power(a)[0], default=None)
                 if o: o.temp_kw.add("flying"); o.temp_p += s.power(c)[0]
             if c.name == "Big Mother Mouser": c.ctr *= 2
+            if c.name == "Helitrooper":
+                o = max((a for a in att if a is not c and "flying" not in s.kw(a)), key=lambda a: s.power(a)[0], default=None)
+                if o: o.temp_kw.add("flying")
             if c.name == "Vibranium Mining Mech": s.vibranium()
             if c.name == "Royal Talon Fighter Jet":
                 for _ in range(c.ctr): s.make_token("Soldier", 1, 1)
@@ -809,8 +872,10 @@ class Game:
                     top = s.lib[-6:]
                     a = next((x for x in reversed(top) if CARDS.get(x, {}).get("art") and x not in LANDS), None)
                     if a: s.lib.remove(a); s.hand.append(a)
-                if e.name == "Captain America's Shield" and bl:
+                if e.name in ("Captain America's Shield", "Baseball Bat") and bl:
                     bl.pop(0)
+                if e.name == "Explorer's Scope" and s.lib and s.lib[-1] in LANDS:
+                    x = s.lib.pop(); s.lands.append(dict(name=x, u=LANDS[x][0], tapped=True))
                 if e.name == "The Spear of Bashenga" and s.monarch == i and bl:
                     pass
         if s.has("Bast, Panther Goddess"):
@@ -875,10 +940,10 @@ class Game:
             avail.remove(b); x[4] = b
         for a, p, t, k, b in info:
             if b is None:
-                dmg = p
+                dmg = p * (2 if "double" in k else 1)
             else:
                 bp_, bt, _ = b
-                first = "first" in k
+                first = "first" in k or "double" in k
                 kills = p >= bt
                 dmg = max(0, p - bt) if "trample" in k else 0
                 if kills: s.blk[i].remove(b) if b in s.blk[i] else None
@@ -957,13 +1022,15 @@ class Game:
                             s.hand.remove("Heroic Intervention"); heroic_up = False; s.gy.append("Heroic Intervention"); continue
                         if shield_up and not exile:
                             s.hand.remove("Take Up the Shield"); shield_up = False; c.ctr += 1; s.gy.append("Take Up the Shield"); continue
+                    if c.art and s.has("Bronze Guardian") and rng.random() < 0.35:
+                        continue
                     if exile or "indestructible" not in s.kw(c):
                         s.die(c)
             # artifact / enchantment removal
             if rng.random() < pr["art"]:
                 tg = [p for p in s.bf if p.art and p.name != "Vibranium" and p.kind != "creature" and not p.indctr
                       and p.name != "Captain America's Shield"]
-                if tg:
+                if tg and not (s.has("Bronze Guardian") and rng.random() < 0.35):
                     p = max(tg, key=lambda p: p.mv + 5 * (p.kind == "equip" and p.attached is not None))
                     s.bf.remove(p); s.gy.append(p.name)
                     if p.attached: p.attached.eq.remove(p); p.attached = None

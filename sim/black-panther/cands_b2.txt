@@ -1,0 +1,16 @@
+== bracket2: each candidate in one empty slot, 10000 games each (+ = faster than base)
+  base (Ring in slot)                avg 12.82  by10  14.3%  by12  48.5%  by16  91.5%  vs base +0.000±0.000
+  blank slot                         avg 12.82  by10  14.6%  by12  48.5%  by16  91.2%  vs base -0.000±0.007
+  +Bronze Guardian                   avg 12.67  by10  15.8%  by12  51.4%  by16  92.3%  vs base +0.152±0.008
+  +Jhoira's Familiar                 avg 12.74  by10  15.6%  by12  50.3%  by16  91.5%  vs base +0.087±0.008
+  +Baseball Bat                      avg 12.75  by10  15.0%  by12  49.9%  by16  91.8%  vs base +0.069±0.007
+  +Elena, Turk Recruit               avg 12.75  by10  14.9%  by12  49.8%  by16  91.9%  vs base +0.069±0.007
+  +SOLDIER Military Program          avg 12.76  by10  14.9%  by12  49.9%  by16  91.8%  vs base +0.065±0.008
+  +Explorer's Scope                  avg 12.76  by10  15.1%  by12  49.7%  by16  91.7%  vs base +0.063±0.007
+  +Rogue's Gloves                    avg 12.78  by10  14.9%  by12  49.5%  by16  91.6%  vs base +0.041±0.007
+  +Unfinished Business               avg 12.78  by10  14.5%  by12  49.1%  by16  91.7%  vs base +0.040±0.007
+  +Helitrooper                       avg 12.79  by10  14.9%  by12  49.1%  by16  91.6%  vs base +0.034±0.008
+  +Cultivate                         avg 12.81  by10  14.7%  by12  49.4%  by16  91.0%  vs base +0.017±0.010
+  +Inspiring Statuary                avg 12.82  by10  14.5%  by12  48.6%  by16  91.1%  vs base -0.001±0.008
+  +Skullclamp                        avg 12.85  by10  14.5%  by12  48.2%  by16  90.8%  vs base -0.028±0.007
+  +Vanquish the Horde                avg 12.95  by10  13.7%  by12  46.2%  by16  90.0%  vs base -0.129±0.009
