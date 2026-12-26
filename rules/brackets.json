@@ -335,7 +335,7 @@
   "doctor-doom": "Andrew, Dec 15 2026: stays a brutal Bracket 3.",
   "doom-unrivaled": "Andrew, Dec 14 2026: Doom + Pact/Consultation is not a two-card combo (Doom needs haste or a turn). Wants hard B3, true B4, and B5 versions.",
   "tom-bombadil": "Andrew, Dec 15 2026: calls it Bracket 3.",
-  "bruce-banner-hulk": "Andrew, Dec 26 2026: Caltrops + Hulk is not a two-card combo, and it is finite. Card-text reading: no built-in stop, but it ends when Hulk dies or stops attacking, or the opponents are dead."
+  "bruce-banner-hulk": "Andrew, Dec 26 2026: Bracket 3. Caltrops + Hulk is finite: Caltrops never wears him down, but he always has 8 toughness left, so 8 power of untapped blockers on him from the player he attacks (or a deathtouch blocker) kills him. Strict reading still lists the pair, since it wins against a table without those blockers."
  },
  "version_commanders": {
   "scarab-god-original": [
