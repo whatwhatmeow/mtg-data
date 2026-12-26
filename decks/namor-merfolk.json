@@ -1,11 +1,6 @@
 {
  "adds": [
   {
-   "name": "Summon: Leviathan",
-   "status": "planned",
-   "why": "$1.44. Out: Arcade Cabinet (your pick). Chapter I bounces every non-Merfolk creature; II and III draw a card per attacking Merfolk. Sim +0.08 turns."
-  },
-  {
    "name": "Reconnaissance Mission",
    "status": "planned",
    "why": "$0.39. Out: Merfolk Cave-Diver. Second Coastal Piracy with cycling. Sim +0.17 turns."
@@ -13,7 +8,7 @@
   {
    "name": "Seafloor Oracle",
    "status": "planned",
-   "why": "$0.34. Out: Pongify (Arcade Cabinet now goes for Summon: Leviathan). Merfolk that draws whenever a Merfolk hits. Sim +0.14 turns."
+   "why": "$0.34. Out: Pongify. Merfolk that draws whenever a Merfolk hits. Sim +0.14 turns."
   },
   {
    "name": "Distant Melody",
@@ -44,6 +39,66 @@
    "name": "Herald of Secret Streams",
    "status": "planned",
    "why": "~$6. Merfolk for {3}{U}: creatures you control with +1/+1 counters can't be blocked. Fits the deck's counter Merfolk (Brineborn Cutthroat, Merfolk Sovereign, Atlanteans, Namor, Namora). Cut not chosen yet. Also in Hail Hydra, so buy two copies if both keep it."
+  },
+  {
+   "name": "Arcade Cabinet",
+   "status": "owned",
+   "why": "Cut Dec 7, 2026 for Summon: Leviathan (Andrew's planned pick; sim near zero)."
+  },
+  {
+   "name": "Shark Typhoon",
+   "status": "wanted",
+   "why": "Dec 8, 2026: Andrew wants both shark makers in Namor (Shark Typhoon + Chrome Host Seedshark, which stays). Mono-blue enchantment: X/X flying Shark on every noncreature spell, same trigger as Namor; cycling makes an instant-speed Shark. Copy is in the Jace (Multiverse Reforged) precon. Cut not chosen (candidates: Frozen in Ice, Unstable Experiment)."
+  },
+  {
+   "name": "Seahunter",
+   "status": "owned",
+   "why": "Gift, Dec 25, 2026. {3}, tap: put a Merfolk permanent from library onto the battlefield. Claude's top pick of the gift cards. Suggested out: Merfolk Cave-Diver (not decided; same cut as Reconnaissance Mission). Not simmed."
+  },
+  {
+   "name": "Control Magic",
+   "status": "owned",
+   "why": "Gift, Dec 25, 2026. Steals a creature; two blue pips make two Merfolk with Namor. Suggested out: Frozen in Ice (not decided; same cut as Deepchannel Mentor). Not simmed."
+  },
+  {
+   "name": "Forbid",
+   "status": "owned",
+   "why": "Gift, Dec 25, 2026. Counterspell with buyback (discard two cards). Suggested out: Unstable Experiment (not decided). Not simmed."
+  },
+  {
+   "name": "Reef Shaman",
+   "status": "owned",
+   "why": "Gift, Dec 25, 2026. 1-mana Merfolk; tap to turn a land into an Island for islandwalk with the lords. Suggested out: Kopala, Warden of Waves (not decided; same cut as Distant Melody). Not simmed."
+  },
+  {
+   "name": "Tidal Warrior",
+   "status": "owned",
+   "why": "Gift, Dec 25, 2026. 1-mana Merfolk; tap to turn a land into an Island for islandwalk with the lords. No cut chosen."
+  },
+  {
+   "name": "Sea's Claim",
+   "status": "owned",
+   "why": "Gift, Dec 25, 2026. 1-mana Aura: enchanted land is an Island. Islandwalk enabler, one Namor token. No cut chosen."
+  },
+  {
+   "name": "Phantasmal Terrain",
+   "status": "owned",
+   "why": "Gift, Dec 25, 2026. 2-mana Aura: enchanted land becomes a chosen basic type. Islandwalk enabler, two Namor tokens. No cut chosen."
+  },
+  {
+   "name": "Rootwater Thief",
+   "status": "owned",
+   "why": "Gift, Dec 25, 2026. 2-mana Merfolk; {U} for flying, and on a hit pay {2} to exile a card from that player's library. No cut chosen."
+  },
+  {
+   "name": "Waterfront Bouncer",
+   "status": "owned",
+   "why": "Gift, Dec 25, 2026. 2-mana Merfolk; {U}, tap, discard a card to bounce a creature. No cut chosen."
+  },
+  {
+   "name": "Thada Adel, Acquisitor",
+   "status": "owned",
+   "why": "Added Dec 26, 2026. Andrew's copy is the Star Trek Secret Lair printing, titled Carol Marcus, Scientist Sleuth. 3-mana 2/2 Merfolk with islandwalk; on a hit, exile an artifact from that player's library and you may play it that turn (you still pay its cost). Suggested out: Scroll Thief (not decided; same cut as Silvergill Adept). Not simmed."
   }
  ],
  "bracket": "Bracket 2",
@@ -339,6 +394,7 @@
  "format": "Commander",
  "name": "Namor: Atlantis Rising",
  "notes": [
+  "Dec 8, 2026: Chrome Host Seedshark stays for theme (sharks in Atlantis). Shark Typhoon noted as a wanted add. Hakbal pull candidates (mono-blue/colourless only; hybrid cards like Cold-Eyed Selkie and Murkfiend Liege are green-blue identity, not legal here): Vodalian Hexcatcher, Seafloor Oracle, Herald of Secret Streams, Emperor Mihail II, Raise the Palisade, River Sneak, Deeproot Waters, Realmwalker; backups Wash Out, Three Steps Ahead, Jwari Disruption, Chart a Course, Unclaimed Territory. Nothing swapped yet.",
   "Dec 7, 2026: Summon: Leviathan (owned) in for Arcade Cabinet, as planned. Chapter I bounces every non-Merfolk creature; II and III draw a card per attacking Merfolk. Andrew's line: Back to Basics one turn, Leviathan the next, so nobody can recast what got bounced.",
   "Dec 7, 2026: Back to Basics stays. The sim scores it near zero, but at Andrew's table it causes scoops (multicolor family decks lose their nonbasics), so it's effectively a win con here. It's also the main reason the family hates playing against the deck.",
   "Swaps applied from the binder: -Merrow Levitator, Prismwake Merrow, Familiar's Ruse, Merfolk Falconer, Hullbreacher, Sky Diamond; +Harbinger of the Tides, Merfolk Sovereign, Bident of Thassa, Crashing Tide, Merfolk Wayfinder, Scroll Thief.",
@@ -352,12 +408,12 @@
   "Nov 12 results: current list wins by T12 61.4% at B2 (avg T12.2), 45.8% at B3 — 0.54 turns faster than the Oct 27 list on the same sim. Budget package (Recon Mission, Seafloor Oracle, Distant Melody, Deepchannel Mentor, Silvergill Adept, ~$2.75): 69.3% B2 / 53.7% B3, +0.48 turns. Plus Kindred Discovery + Hexcatcher: 71.7% / 56.9%, +0.64 turns.",
   "Nov 12 biggest cards (turns lost if cut): Mist Dancer 0.31, Master of the Pearl Trident 0.27, Lord of Atlantis 0.26, Multiversal Incursion 0.21, Attuma 0.21, Sol Ring 0.20, Bident 0.17, Coastal Piracy 0.16, Crescendo 0.15, Svyelun 0.14. Bottom (about zero or slightly negative): Back to Basics, Atlantis Attacks, Merfolk Cave-Diver, Chrome Host Seedshark, Peel from Reality, Arcade Cabinet, Aetherize, Pongify, Kopala, Frozen in Ice, Namora, Quantum Reduction.",
   "Nov 12 tested ~0 or worse: Herald's Horn +0.01, Rapid Hybridization 0, Swiftfoot Boots -0.02 (fewer Namor removals, slower), Rogue's Passage -0.05, True-Name Nemesis, Talrand, Herald of Secret Streams ~0. Harbinger of the Seas +0.05, Tempest Caller +0.02, Alandra +0.03.",
-  "Sim limits: opponents don't attack you or combo, so defensive cards (Aetherize, Pongify, Kopala, Swiftfoot, counterspells vs game-winning plays) are undervalued."
+  "Sim limits: opponents don't attack you or combo, so defensive cards (Aetherize, Pongify, Kopala, Swiftfoot, counterspells vs game-winning plays) are undervalued. At the real table the counters are a big part of how the deck wins (Dec 7)."
  ],
  "order": 6,
  "owner": "Andrew",
- "source": "Sleeved list + binder swaps (Oct 27) + Nov 11 swaps (all cards owned)",
+ "source": "Sleeved list + binder swaps (Oct 27) + Nov 11 swaps (all cards owned). Dec 25, 2026: 13 cards gifted by Andrew's best friend since 8th grade. 4 are duplicates to resleeve with the gift copies: Master of the Pearl Trident, Svyelun of Sea and Sky, Coastal Piracy, and maybe Lord of Atlantis (over the Namor-art copy). The other 9 are in planned adds as owned.",
  "target": 100,
  "themeLabel": "Merfolk tide",
- "updated": "Dec 7, 2026 (Summon: Leviathan in for Arcade Cabinet)"
+ "updated": "Dec 26, 2026 (Thada Adel added as an owned option; no swaps made)"
 }

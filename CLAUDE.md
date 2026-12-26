@@ -5,6 +5,7 @@ Andrew's one home for the things Claude kept rebuilding. Don't list files or rea
 | Need | Where | How |
 |---|---|---|
 | Card text, legality, prices, Game Changer, Marvel printing | `data/cards.csv.gz` (one row per printing) | `python query.py "SQL"`; table `cards`, view `oracle` (one row per card) |
+| Bracket rules / grade a deck | `rules/brackets.json`, `tools/bracket_check.py` | `python tools/bracket_check.py [--live FILE] [deck ids]` |
 | Simulate a deck | `sim/` | `sim/common.py` for profiles, deck loading, paired comparisons; deck-specific engines in `sim/vault/<id>/` |
 | Deck vs deck (whole vault) | `sim/arena/` | `python sim/arena/run.py` (help text lists modes); per-deck hand-written cards in `sim/arena/modules/`; `ABOUT.json` has the module to-do list |
 | A vault decklist | `decks/<doc_id>.json` | read with Python; never print a whole deck into the chat |
@@ -16,9 +17,15 @@ Andrew's one home for the things Claude kept rebuilding. Don't list files or rea
 - `oracle` view adds cheapest_usd, printings, sets, game_changer, marvel_printing.
 - Helpers: `ci_within(color_identity,'UBR')`, `ci_has(color_identity,'U')`.
 - Marvel-only decks: `WHERE marvel_printing = 1`. A card counts if any printing is from a Marvel product, even when Andrew's copy is an older printing. Rule and limits are documented at the top of `update.py`; hand-add missed Secret Lair drops in `data/marvel_extra.json`.
-- Bracket checks: `WHERE game_changer = 1`. Never check the Game Changers list on the web.
+- Bracket checks: use `tools/bracket_check.py`, not the `game_changer` column alone (see Brackets).
 - Prices are from the last refresh (`data/meta.json`), not live. Weekly prices live in the separate `mtg-prices` repo.
 - Always `LIMIT` queries and select only the columns needed.
+
+## Brackets
+- `rules/brackets.json` is the rulebook: official limits, Game Changers by category, land-denial list, known two-card combos, and Andrew's house calls. The vault's `meta/brackets` holds the short version. Never quote bracket rules from memory.
+- Before any bracket advice, compare `checked` with `next_updates`. If an update date has passed, or Andrew says the rules changed, read the official Wizards article and update both copies first.
+- The tool gives the lowest bracket the card list allows. Speed, intent, and unlisted combos still need judgment. Report the official bracket and the house call separately.
+- For current results use `--live` with a `db_list` of the vault's `decks` saved `as_file`; `decks/` here can lag.
 
 ## Decks
 - `decks/` mirrors the Commander Deck Vault (artifact `48f5fbde-afec-4fad-ab09-ffafadbe3d1b`). The vault stays the source of truth.

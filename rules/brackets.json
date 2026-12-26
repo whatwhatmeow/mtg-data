@@ -1,0 +1,348 @@
+{
+ "effective": "2026-12-14",
+ "checked": "2026-12-26",
+ "next_updates": [
+  "2027-03-08",
+  "2027-06-21",
+  "2027-10-04",
+  "2027-12-13"
+ ],
+ "sources": [
+  "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026",
+  "https://mtgrocks.com/mtg-hidden-bracket-bans/"
+ ],
+ "brackets": {
+  "1": {
+   "name": "Exhibition",
+   "turns_before_losing": 9,
+   "max_game_changers": 0,
+   "max_fast_mana": 0,
+   "multiple_extra_turns": false,
+   "two_card_combos": false,
+   "mass_land_denial": false
+  },
+  "2": {
+   "name": "Battlecruiser",
+   "turns_before_losing": 8,
+   "max_game_changers": 0,
+   "max_fast_mana": 0,
+   "multiple_extra_turns": false,
+   "two_card_combos": false,
+   "mass_land_denial": false
+  },
+  "3": {
+   "name": "Clash",
+   "turns_before_losing": 7,
+   "max_game_changers": 3,
+   "max_fast_mana": 0,
+   "multiple_extra_turns": false,
+   "two_card_combos": false,
+   "mass_land_denial": false
+  },
+  "4": {
+   "name": "High-Power",
+   "turns_before_losing": 5,
+   "max_game_changers": 6,
+   "max_fast_mana": 3,
+   "multiple_extra_turns": true,
+   "two_card_combos": true,
+   "mass_land_denial": false
+  },
+  "5": {
+   "name": "Unlimited",
+   "turns_before_losing": null,
+   "max_game_changers": null,
+   "max_fast_mana": null,
+   "multiple_extra_turns": true,
+   "two_card_combos": true,
+   "mass_land_denial": true
+  }
+ },
+ "game_changers": {
+  "disruption": [
+   "Aura Shards",
+   "Braids, Cabal Minion",
+   "Cyclonic Rift",
+   "Drannith Magistrate",
+   "Farewell",
+   "Fierce Guardianship",
+   "Force of Will",
+   "Glacial Chasm",
+   "Grand Arbiter Augustin IV",
+   "Humility",
+   "Narset, Parter of Veils",
+   "Notion Thief",
+   "Opposition Agent",
+   "Orcish Bowmasters",
+   "Teferi's Protection",
+   "Tergrid, God of Fright",
+   "The Tabernacle at Pendrell Vale"
+  ],
+  "tutor": [
+   "Crop Rotation",
+   "Demonic Consultation",
+   "Demonic Tutor",
+   "Enlightened Tutor",
+   "Entomb",
+   "Gamble",
+   "Gifts Ungiven",
+   "Imperial Seal",
+   "Intuition",
+   "Mystical Tutor",
+   "Natural Order",
+   "Survival of the Fittest",
+   "Tainted Pact",
+   "Vampiric Tutor",
+   "Worldly Tutor"
+  ],
+  "resource_advantage": [
+   "Bolas's Citadel",
+   "Field of the Dead",
+   "Griselbrand",
+   "Jeska's Will",
+   "Mana Drain",
+   "Necropotence",
+   "Rhystic Study",
+   "Seedborn Muse",
+   "Smothering Tithe",
+   "Sylvan Primordial",
+   "The One Ring"
+  ],
+  "permanent_fast_mana": [
+   "Ancient Tomb",
+   "Chrome Mox",
+   "Gaea's Cradle",
+   "Gemstone Caverns",
+   "Grim Monolith",
+   "Lion's Eye Diamond",
+   "Mana Vault",
+   "Mishra's Workshop",
+   "Mox Amber",
+   "Mox Diamond",
+   "Mox Opal",
+   "Serra's Sanctum"
+  ],
+  "combo": [
+   "Ad Nauseam",
+   "Displacer Kitten",
+   "Thassa's Oracle",
+   "Underworld Breach"
+  ]
+ },
+ "changes_2026_12_14": {
+  "unbanned": [
+   "Griselbrand",
+   "Sylvan Primordial"
+  ],
+  "added": [
+   "Griselbrand",
+   "Sylvan Primordial",
+   "Entomb",
+   "Demonic Consultation",
+   "Tainted Pact",
+   "Displacer Kitten",
+   "Mana Drain",
+   "Mox Opal",
+   "Mox Amber",
+   "Gemstone Caverns"
+  ],
+  "removed": [
+   "Biorhythm",
+   "Coalition Victory",
+   "Consecrated Sphinx",
+   "Panoptic Mirror"
+  ]
+ },
+ "notes": [
+  "Sol Ring is not a Game Changer and is fine in every bracket.",
+  "Extra turns: the test is intending to take more than one. Rule of thumb is one extra-turn card with no heavy recursion.",
+  "The old 'before turn six' allowance for Bracket 3 combos is gone.",
+  "The December article does not define mass land denial. The panel's earlier definition: regularly destroying, exiling, or bouncing lands, keeping lands tapped, or changing what four or more lands per player produce, without replacing them. Single-target land changes (Sea's Claim, Reef Shaman) do not count.",
+  "The land-denial list below is ours, applied from that definition. Wizards has not published one."
+ ],
+ "mass_land_denial": [
+  "Armageddon",
+  "Ravages of War",
+  "Catastrophe",
+  "Jokulhaups",
+  "Obliterate",
+  "Decree of Annihilation",
+  "Ruination",
+  "Wildfire",
+  "Burning of Xinye",
+  "Destructive Force",
+  "Sunder",
+  "Winter Orb",
+  "Static Orb",
+  "Stasis",
+  "Hokori, Dust Drinker",
+  "Rising Waters",
+  "Winter Moon",
+  "Back to Basics",
+  "Blood Moon",
+  "Magus of the Moon",
+  "Harbinger of the Seas",
+  "Contamination",
+  "Infernal Darkness",
+  "Ritual of Subdual",
+  "Naked Singularity",
+  "Boom // Bust",
+  "Keldon Firebombers",
+  "Global Ruin",
+  "Impending Disaster",
+  "Death Cloud",
+  "Thoughts of Ruin",
+  "Wake of Destruction",
+  "Devastation",
+  "Fall of the Thran",
+  "Epicenter",
+  "Apocalypse",
+  "Worldfire",
+  "Worldslayer",
+  "Mana Breach",
+  "Overburden",
+  "Storm Cauldron",
+  "Land Equilibrium",
+  "Mana Vortex",
+  "Bend or Break"
+ ],
+ "land_denial_judgment_calls": [
+  "Sylvan Primordial",
+  "Vorinclex, Voice of Hunger",
+  "Liliana, Dreadhorde General",
+  "Ajani Vengeant",
+  "Tangle Wire"
+ ],
+ "two_card_combos": [
+  [
+   "Caltrops",
+   "Bruce Banner // The Incredible Hulk"
+  ],
+  [
+   "Freed from the Real",
+   "Bloom Tender"
+  ],
+  [
+   "Pemmin's Aura",
+   "Bloom Tender"
+  ],
+  [
+   "Freed from the Real",
+   "Faeburrow Elder"
+  ],
+  [
+   "Pemmin's Aura",
+   "Faeburrow Elder"
+  ],
+  [
+   "Freed from the Real",
+   "Sanctum Weaver"
+  ],
+  [
+   "Pemmin's Aura",
+   "Sanctum Weaver"
+  ],
+  [
+   "Freed from the Real",
+   "Zaxara, the Exemplary"
+  ],
+  [
+   "Pemmin's Aura",
+   "Zaxara, the Exemplary"
+  ],
+  [
+   "Doctor Doom, Unrivaled",
+   "Demonic Consultation"
+  ],
+  [
+   "Doctor Doom, Unrivaled",
+   "Tainted Pact"
+  ],
+  [
+   "Doctor Doom, Unrivaled",
+   "Leveler"
+  ],
+  [
+   "Kefka, Court Mage // Kefka, Ruler of Ruin",
+   "Psychosis Crawler"
+  ],
+  [
+   "Gandalf the Grey",
+   "Reverberate"
+  ],
+  [
+   "Gandalf the Grey",
+   "Expansion // Explosion"
+  ],
+  [
+   "Aminatou, the Fateshifter",
+   "Spark Double"
+  ],
+  [
+   "Thassa's Oracle",
+   "Demonic Consultation"
+  ],
+  [
+   "Thassa's Oracle",
+   "Tainted Pact"
+  ],
+  [
+   "Exquisite Blood",
+   "Sanguine Bond"
+  ],
+  [
+   "Exquisite Blood",
+   "Vito, Thorn of the Dusk Rose"
+  ],
+  [
+   "Walking Ballista",
+   "Heliod, Sun-Crowned"
+  ],
+  [
+   "Painter's Servant",
+   "Grindstone"
+  ],
+  [
+   "Thopter Foundry",
+   "Sword of the Meek"
+  ],
+  [
+   "Basalt Monolith",
+   "Rings of Brighthearth"
+  ],
+  [
+   "Karmic Guide",
+   "Reveillark"
+  ],
+  [
+   "Mikaeus, the Unhallowed",
+   "Triskelion"
+  ],
+  [
+   "Dualcaster Mage",
+   "Twinflame"
+  ],
+  [
+   "Aurelia, the Warleader",
+   "Helm of the Host"
+  ],
+  [
+   "Niv-Mizzet, Parun",
+   "Curiosity"
+  ],
+  [
+   "Bloodthirsty Conqueror",
+   "Enduring Tenacity"
+  ]
+ ],
+ "house_calls": {
+  "doctor-doom": "Andrew, Dec 15 2026: stays a brutal Bracket 3.",
+  "doom-unrivaled": "Andrew, Dec 14 2026: Doom + Pact/Consultation is not a two-card combo (Doom needs haste or a turn). Wants hard B3, true B4, and B5 versions.",
+  "tom-bombadil": "Andrew, Dec 15 2026: calls it Bracket 3."
+ },
+ "version_commanders": {
+  "scarab-god-original": [
+   "The Scarab God"
+  ]
+ }
+}
