@@ -54,6 +54,8 @@ def grade(names, text):
     if gc: why.append(f"{len(gc)} GC ({', '.join(gc)})")
     if fast: why.append(f"fast mana: {', '.join(fast)}")
     if combos: why.append("combo: " + "; ".join(combos))
+    for l in R["loops_needing_more_cards"]:  # shown, but never raises the bracket
+        if all(norm(c) in have for c in l["cards"]): why.append(f"FYI loop: {' + '.join(l['cards'])} ({l['note']})")
     if len(turns) > 1: why.append("extra turns: " + ", ".join(turns))
     if mld: why.append("land denial: " + ", ".join(mld))
     if hit(EDGE): why.append("judgment call: " + ", ".join(hit(EDGE)))
