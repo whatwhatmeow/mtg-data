@@ -19,7 +19,8 @@
    "max_fast_mana": 0,
    "multiple_extra_turns": false,
    "two_card_combos": false,
-   "mass_land_denial": false
+   "mass_land_denial": false,
+   "win_style": "Theme first, power knowingly given up for flavor or novelty. About 9 turns."
   },
   "2": {
    "name": "Battlecruiser",
@@ -28,7 +29,8 @@
    "max_fast_mana": 0,
    "multiple_extra_turns": false,
    "two_card_combos": false,
-   "mass_land_denial": false
+   "mass_land_denial": false,
+   "win_style": "Wins build up gradually and the table can see them coming several turns ahead. About 8 turns. Step up from 1: synergy."
   },
   "3": {
    "name": "Clash",
@@ -37,7 +39,8 @@
    "max_fast_mana": 0,
    "multiple_extra_turns": false,
    "two_card_combos": false,
-   "mass_land_denial": false
+   "mass_land_denial": false,
+   "win_style": "Turns a strong board into a win within a turn or two. Consistent plan, regular disruption. About 7 turns. Step up from 2: Game Changers."
   },
   "4": {
    "name": "High-Power",
@@ -46,7 +49,8 @@
    "max_fast_mana": 3,
    "multiple_extra_turns": true,
    "two_card_combos": true,
-   "mass_land_denial": false
+   "mass_land_denial": false,
+   "win_style": "Sudden wins from little or no board. About 5 turns. Step up from 3: fast mana."
   },
   "5": {
    "name": "Unlimited",
@@ -55,7 +59,8 @@
    "max_fast_mana": null,
    "multiple_extra_turns": true,
    "two_card_combos": true,
-   "mass_land_denial": true
+   "mass_land_denial": true,
+   "win_style": "Winning comes first, games can end on any turn. Step up from 4: no restrictions."
   }
  },
  "game_changers": {
@@ -158,7 +163,8 @@
   "Extra turns: the test is intending to take more than one. Rule of thumb is one extra-turn card with no heavy recursion.",
   "The old 'before turn six' allowance for Bracket 3 combos is gone.",
   "The December article does not define mass land denial. The panel's earlier definition: regularly destroying, exiling, or bouncing lands, keeping lands tapped, or changing what four or more lands per player produce, without replacing them. Single-target land changes (Sea's Claim, Reef Shaman) do not count.",
-  "The land-denial list below is ours, applied from that definition. Wizards has not published one."
+  "The land-denial list below is ours, applied from that definition. Wizards has not published one.",
+  "Win styles come from the official Commander Brackets graphic (Beta Dec 14), shared by Andrew Dec 29, 2026. Ask of every deck: does it win the way its bracket says it should? The checker cannot judge this. Limits are baselines a table can change by agreement."
  ],
  "mass_land_denial": [
   "Armageddon",
